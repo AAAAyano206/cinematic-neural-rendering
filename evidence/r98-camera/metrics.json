@@ -1,0 +1,1506 @@
+{
+  "trial": "p1-r98-camera",
+  "software": {
+    "python": "3.15.2",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "threads": 2
+  },
+  "image_wh": [
+    800,
+    600
+  ],
+  "prepare_seconds": 0.6553042079904117,
+  "method_sha256": {
+    "camera_response.py": "29aef5a5d4feae21d7bd577406f42fe314f065039bd15982287601f71e114f5d",
+    "run-camera.py": "fae62ecfa5bdb8e910f8b7d2acd002cc76283c65fbec4b0a781a4933548febaa",
+    "road_plane_intersection": "8fc5db09b728318d26fe8ad2e6838e70dcc0b73830790219588533054045914b",
+    "street_regions": "54cb3b0d21621a6c90997b3ecd71d8305edd48c28769d06151b496837baa294a",
+    "lamp_protection": "e0e9e28f368eb3a174575defcab9d217bb070241f672b4d07aad0afc225eada5"
+  },
+  "streets": {
+    "arc": {
+      "street_width_px": 2.498752373909377,
+      "witness_contacts_ev": [
+        1.6284239460268186,
+        2.704925571281533,
+        2.2437038294121736,
+        3.211163363809117,
+        2.5114692288267118,
+        0.2721822470557916
+      ],
+      "contact_ev": 2.3775865291194425,
+      "ambient_ev": 1.35,
+      "views": [
+        {
+          "scope_pixels": {
+            "contact": 287,
+            "between_wheels": 1090,
+            "inherited_outer": 12644,
+            "outside": 457966,
+            "wheel_core": 6887,
+            "lamps": 3292,
+            "body_core": 17523,
+            "road_write": 19000,
+            "camera_write": 3034
+          },
+          "response": {
+            "before_width_px": 2.319983172006865,
+            "before_profiles": 4,
+            "after_width_px": 2.315367579976108,
+            "after_profiles": 6,
+            "additional_sigma_px": 0.24516321155651155,
+            "impulse_pixels": 596
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.3968505859375,
+                "between_wheels": 1.3998816013336182,
+                "inherited_outer": 0.3441876769065857
+              },
+              "changed_vs_lens": 18077,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.243782997131348,
+              "edge_high_frequency_pixels": 718
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.46144437789917,
+                "between_wheels": 2.039851665496826,
+                "inherited_outer": 0.8813180923461914
+              },
+              "changed_vs_lens": 425,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.332470893859863,
+              "edge_high_frequency_pixels": 718
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.3968505859375,
+                "between_wheels": 1.3998816013336182,
+                "inherited_outer": 0.3441876769065857
+              },
+              "changed_vs_lens": 18502,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.332470893859863,
+              "edge_high_frequency_pixels": 718
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.5800230503082275,
+                "between_wheels": 3.2872884273529053,
+                "inherited_outer": 1.084303855895996
+              },
+              "changed_vs_lens": 33974,
+              "by_guard": {
+                "outside": 19704,
+                "wheel_core": 6866,
+                "lamps": 2083,
+                "body_core": 17519
+              },
+              "edge_high_frequency_p90_code": 14.413752555847168,
+              "edge_high_frequency_pixels": 718
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.46144437789917,
+                "between_wheels": 2.039851665496826,
+                "inherited_outer": 0.8813180923461914
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.243782997131348,
+              "edge_high_frequency_pixels": 718
+            }
+          },
+          "view": 1,
+          "station": 2,
+          "angle_deg": 0,
+          "reference_width_px": 2.158839000023924,
+          "reference_profiles": 7,
+          "response_target_px": 2.4035766292214498,
+          "input_sha256": {
+            "r94": "81dbe2497e018f5d6984d2e9d2f551e0c2851c6b3e19da217f135a2804f51854",
+            "r97_lens": "1b0a10b5af8cb4b1c5dad1d4a85d98e6d381eeb0148d9427938d69cc942ef92e",
+            "frozen_pose": "75e91c75905e2851767db92e1303d69a842ebc02fdf89b21421bc56e4d3dab26",
+            "plate": "57e49566121d8d9f061a5180bd761e598ad32f21d31d62c89775aed7dbd8e82a"
+          },
+          "outputs_sha256": {
+            "joint": "cb7a4cfa2eaad012807f81b42d744a4056060c4f42c076b0a73f1cb5498e8d6d",
+            "camera": "8f02d3f19c90977fb26b95194c7c865234dbf0dd27fda00e011293c43edb2df3",
+            "ground": "785c1aba5d22206f4275e307eaaa1d80ef4b96d70598dca4ee6d088afe5168d1"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 104,
+            "between_wheels": 1751,
+            "inherited_outer": 12116,
+            "outside": 454722,
+            "wheel_core": 10525,
+            "lamps": 4369,
+            "body_core": 25968,
+            "road_write": 20050,
+            "camera_write": 5228
+          },
+          "response": {
+            "before_width_px": 2.162020455552187,
+            "before_profiles": 10,
+            "after_width_px": 2.049916202561861,
+            "after_profiles": 15,
+            "additional_sigma_px": 0.4831912457394877,
+            "impulse_pixels": 988
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.363611936569214,
+                "between_wheels": 1.4522600173950195,
+                "inherited_outer": 0.2134980708360672
+              },
+              "changed_vs_lens": 19046,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 12.006638526916504,
+              "edge_high_frequency_pixels": 1380
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.358332633972168,
+                "between_wheels": 2.110517978668213,
+                "inherited_outer": 0.8405934572219849
+              },
+              "changed_vs_lens": 3308,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.48436164855957,
+              "edge_high_frequency_pixels": 1380
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.363611936569214,
+                "between_wheels": 1.4522600173950195,
+                "inherited_outer": 0.2134980708360672
+              },
+              "changed_vs_lens": 22354,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.48436164855957,
+              "edge_high_frequency_pixels": 1380
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.3899412155151367,
+                "between_wheels": 3.3618993759155273,
+                "inherited_outer": 1.0380698442459106
+              },
+              "changed_vs_lens": 45112,
+              "by_guard": {
+                "outside": 28056,
+                "wheel_core": 10367,
+                "lamps": 4184,
+                "body_core": 25871
+              },
+              "edge_high_frequency_p90_code": 15.154545783996582,
+              "edge_high_frequency_pixels": 1380
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.358332633972168,
+                "between_wheels": 2.110517978668213,
+                "inherited_outer": 0.8405934572219849
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 12.006638526916504,
+              "edge_high_frequency_pixels": 1380
+            }
+          },
+          "view": 2,
+          "station": 8,
+          "angle_deg": 45,
+          "reference_width_px": 2.4755486341111492,
+          "reference_profiles": 8,
+          "response_target_px": 2.4916127616637684,
+          "input_sha256": {
+            "r94": "19355855da1b43fcdaef3530f3a64dcfa65a535b8a64bdf612894e2ed00e6956",
+            "r97_lens": "aac80c16719a3f9b3b833ae1f2964995af6e089bc6b00e0b23806e9e62ef60e0",
+            "frozen_pose": "303d6bdc813d8d26958ed00b58e2f3a468cd569a1f80eaa358e92a908e8324cf",
+            "plate": "b024d709a3466d6a71274b1a9b967339ed84bc897bfba42ca30d54b69c94c101"
+          },
+          "outputs_sha256": {
+            "joint": "7deef4efbf2307ff27617bc6f3fecaebea50b12b83ffa4cf8c21509510ad741a",
+            "camera": "589d9fca560b2f1b56573602475d8709a96e3a15001c938147313ef024334eec",
+            "ground": "d7c9f9b5b039ea43fbdf572bd37c07f65669ea1596b38b5bbecc7bfb89bef8dd"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 453,
+            "between_wheels": 3568,
+            "inherited_outer": 23461,
+            "outside": 438495,
+            "wheel_core": 14391,
+            "lamps": 5787,
+            "body_core": 45409,
+            "road_write": 34526,
+            "camera_write": 6979
+          },
+          "response": {
+            "before_width_px": 2.7799056959468924,
+            "before_profiles": 10,
+            "after_width_px": 2.2094034014942143,
+            "after_profiles": 14,
+            "additional_sigma_px": 0.0,
+            "impulse_pixels": 1694
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.804218053817749,
+                "between_wheels": 1.428323745727539,
+                "inherited_outer": 0.21320006251335144
+              },
+              "changed_vs_lens": 33412,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 14.598211288452148,
+              "edge_high_frequency_pixels": 2406
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.8764045238494873,
+                "between_wheels": 2.116560220718384,
+                "inherited_outer": 0.8810935020446777
+              },
+              "changed_vs_lens": 1410,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.90701675415039,
+              "edge_high_frequency_pixels": 2406
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.804218053817749,
+                "between_wheels": 1.428323745727539,
+                "inherited_outer": 0.21320006251335144
+              },
+              "changed_vs_lens": 34822,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.90701675415039,
+              "edge_high_frequency_pixels": 2406
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 3.0591113567352295,
+                "between_wheels": 3.3380789756774902,
+                "inherited_outer": 1.116807222366333
+              },
+              "changed_vs_lens": 77071,
+              "by_guard": {
+                "outside": 49084,
+                "wheel_core": 14036,
+                "lamps": 4374,
+                "body_core": 45156
+              },
+              "edge_high_frequency_p90_code": 18.985706329345703,
+              "edge_high_frequency_pixels": 2406
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.8764045238494873,
+                "between_wheels": 2.116560220718384,
+                "inherited_outer": 0.8810935020446777
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 14.598211288452148,
+              "edge_high_frequency_pixels": 2406
+            }
+          },
+          "view": 3,
+          "station": 14,
+          "angle_deg": 90,
+          "reference_width_px": 2.333019499860014,
+          "reference_profiles": 15,
+          "response_target_px": 2.423419249341485,
+          "input_sha256": {
+            "r94": "4daf237254f387242ad69723c1f4cc7e6ded2ae30c24aee83a6c5924a0686c07",
+            "r97_lens": "7edaa81f1b69f068b252b05df659b409896117c5d5f1f1f77d4478a488c15d97",
+            "frozen_pose": "ab94a10bed02db6be217ae77596df2150e1d91f5d49d09c8d4ea4515643c680a",
+            "plate": "b58f287ae135eb16772a538f988f6a404fb3ce08f21fef410d36342cacb561a4"
+          },
+          "outputs_sha256": {
+            "joint": "d784c60a1a7e0b08ca68b98c2e5b1f3e5bd55edde7562831edd9fe2e59fc1d0a",
+            "camera": "f3025c70c11cbe177a979696c15ff2b0b837ceb68f77298628f2c6b6797b4f3e",
+            "ground": "7ade969ad0ad3d746c4ce8973801c51df022de237d253f31d11144247e708c57"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 198,
+            "between_wheels": 2672,
+            "inherited_outer": 15480,
+            "outside": 450901,
+            "wheel_core": 10720,
+            "lamps": 4495,
+            "body_core": 26837,
+            "road_write": 24458,
+            "camera_write": 4641
+          },
+          "response": {
+            "before_width_px": 1.940488163202593,
+            "before_profiles": 19,
+            "after_width_px": 2.351086437948667,
+            "after_profiles": 28,
+            "additional_sigma_px": 0.6243458818608767,
+            "impulse_pixels": 1085
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.9132847785949707,
+                "between_wheels": 1.4589905738830566,
+                "inherited_outer": 0.2717006802558899
+              },
+              "changed_vs_lens": 23665,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 15.308334350585938,
+              "edge_high_frequency_pixels": 1456
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.982797384262085,
+                "between_wheels": 2.0840835571289062,
+                "inherited_outer": 0.9363908767700195
+              },
+              "changed_vs_lens": 3539,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.070680618286133,
+              "edge_high_frequency_pixels": 1456
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.9132847785949707,
+                "between_wheels": 1.4589905738830566,
+                "inherited_outer": 0.2717006802558899
+              },
+              "changed_vs_lens": 27204,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.070680618286133,
+              "edge_high_frequency_pixels": 1456
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 3.1109542846679688,
+                "between_wheels": 3.274662494659424,
+                "inherited_outer": 1.239989161491394
+              },
+              "changed_vs_lens": 48128,
+              "by_guard": {
+                "outside": 29454,
+                "wheel_core": 10586,
+                "lamps": 3834,
+                "body_core": 26754
+              },
+              "edge_high_frequency_p90_code": 22.514507293701172,
+              "edge_high_frequency_pixels": 1456
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.982797384262085,
+                "between_wheels": 2.0840835571289062,
+                "inherited_outer": 0.9363908767700195
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 15.308334350585938,
+              "edge_high_frequency_pixels": 1456
+            }
+          },
+          "view": 4,
+          "station": 20,
+          "angle_deg": 135,
+          "reference_width_px": 2.521956113707605,
+          "reference_profiles": 44,
+          "response_target_px": 2.515219544088765,
+          "input_sha256": {
+            "r94": "cdfe706cc31ab5c0cbde58ece70ff326dce85118535381d4516e7bac89e7e155",
+            "r97_lens": "2fdbd311386288eb804566f0be34be79c65496127e1e1c2b098a67b9e5f6235b",
+            "frozen_pose": "09f108cf54738751ea295d564520776ee9f6511688cbf69ce6ab2df548580dcd",
+            "plate": "9c4e8f1b4bb37b8d155d04df7806f46f6795855b14cdd9609827b1bac6256569"
+          },
+          "outputs_sha256": {
+            "joint": "d897291039f5813f9267363890d7b615354578793180e875739191cb7ee13c08",
+            "camera": "1dfbf5cecf77ccbd4b060e34c1f9d192c1af46b33f84163def1791dadf57d5e1",
+            "ground": "598645a60c6f63417564a31644627a396f89960b6a3f4599b8cea27729177783"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 434,
+            "between_wheels": 2733,
+            "inherited_outer": 14373,
+            "outside": 453280,
+            "wheel_core": 7478,
+            "lamps": 6718,
+            "body_core": 17119,
+            "road_write": 23919,
+            "camera_write": 2801
+          },
+          "response": {
+            "before_width_px": 2.5901546214874207,
+            "before_profiles": 17,
+            "after_width_px": 2.843385180995929,
+            "after_profiles": 22,
+            "additional_sigma_px": 0.6476197271835952,
+            "impulse_pixels": 437
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.8894312381744385,
+                "between_wheels": 1.1333178281784058,
+                "inherited_outer": 0.5072383880615234
+              },
+              "changed_vs_lens": 22913,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.771016120910645,
+              "edge_high_frequency_pixels": 559
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.962468147277832,
+                "between_wheels": 1.7668949365615845,
+                "inherited_outer": 1.0668147802352905
+              },
+              "changed_vs_lens": 2088,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.00133228302002,
+              "edge_high_frequency_pixels": 559
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.8894312381744385,
+                "between_wheels": 1.1333178281784058,
+                "inherited_outer": 0.5072383880615234
+              },
+              "changed_vs_lens": 25001,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.00133228302002,
+              "edge_high_frequency_pixels": 559
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 3.077816963195801,
+                "between_wheels": 2.999204158782959,
+                "inherited_outer": 1.2904081344604492
+              },
+              "changed_vs_lens": 35423,
+              "by_guard": {
+                "outside": 19216,
+                "wheel_core": 7468,
+                "lamps": 6111,
+                "body_core": 17119
+              },
+              "edge_high_frequency_p90_code": 20.388490676879883,
+              "edge_high_frequency_pixels": 559
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.962468147277832,
+                "between_wheels": 1.7668949365615845,
+                "inherited_outer": 1.0668147802352905
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.771016120910645,
+              "edge_high_frequency_pixels": 559
+            }
+          },
+          "view": 5,
+          "station": 26,
+          "angle_deg": 180,
+          "reference_width_px": 3.769569606092081,
+          "reference_profiles": 15,
+          "response_target_px": 3.0763965703560605,
+          "input_sha256": {
+            "r94": "ea4e3e68fc7f7a12b30e0c6caeafe5d47d07cee3a84bb447ea41879f97c9e9b1",
+            "r97_lens": "29ec810ae91641a896861202c16d1aace16f5eff3aae88989ccb80271629d62d",
+            "frozen_pose": "386ffac4d44474c268b1bf54e5d4dd60b85d3cc3dd4beba89150f637f9fe9c4e",
+            "plate": "25e2f481e588c02faf69fcc35456b300ec1cbd42670bd527e3252e543e1659ef"
+          },
+          "outputs_sha256": {
+            "joint": "5f2d02373f7639696a7be573de47b240896120514fddfecaa63c021bbbb45131",
+            "camera": "5015980aeb8cbee8af086d988d072ff27de7280fa306c0cd1d3f1380083d9302",
+            "ground": "e2a8bceb553b8c6af9d86c2d663c5fb689570985a0024afa8f11201d3912685b"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 241,
+            "between_wheels": 2668,
+            "inherited_outer": 23659,
+            "outside": 437304,
+            "wheel_core": 14691,
+            "lamps": 6239,
+            "body_core": 46377,
+            "road_write": 35384,
+            "camera_write": 7312
+          },
+          "response": {
+            "before_width_px": 3.2299115438818684,
+            "before_profiles": 12,
+            "after_width_px": 3.453018221912968,
+            "after_profiles": 12,
+            "additional_sigma_px": 0.0,
+            "impulse_pixels": 1021
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.343336582183838,
+                "between_wheels": 1.5526137351989746,
+                "inherited_outer": 0.21196402609348297
+              },
+              "changed_vs_lens": 34453,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 13.27840805053711,
+              "edge_high_frequency_pixels": 1426
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.2398602962493896,
+                "between_wheels": 2.223663806915283,
+                "inherited_outer": 0.8805776834487915
+              },
+              "changed_vs_lens": 806,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 10.693342208862305,
+              "edge_high_frequency_pixels": 1426
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.343336582183838,
+                "between_wheels": 1.5526137351989746,
+                "inherited_outer": 0.21196402609348297
+              },
+              "changed_vs_lens": 35259,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 10.693347930908203,
+              "edge_high_frequency_pixels": 1426
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.3839917182922363,
+                "between_wheels": 3.4713268280029297,
+                "inherited_outer": 1.0909807682037354
+              },
+              "changed_vs_lens": 77313,
+              "by_guard": {
+                "outside": 49761,
+                "wheel_core": 14536,
+                "lamps": 4811,
+                "body_core": 46193
+              },
+              "edge_high_frequency_p90_code": 16.315120697021484,
+              "edge_high_frequency_pixels": 1426
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.2398602962493896,
+                "between_wheels": 2.223663806915283,
+                "inherited_outer": 0.8805776834487915
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 13.27840805053711,
+              "edge_high_frequency_pixels": 1426
+            }
+          },
+          "view": 6,
+          "station": 32,
+          "angle_deg": -90,
+          "reference_width_px": 3.7418787018903634,
+          "reference_profiles": 14,
+          "response_target_px": 3.0426201424010584,
+          "input_sha256": {
+            "r94": "cdd098f946c9581998209da01e1216dcebf230fb0a2a4e11983b67906b7ac814",
+            "r97_lens": "0ca1d5da1ec03dcc2a7810835ba7f5b59eff64c29ea00616f5ae28f1ca84deec",
+            "frozen_pose": "80399ef16d88f42fa3c31fb18e6c10202b2a5422d7e46bd2d1e0d3b575ca06a1",
+            "plate": "3848429659e98ff8f68df2356abf17227b7ab823359d579fc78a01f0fb3df0ef"
+          },
+          "outputs_sha256": {
+            "joint": "aecb7f7eb44919bac87de4710222726105e564abba0756a79ede17eae5678bb1",
+            "camera": "479485686b409fd2db792d9e324dab09874e903ee6b4a7df92185f511a849e98",
+            "ground": "73d4ffd348096a07c18ad5f0a146f750c1967c05b415363c7d32b5ed391f3a6c"
+          }
+        }
+      ],
+      "seconds": 2.4527220419840887,
+      "calibration_sha256": {
+        "witness_stations": "eaad5ef1c8a488860b7afd4f086a1b8145b7dff06a32640f5af207d941b0a89c",
+        "frozen_camera_report": "eaad5ef1c8a488860b7afd4f086a1b8145b7dff06a32640f5af207d941b0a89c",
+        "frozen_wheel_centers": "ba91cd8807562d11fd11c5c5593c17b36dec016c5cc96265084873c48dd8252d",
+        "road_plane": "69c960265fd1383f478800ad3b94f7e3b79a33b9e8dfb42433b5a1cc62c25b38",
+        "camera_intrinsics": "6cfb370fbec841d85ad90bdac30582e17c1c8d0965ab5e6a7f659e3c846a7075"
+      }
+    },
+    "lane": {
+      "street_width_px": 2.90861468994753,
+      "witness_contacts_ev": [
+        2.6902448262595082,
+        1.5026251795695749
+      ],
+      "contact_ev": 2.0964350029145415,
+      "ambient_ev": 1.24,
+      "views": [
+        {
+          "scope_pixels": {
+            "contact": 350,
+            "between_wheels": 1233,
+            "inherited_outer": 12475,
+            "outside": 457621,
+            "wheel_core": 6924,
+            "lamps": 4011,
+            "body_core": 17756,
+            "road_write": 19072,
+            "camera_write": 3307
+          },
+          "response": {
+            "before_width_px": 2.2354143038550065,
+            "before_profiles": 12,
+            "after_width_px": 2.905414957233952,
+            "after_profiles": 8,
+            "additional_sigma_px": 0.92,
+            "impulse_pixels": 282
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.105494976043701,
+                "between_wheels": 1.1445417404174805,
+                "inherited_outer": 0.3239392936229706
+              },
+              "changed_vs_lens": 17581,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.890893936157227,
+              "edge_high_frequency_pixels": 348
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.101569652557373,
+                "between_wheels": 1.828110933303833,
+                "inherited_outer": 0.8436224460601807
+              },
+              "changed_vs_lens": 2418,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 5.990603446960449,
+              "edge_high_frequency_pixels": 348
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.105494976043701,
+                "between_wheels": 1.1445417404174805,
+                "inherited_outer": 0.3239392936229706
+              },
+              "changed_vs_lens": 19999,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 5.990603446960449,
+              "edge_high_frequency_pixels": 348
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.2047061920166016,
+                "between_wheels": 3.0061469078063965,
+                "inherited_outer": 1.021708607673645
+              },
+              "changed_vs_lens": 34461,
+              "by_guard": {
+                "outside": 20338,
+                "wheel_core": 6914,
+                "lamps": 3130,
+                "body_core": 17748
+              },
+              "edge_high_frequency_p90_code": 12.507918357849121,
+              "edge_high_frequency_pixels": 348
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.101569652557373,
+                "between_wheels": 1.828110933303833,
+                "inherited_outer": 0.8436224460601807
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 8.890893936157227,
+              "edge_high_frequency_pixels": 348
+            }
+          },
+          "view": 1,
+          "station": 2,
+          "angle_deg": 0,
+          "reference_width_px": 3.5106924145844216,
+          "reference_profiles": 28,
+          "response_target_px": 3.2750967832047677,
+          "input_sha256": {
+            "r94": "2cca8442b830e0ae4ac2d6f3aecf4f5c36df3a101129bf70a73a0be106981435",
+            "r97_lens": "a82ed8468b03bc8c68f4c147257209a4b4747d4b0927da618ef4f62b4056be22",
+            "frozen_pose": "87867e5e8223b2c4ca0e3cf6564281b9fe1719097c90bf438d752a27f87f562f",
+            "plate": "301cdb9909ea645cbd320a838d0f75ff415b9d946dcb61256c21d61ff22302a8"
+          },
+          "outputs_sha256": {
+            "joint": "526fc6ff2a079c70de94cdd4c872da234e2bbb2e8410260aec5ffff34f7f3eb1",
+            "camera": "cdae1d9382aa70f7ee3f67ba03fa6016a277b2c4e6cf0d240893fc5a5f8b3cbc",
+            "ground": "c92cc4c6ecafa867c644cdc46babd6ef5f0d805dd77149d11a4aa0efd26542f6"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 101,
+            "between_wheels": 1996,
+            "inherited_outer": 12918,
+            "outside": 452492,
+            "wheel_core": 10316,
+            "lamps": 4934,
+            "body_core": 22802,
+            "road_write": 20356,
+            "camera_write": 7152
+          },
+          "response": {
+            "before_width_px": 2.183050249253446,
+            "before_profiles": 21,
+            "after_width_px": 2.6118309792086905,
+            "after_profiles": 30,
+            "additional_sigma_px": 0.7000273326629923,
+            "impulse_pixels": 716
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.1376590728759766,
+                "between_wheels": 1.0032844543457031,
+                "inherited_outer": 0.19411689043045044
+              },
+              "changed_vs_lens": 19034,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.10792350769043,
+              "edge_high_frequency_pixels": 1189
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.2307307720184326,
+                "between_wheels": 1.6326930522918701,
+                "inherited_outer": 0.8061109185218811
+              },
+              "changed_vs_lens": 5027,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 7.262632846832275,
+              "edge_high_frequency_pixels": 1189
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.1376590728759766,
+                "between_wheels": 1.0032844543457031,
+                "inherited_outer": 0.19411689043045044
+              },
+              "changed_vs_lens": 24061,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 7.262632846832275,
+              "edge_high_frequency_pixels": 1189
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.2307307720184326,
+                "between_wheels": 2.772333860397339,
+                "inherited_outer": 0.9698907136917114
+              },
+              "changed_vs_lens": 46140,
+              "by_guard": {
+                "outside": 27284,
+                "wheel_core": 10062,
+                "lamps": 4613,
+                "body_core": 22707
+              },
+              "edge_high_frequency_p90_code": 13.250221252441406,
+              "edge_high_frequency_pixels": 1189
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.2307307720184326,
+                "between_wheels": 1.6326930522918701,
+                "inherited_outer": 0.8061109185218811
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.10792350769043,
+              "edge_high_frequency_pixels": 1189
+            }
+          },
+          "view": 2,
+          "station": 8,
+          "angle_deg": 45,
+          "reference_width_px": 2.7976411022569776,
+          "reference_profiles": 53,
+          "response_target_px": 2.8257752512489485,
+          "input_sha256": {
+            "r94": "78334dfbb0c49f3d6f1c7921bc5ed18ef7f79221d8de047b1edf5b0dd2a86653",
+            "r97_lens": "cb9b25289c7b4d98a51ca57891a16cb7670525e70f1a701932258abf7fa0f7b5",
+            "frozen_pose": "e16d5cd5ffebcaa3647af3530064987953a82e0388fd86fbaf4d160eb199186c",
+            "plate": "746001ab72364a46becb6232b1b654834f6daf4d5503eeeb7bb1f919158a899a"
+          },
+          "outputs_sha256": {
+            "joint": "3ff0377fd758b3ab6145363ef0d9310855217c553bc370626a6e6e10f401378f",
+            "camera": "779374b16ce99114b005a40c5d844da5cf15912daef0547c9492716de5c83633",
+            "ground": "94b15726f9e39af8ffea5978e2b22443098f113ee1798ef20eea6f3e043edca3"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 278,
+            "between_wheels": 2824,
+            "inherited_outer": 16966,
+            "outside": 446609,
+            "wheel_core": 10906,
+            "lamps": 4911,
+            "body_core": 35533,
+            "road_write": 26440,
+            "camera_write": 6951
+          },
+          "response": {
+            "before_width_px": 2.1135404756943412,
+            "before_profiles": 20,
+            "after_width_px": 2.6977115936907725,
+            "after_profiles": 32,
+            "additional_sigma_px": 0.9196378551858695,
+            "impulse_pixels": 1030
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.546863555908203,
+                "between_wheels": 0.9374242424964905,
+                "inherited_outer": 0.18037858605384827
+              },
+              "changed_vs_lens": 24906,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.206764221191406,
+              "edge_high_frequency_pixels": 1431
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.573089838027954,
+                "between_wheels": 1.5653340816497803,
+                "inherited_outer": 0.8149242401123047
+              },
+              "changed_vs_lens": 5313,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 7.78485107421875,
+              "edge_high_frequency_pixels": 1431
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.546863555908203,
+                "between_wheels": 0.9374242424964905,
+                "inherited_outer": 0.18037858605384827
+              },
+              "changed_vs_lens": 30219,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 7.78485107421875,
+              "edge_high_frequency_pixels": 1431
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.6452207565307617,
+                "between_wheels": 2.6982505321502686,
+                "inherited_outer": 1.0065093040466309
+              },
+              "changed_vs_lens": 61126,
+              "by_guard": {
+                "outside": 39460,
+                "wheel_core": 10574,
+                "lamps": 4045,
+                "body_core": 35344
+              },
+              "edge_high_frequency_p90_code": 14.442312240600586,
+              "edge_high_frequency_pixels": 1431
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.573089838027954,
+                "between_wheels": 1.5653340816497803,
+                "inherited_outer": 0.8149242401123047
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.206764221191406,
+              "edge_high_frequency_pixels": 1431
+            }
+          },
+          "view": 3,
+          "station": 14,
+          "angle_deg": 90,
+          "reference_width_px": 3.266612693874156,
+          "reference_profiles": 46,
+          "response_target_px": 3.1659257552697926,
+          "input_sha256": {
+            "r94": "c1de34fdc779ef1be839c6074cab98dc4c40d3cfe2f671b493b0cdccd25cc383",
+            "r97_lens": "af1726802e78e1a61f345a4f419113702abb2dfad24cfaf67c7eeccb9792651d",
+            "frozen_pose": "cf777fe36c44630e81d3fb634eef708cc6c0c279d38cd25791bf5e6bf6e20d8d",
+            "plate": "3cca1256aceb664f67534ed2103cde596bdf18cea131eb768808b9c67a23026b"
+          },
+          "outputs_sha256": {
+            "joint": "c92a5eb77b56ae51484f626cf29d0dc08e03fd71f521a9b00d55bf1c9152c138",
+            "camera": "34b0756cdaa02e8fd3a0d8462af9bef7fb2a38d8baca320fee75eccbeac011ce",
+            "ground": "48d8145841ffc20ef53367a47db97d843a5b1e9c6ad9939f082e37eb25d49e8f"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 31,
+            "between_wheels": 1322,
+            "inherited_outer": 7040,
+            "outside": 464324,
+            "wheel_core": 5118,
+            "lamps": 3939,
+            "body_core": 10284,
+            "road_write": 11242,
+            "camera_write": 4434
+          },
+          "response": {
+            "before_width_px": 2.7017888298601003,
+            "before_profiles": 10,
+            "after_width_px": 2.0988633934185112,
+            "after_profiles": 15,
+            "additional_sigma_px": 0.3190458191373883,
+            "impulse_pixels": 684
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.0128679275512695,
+                "between_wheels": 0.9393147826194763,
+                "inherited_outer": 0.21789959073066711
+              },
+              "changed_vs_lens": 10543,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 13.386148452758789,
+              "edge_high_frequency_pixels": 880
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 1.975825309753418,
+                "between_wheels": 1.498016357421875,
+                "inherited_outer": 0.8258334398269653
+              },
+              "changed_vs_lens": 620,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.588747024536133,
+              "edge_high_frequency_pixels": 880
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.0128679275512695,
+                "between_wheels": 0.9393147826194763,
+                "inherited_outer": 0.21789959073066711
+              },
+              "changed_vs_lens": 11163,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.588747024536133,
+              "edge_high_frequency_pixels": 880
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.134235382080078,
+                "between_wheels": 2.610839605331421,
+                "inherited_outer": 1.04221773147583
+              },
+              "changed_vs_lens": 24942,
+              "by_guard": {
+                "outside": 14234,
+                "wheel_core": 4970,
+                "lamps": 3686,
+                "body_core": 10265
+              },
+              "edge_high_frequency_p90_code": 16.046607971191406,
+              "edge_high_frequency_pixels": 880
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 1.975825309753418,
+                "between_wheels": 1.498016357421875,
+                "inherited_outer": 0.8258334398269653
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 13.386148452758789,
+              "edge_high_frequency_pixels": 880
+            }
+          },
+          "view": 4,
+          "station": 20,
+          "angle_deg": 135,
+          "reference_width_px": 2.6941541816128396,
+          "reference_profiles": 12,
+          "response_target_px": 2.822830486613654,
+          "input_sha256": {
+            "r94": "4d61ae9c32100d9bcac369cc7249e9f2bb059d7d3a2143230304c7e7f1bc69be",
+            "r97_lens": "577035844e070f621a9aecf9419e3a9ff05dfa756249abf6c8c28bc5af66efa5",
+            "frozen_pose": "ddf5faffadb6492131110b6ed3ea69d9f2c235b160ef5f8665fdd467b294482a",
+            "plate": "7df6f6c480ca21f3b24cf7a03bd009f66f4cdd0e84e321595422df0996f2dfad"
+          },
+          "outputs_sha256": {
+            "joint": "f544753659e349a28808fef108accfe25791f9b966923ec2aadcdef688f77f0a",
+            "camera": "cad99cd4159cfb7efcf8d1e5c9cb07d8f03174eb2a253d985c4025fe4a47b711",
+            "ground": "064d9171cf6badf22354f050b80c40c79a9d0fa91c0ba13ad0f435012e48061f"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 419,
+            "between_wheels": 3294,
+            "inherited_outer": 15985,
+            "outside": 450885,
+            "wheel_core": 7889,
+            "lamps": 6977,
+            "body_core": 17430,
+            "road_write": 26111,
+            "camera_write": 3004
+          },
+          "response": {
+            "before_width_px": 3.0989243169339966,
+            "before_profiles": 8,
+            "after_width_px": 3.1937877386451183,
+            "after_profiles": 9,
+            "additional_sigma_px": 0.0,
+            "impulse_pixels": 208
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.1751890182495117,
+                "between_wheels": 0.8668337464332581,
+                "inherited_outer": 0.38379842042922974
+              },
+              "changed_vs_lens": 24052,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.754273414611816,
+              "edge_high_frequency_pixels": 324
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 2.1992850303649902,
+                "between_wheels": 1.2149839401245117,
+                "inherited_outer": 0.9506222605705261
+              },
+              "changed_vs_lens": 125,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.770601272583008,
+              "edge_high_frequency_pixels": 324
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.1751890182495117,
+                "between_wheels": 0.8668337464332581,
+                "inherited_outer": 0.38379842042922974
+              },
+              "changed_vs_lens": 24177,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.770601272583008,
+              "edge_high_frequency_pixels": 324
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.4542324542999268,
+                "between_wheels": 2.3230299949645996,
+                "inherited_outer": 1.0964874029159546
+              },
+              "changed_vs_lens": 36971,
+              "by_guard": {
+                "outside": 19883,
+                "wheel_core": 7861,
+                "lamps": 6408,
+                "body_core": 17423
+              },
+              "edge_high_frequency_p90_code": 16.093271255493164,
+              "edge_high_frequency_pixels": 324
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 2.1992850303649902,
+                "between_wheels": 1.2149839401245117,
+                "inherited_outer": 0.9506222605705261
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 11.754273414611816,
+              "edge_high_frequency_pixels": 324
+            }
+          },
+          "view": 5,
+          "station": 26,
+          "angle_deg": 180,
+          "reference_width_px": 3.019588277638082,
+          "reference_profiles": 8,
+          "response_target_px": 2.9427604092369304,
+          "input_sha256": {
+            "r94": "1a010f5b77c9143f6627cd8b2ec67f3930bdb4c17fdf1595f2b1d0dacacf42f9",
+            "r97_lens": "1f89ef63fb02e0f4db469860ee0a0911355230295ba128515b8d14d284f7cc8b",
+            "frozen_pose": "1340adcf1f9479025944e72abcc0ae44e11c1172deea0023009ddd84ba297855",
+            "plate": "a6f86ae26c30320243bee9144fb7492895888ed33753afe0f12362f58192ca6e"
+          },
+          "outputs_sha256": {
+            "joint": "eae1bda2a3844379c9a8f6a7cb2674beb1177d5bb76b196e827d8058db3ad0d6",
+            "camera": "d90932fba94e1adcfa2c9f6e5026004c67c9b35cb3bbb3b25619c948764183bd",
+            "ground": "fe2e0e0aad16322d51a6628e7cbfbacc928c4a277df825fca4f06fc5a34f139a"
+          }
+        },
+        {
+          "scope_pixels": {
+            "contact": 182,
+            "between_wheels": 2112,
+            "inherited_outer": 17657,
+            "outside": 447315,
+            "wheel_core": 11636,
+            "lamps": 5415,
+            "body_core": 38375,
+            "road_write": 26546,
+            "camera_write": 6139
+          },
+          "response": {
+            "before_width_px": 2.678091904575334,
+            "before_profiles": 6,
+            "after_width_px": 2.7192503971660216,
+            "after_profiles": 11,
+            "additional_sigma_px": 0.31390005219652,
+            "impulse_pixels": 692
+          },
+          "branches": {
+            "ground": {
+              "road_ev": {
+                "contact": 2.039374351501465,
+                "between_wheels": 0.9288362264633179,
+                "inherited_outer": 0.17681656777858734
+              },
+              "changed_vs_lens": 25031,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 12.280904769897461,
+              "edge_high_frequency_pixels": 1047
+            },
+            "camera": {
+              "road_ev": {
+                "contact": 1.9086169004440308,
+                "between_wheels": 1.5203001499176025,
+                "inherited_outer": 0.7803007364273071
+              },
+              "changed_vs_lens": 615,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.856613159179688,
+              "edge_high_frequency_pixels": 1047
+            },
+            "joint": {
+              "road_ev": {
+                "contact": 2.039374351501465,
+                "between_wheels": 0.9288362264633179,
+                "inherited_outer": 0.17681656777858734
+              },
+              "changed_vs_lens": 25646,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 9.858259201049805,
+              "edge_high_frequency_pixels": 1047
+            },
+            "R94": {
+              "road_ev": {
+                "contact": 2.039374351501465,
+                "between_wheels": 2.5958080291748047,
+                "inherited_outer": 0.9131987690925598
+              },
+              "changed_vs_lens": 61874,
+              "by_guard": {
+                "outside": 41329,
+                "wheel_core": 11383,
+                "lamps": 4298,
+                "body_core": 38155
+              },
+              "edge_high_frequency_p90_code": 12.311705589294434,
+              "edge_high_frequency_pixels": 1047
+            },
+            "R97 lens": {
+              "road_ev": {
+                "contact": 1.9086169004440308,
+                "between_wheels": 1.5203001499176025,
+                "inherited_outer": 0.7803007364273071
+              },
+              "changed_vs_lens": 0,
+              "by_guard": {
+                "outside": 0,
+                "wheel_core": 0,
+                "lamps": 0,
+                "body_core": 0
+              },
+              "edge_high_frequency_p90_code": 12.280904769897461,
+              "edge_high_frequency_pixels": 1047
+            }
+          },
+          "view": 6,
+          "station": 32,
+          "angle_deg": -90,
+          "reference_width_px": 2.712124964523346,
+          "reference_profiles": 24,
+          "response_target_px": 2.796334846847996,
+          "input_sha256": {
+            "r94": "522b1f91dc36312f12f38568691e753fe5a6241632c6fd467d88776ff77ceb88",
+            "r97_lens": "fbb282ab30a4887c503f619d8159496748cf890ddd68a84be2d08cd2b09f2c4e",
+            "frozen_pose": "37af7e39591414da446d71849dc5344e35875444f34a7ede89b59313e951a2fa",
+            "plate": "714d144b44d803fcb94c69bda4554e8793efc85de8693b32a73eee4082eb0dc7"
+          },
+          "outputs_sha256": {
+            "joint": "5fca3fb81110506962150809306245534639c9d96e73dda72673ca10040e73aa",
+            "camera": "57798163c10051b6f50557e9dfc53b6a8f35814d05a91b0efb0ace1e4a8fa2c5",
+            "ground": "3e9d68211dc340b0b5981443487ff6615c2f9c6b2fbe96cd5184d96fe16b0db2"
+          }
+        }
+      ],
+      "seconds": 2.2642229159828275,
+      "calibration_sha256": {
+        "witness_stations": "90394665793009d7e2d0ff33beb6609e1d60f197ed6c3f3c7c14dd610d0207c6",
+        "frozen_camera_report": "90394665793009d7e2d0ff33beb6609e1d60f197ed6c3f3c7c14dd610d0207c6",
+        "frozen_wheel_centers": "1067d61e816948d61d935298bd0044e983a697d41d9a3fb9f8a97cefdbdbe59e",
+        "road_plane": "08fa64baaf01136f2f834736e46d164f46873bc0fb73dd6caa9b0123369bd4db",
+        "camera_intrinsics": "e3634a1bafe376e91afee63370f899a16cedf37233b037f111b9bc404df292ac"
+      }
+    }
+  },
+  "seconds": 5.374556125025265
+}
