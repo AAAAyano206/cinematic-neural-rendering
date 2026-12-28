@@ -1,0 +1,656 @@
+{
+  "task_id": "r109-same-car-witness-cpu",
+  "folds": [
+    {
+      "fold": 1,
+      "reference": 38,
+      "training_views": 74,
+      "holdout_views": 6,
+      "parts": {
+        "door": {
+          "query_rays": 4284,
+          "passed_rays": 194,
+          "proxy_depth_le_40mm": 0,
+          "proxy_depth_rays": 194,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 2,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.2556958867394619,
+            -0.203748480758062
+          ],
+          "eligible_views_equal_weight_mae": {
+            "track_median": 0.009037003352392818,
+            "nearest_training_ray": 0.007092657548714455,
+            "fresnel_proxy": 0.007924991605893814,
+            "elevation_control": 0.02676686377068649
+          },
+          "views": [
+            {
+              "view": 41,
+              "query_rays": 714,
+              "passed_rays": 79,
+              "proxy_depth_rays": 79,
+              "proxy_depth_abs_median_m": 0.760244994195763,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.009850596484710933,
+                "nearest_training_ray": 0.009325390281271648,
+                "fresnel_proxy": 0.004677963734335324,
+                "elevation_control": 0.008530303349808564
+              }
+            },
+            {
+              "view": 84,
+              "query_rays": 714,
+              "passed_rays": 115,
+              "proxy_depth_rays": 115,
+              "proxy_depth_abs_median_m": 0.5818189286987657,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.008223410220074702,
+                "nearest_training_ray": 0.004859924816157263,
+                "fresnel_proxy": 0.011172019477452305,
+                "elevation_control": 0.04500342419156441
+              }
+            },
+            {
+              "view": 85,
+              "query_rays": 714,
+              "passed_rays": 0
+            },
+            {
+              "view": 86,
+              "query_rays": 714,
+              "passed_rays": 0
+            },
+            {
+              "view": 127,
+              "query_rays": 714,
+              "passed_rays": 0
+            },
+            {
+              "view": 128,
+              "query_rays": 714,
+              "passed_rays": 0
+            }
+          ]
+        },
+        "glass": {
+          "query_rays": 588,
+          "passed_rays": 22,
+          "proxy_depth_le_40mm": 0,
+          "proxy_depth_rays": 22,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 0,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.3270135242306504,
+            -1.0
+          ],
+          "eligible_views_equal_weight_mae": {},
+          "views": [
+            {
+              "view": 41,
+              "query_rays": 98,
+              "passed_rays": 6,
+              "proxy_depth_rays": 6,
+              "proxy_depth_abs_median_m": 0.7526031216069813,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.22778463163450394,
+                "nearest_training_ray": 0.03454668427217988,
+                "fresnel_proxy": 0.10889575122298767,
+                "elevation_control": 0.23294357783841965
+              }
+            },
+            {
+              "view": 84,
+              "query_rays": 98,
+              "passed_rays": 16,
+              "proxy_depth_rays": 16,
+              "proxy_depth_abs_median_m": 0.5836825712545954,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.1381465403929716,
+                "nearest_training_ray": 0.07879742074895013,
+                "fresnel_proxy": 0.13671349794691917,
+                "elevation_control": 0.2250267726522935
+              }
+            },
+            {
+              "view": 85,
+              "query_rays": 98,
+              "passed_rays": 0
+            },
+            {
+              "view": 86,
+              "query_rays": 98,
+              "passed_rays": 0
+            },
+            {
+              "view": 127,
+              "query_rays": 98,
+              "passed_rays": 0
+            },
+            {
+              "view": 128,
+              "query_rays": 98,
+              "passed_rays": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "reference": 38,
+      "training_views": 77,
+      "holdout_views": 6,
+      "parts": {
+        "door": {
+          "query_rays": 1866,
+          "passed_rays": 256,
+          "proxy_depth_le_40mm": 0,
+          "proxy_depth_rays": 256,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 2,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.2586971478878619,
+            -0.16773332688767317
+          ],
+          "eligible_views_equal_weight_mae": {
+            "track_median": 0.006800338345072889,
+            "nearest_training_ray": 0.0026958885164877888,
+            "fresnel_proxy": 0.015631886143540493,
+            "elevation_control": 0.013088732724898538
+          },
+          "views": [
+            {
+              "view": 35,
+              "query_rays": 311,
+              "passed_rays": 75,
+              "proxy_depth_rays": 75,
+              "proxy_depth_abs_median_m": 0.33744600459179025,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.0066829590404034085,
+                "nearest_training_ray": 0.0026634990122445866,
+                "fresnel_proxy": 0.01908154309863291,
+                "elevation_control": 0.014778466206512396
+              }
+            },
+            {
+              "view": 36,
+              "query_rays": 311,
+              "passed_rays": 181,
+              "proxy_depth_rays": 181,
+              "proxy_depth_abs_median_m": 0.35906848566412886,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.00691771764974237,
+                "nearest_training_ray": 0.002728278020730991,
+                "fresnel_proxy": 0.012182229188448074,
+                "elevation_control": 0.011398999243284679
+              }
+            },
+            {
+              "view": 79,
+              "query_rays": 311,
+              "passed_rays": 0
+            },
+            {
+              "view": 80,
+              "query_rays": 311,
+              "passed_rays": 0
+            },
+            {
+              "view": 122,
+              "query_rays": 311,
+              "passed_rays": 0
+            },
+            {
+              "view": 123,
+              "query_rays": 311,
+              "passed_rays": 0
+            }
+          ]
+        },
+        "glass": {
+          "query_rays": 930,
+          "passed_rays": 0,
+          "proxy_depth_le_40mm": 0,
+          "proxy_depth_rays": 0,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 0,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.3625649848876041,
+            -1.0
+          ],
+          "eligible_views_equal_weight_mae": {},
+          "views": [
+            {
+              "view": 35,
+              "query_rays": 155,
+              "passed_rays": 0
+            },
+            {
+              "view": 36,
+              "query_rays": 155,
+              "passed_rays": 0
+            },
+            {
+              "view": 79,
+              "query_rays": 155,
+              "passed_rays": 0
+            },
+            {
+              "view": 80,
+              "query_rays": 155,
+              "passed_rays": 0
+            },
+            {
+              "view": 122,
+              "query_rays": 155,
+              "passed_rays": 0
+            },
+            {
+              "view": 123,
+              "query_rays": 155,
+              "passed_rays": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "reference": 98,
+      "training_views": 81,
+      "holdout_views": 3,
+      "parts": {
+        "door": {
+          "query_rays": 2654,
+          "passed_rays": 1849,
+          "proxy_depth_le_40mm": 1181,
+          "proxy_depth_rays": 1849,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 3,
+          "passes_fold_coverage": true,
+          "coefficient": [
+            0.2005566269201187,
+            -0.16142034614717293
+          ],
+          "eligible_views_equal_weight_mae": {
+            "track_median": 0.020147856292569783,
+            "nearest_training_ray": 0.01770841528015767,
+            "fresnel_proxy": 0.022107603397945153,
+            "elevation_control": 0.019876342381319672
+          },
+          "views": [
+            {
+              "view": 56,
+              "query_rays": 860,
+              "passed_rays": 269,
+              "proxy_depth_rays": 269,
+              "proxy_depth_abs_median_m": 0.06618863625160601,
+              "proxy_depth_le_40mm": 5,
+              "linear_luma_mae": {
+                "track_median": 0.017035137897409992,
+                "nearest_training_ray": 0.009692340602913406,
+                "fresnel_proxy": 0.01886748223309229,
+                "elevation_control": 0.018496001359713216
+              }
+            },
+            {
+              "view": 99,
+              "query_rays": 897,
+              "passed_rays": 862,
+              "proxy_depth_rays": 862,
+              "proxy_depth_abs_median_m": 0.02826741519040142,
+              "proxy_depth_le_40mm": 586,
+              "linear_luma_mae": {
+                "track_median": 0.020352177376779797,
+                "nearest_training_ray": 0.017658976286064852,
+                "fresnel_proxy": 0.022430350737636884,
+                "elevation_control": 0.02270380096378256
+              }
+            },
+            {
+              "view": 100,
+              "query_rays": 897,
+              "passed_rays": 718,
+              "proxy_depth_rays": 718,
+              "proxy_depth_abs_median_m": 0.026578362523786148,
+              "proxy_depth_le_40mm": 590,
+              "linear_luma_mae": {
+                "track_median": 0.02305625360351957,
+                "nearest_training_ray": 0.025773928951494746,
+                "fresnel_proxy": 0.025024977223106287,
+                "elevation_control": 0.018429224820463233
+              }
+            }
+          ]
+        },
+        "glass": {
+          "query_rays": 1071,
+          "passed_rays": 194,
+          "proxy_depth_le_40mm": 138,
+          "proxy_depth_rays": 194,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 1,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.11764897017124336,
+            0.23572847796503002
+          ],
+          "eligible_views_equal_weight_mae": {
+            "track_median": 0.057398205475091495,
+            "nearest_training_ray": 0.08002965899138637,
+            "fresnel_proxy": 0.06645988133395817,
+            "elevation_control": 0.06077575620490941
+          },
+          "views": [
+            {
+              "view": 56,
+              "query_rays": 357,
+              "passed_rays": 41,
+              "proxy_depth_rays": 41,
+              "proxy_depth_abs_median_m": 0.0673102032463287,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.052762756655226214,
+                "nearest_training_ray": 0.06677375008101068,
+                "fresnel_proxy": 0.045970551532567995,
+                "elevation_control": 0.06067947955150056
+              }
+            },
+            {
+              "view": 99,
+              "query_rays": 357,
+              "passed_rays": 0
+            },
+            {
+              "view": 100,
+              "query_rays": 357,
+              "passed_rays": 153,
+              "proxy_depth_rays": 153,
+              "proxy_depth_abs_median_m": 0.011168972275423723,
+              "proxy_depth_le_40mm": 138,
+              "linear_luma_mae": {
+                "track_median": 0.057398205475091495,
+                "nearest_training_ray": 0.08002965899138637,
+                "fresnel_proxy": 0.06645988133395817,
+                "elevation_control": 0.06077575620490941
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "reference": 98,
+      "training_views": 77,
+      "holdout_views": 8,
+      "parts": {
+        "door": {
+          "query_rays": 10509,
+          "passed_rays": 12,
+          "proxy_depth_le_40mm": 0,
+          "proxy_depth_rays": 12,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 0,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.17343179018477733,
+            -0.18451687061160502
+          ],
+          "eligible_views_equal_weight_mae": {},
+          "views": [
+            {
+              "view": 8,
+              "query_rays": 1302,
+              "passed_rays": 12,
+              "proxy_depth_rays": 12,
+              "proxy_depth_abs_median_m": 0.18337060478788395,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.03192730698682201,
+                "nearest_training_ray": 0.0304075084792573,
+                "fresnel_proxy": 0.02461709479541777,
+                "elevation_control": 0.01848698732872205
+              }
+            },
+            {
+              "view": 9,
+              "query_rays": 1325,
+              "passed_rays": 0
+            },
+            {
+              "view": 10,
+              "query_rays": 1325,
+              "passed_rays": 0
+            },
+            {
+              "view": 52,
+              "query_rays": 1312,
+              "passed_rays": 0
+            },
+            {
+              "view": 53,
+              "query_rays": 1325,
+              "passed_rays": 0
+            },
+            {
+              "view": 95,
+              "query_rays": 1270,
+              "passed_rays": 0
+            },
+            {
+              "view": 96,
+              "query_rays": 1325,
+              "passed_rays": 0
+            },
+            {
+              "view": 97,
+              "query_rays": 1325,
+              "passed_rays": 0
+            }
+          ]
+        },
+        "glass": {
+          "query_rays": 2992,
+          "passed_rays": 73,
+          "proxy_depth_le_40mm": 0,
+          "proxy_depth_rays": 73,
+          "rays_per_view_minimum": 50,
+          "eligible_views": 1,
+          "passes_fold_coverage": false,
+          "coefficient": [
+            0.10580352706880089,
+            0.3266237446423597
+          ],
+          "eligible_views_equal_weight_mae": {
+            "track_median": 0.18862996002105697,
+            "nearest_training_ray": 0.14855194983655462,
+            "fresnel_proxy": 0.19175305712913956,
+            "elevation_control": 0.24587621019270603
+          },
+          "views": [
+            {
+              "view": 8,
+              "query_rays": 374,
+              "passed_rays": 60,
+              "proxy_depth_rays": 60,
+              "proxy_depth_abs_median_m": 0.08037027567040335,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.18862996002105697,
+                "nearest_training_ray": 0.14855194983655462,
+                "fresnel_proxy": 0.19175305712913956,
+                "elevation_control": 0.24587621019270603
+              }
+            },
+            {
+              "view": 9,
+              "query_rays": 374,
+              "passed_rays": 13,
+              "proxy_depth_rays": 13,
+              "proxy_depth_abs_median_m": 0.11604121029280243,
+              "proxy_depth_le_40mm": 0,
+              "linear_luma_mae": {
+                "track_median": 0.2375175574551758,
+                "nearest_training_ray": 0.21377830348610266,
+                "fresnel_proxy": 0.225643492407432,
+                "elevation_control": 0.24363373240905456
+              }
+            },
+            {
+              "view": 10,
+              "query_rays": 374,
+              "passed_rays": 0
+            },
+            {
+              "view": 52,
+              "query_rays": 374,
+              "passed_rays": 0
+            },
+            {
+              "view": 53,
+              "query_rays": 374,
+              "passed_rays": 0
+            },
+            {
+              "view": 95,
+              "query_rays": 374,
+              "passed_rays": 0
+            },
+            {
+              "view": 96,
+              "query_rays": 374,
+              "passed_rays": 0
+            },
+            {
+              "view": 97,
+              "query_rays": 374,
+              "passed_rays": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "reference_rgb_size": [
+    960,
+    720
+  ],
+  "original_depth_size": [
+    256,
+    192
+  ],
+  "depth_gate_m": 0.04,
+  "roundtrip_px": 6,
+  "capture_scan_sha256": "9da756d10d8a14e473268abb564a40a977f33853ce98d9170fa3139394d6adb1",
+  "target_projection": [
+    {
+      "view": 2,
+      "source_side_sign": 1,
+      "glass": {
+        "supported_source_tracks": 21,
+        "in_frame": 21,
+        "in_expected_edit_region": 20,
+        "in_other_edit_region": 0
+      },
+      "door": {
+        "supported_source_tracks": 291,
+        "in_frame": 291,
+        "in_expected_edit_region": 281,
+        "in_other_edit_region": 0
+      }
+    },
+    {
+      "view": 3,
+      "source_side_sign": 1,
+      "glass": {
+        "supported_source_tracks": 21,
+        "in_frame": 21,
+        "in_expected_edit_region": 18,
+        "in_other_edit_region": 0
+      },
+      "door": {
+        "supported_source_tracks": 291,
+        "in_frame": 291,
+        "in_expected_edit_region": 291,
+        "in_other_edit_region": 0
+      }
+    },
+    {
+      "view": 4,
+      "source_side_sign": 1,
+      "glass": {
+        "supported_source_tracks": 21,
+        "in_frame": 21,
+        "in_expected_edit_region": 21,
+        "in_other_edit_region": 0
+      },
+      "door": {
+        "supported_source_tracks": 291,
+        "in_frame": 291,
+        "in_expected_edit_region": 17,
+        "in_other_edit_region": 0
+      }
+    },
+    {
+      "view": 6,
+      "source_side_sign": -1,
+      "glass": {
+        "supported_source_tracks": 229,
+        "in_frame": 229,
+        "in_expected_edit_region": 229,
+        "in_other_edit_region": 0
+      },
+      "door": {
+        "supported_source_tracks": 866,
+        "in_frame": 866,
+        "in_expected_edit_region": 866,
+        "in_other_edit_region": 0
+      }
+    }
+  ],
+  "old_wheel_guards": [
+    {
+      "view": "01",
+      "wheel_pixels": 2649,
+      "changed_wheel_pixels": 0
+    },
+    {
+      "view": "02",
+      "wheel_pixels": 5792,
+      "changed_wheel_pixels": 0
+    },
+    {
+      "view": "03",
+      "wheel_pixels": 8705,
+      "changed_wheel_pixels": 0
+    },
+    {
+      "view": "04",
+      "wheel_pixels": 3446,
+      "changed_wheel_pixels": 0
+    },
+    {
+      "view": "05",
+      "wheel_pixels": 2987,
+      "changed_wheel_pixels": 0
+    },
+    {
+      "view": "06",
+      "wheel_pixels": 9233,
+      "changed_wheel_pixels": 0
+    }
+  ],
+  "elapsed_s": 0.3636965839541517
+}
