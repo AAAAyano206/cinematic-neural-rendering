@@ -87,3 +87,5 @@ OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_offline t
 ## R104 · 固定深度几何上的有界外观
 
 [独立训练、渲染与评分入口](neural104/README.md) · [实测分数与覆盖图](neural104/holdout-metrics.png) · [逐角数据](neural104/results.json)。同辆实车四折训练，共 23 个留出机位。门板唯一达到覆盖门槛的第 3 折，几何网络 RGB MAE **14.49**、最近视线 **14.47**、去几何网络 **13.69**。GPU 执行回执、数据合约和复跑命令随实验归档。实拍和逐像素渲染留在私有工作区。
+
+[P1 R114 · 双视图导流片几何与重投影](r114/)
