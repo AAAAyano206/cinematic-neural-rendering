@@ -77,3 +77,7 @@ OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_offline t
 [训练代码](paired/radiance.py)保留 R96 的共享网络。[第二阶段](paired/calibrate.py)冻结网络，从训练折内学习街道偏移和增益，另测额外一阶角度项。运行 `python paired/calibrate.py CACHE OUTPUT 1` 测第一角。每折重训一次，输出两种响应头的系数和逐图误差。输入残差截断在 ±15，输出变化限于 ±8。位置特征和训练种子沿用上一轮。
 
 `python3 paired/report.py paired/97 97` 复算 12 张留出。共享复跑、街道响应、再加方向分别为 17.98、17.73、17.88。后两组各有九张改善，弯街正前、正侧、正后退化。图像仍缺少灯和轮辐。这只说明对生成颜色的回归略有改善，无法从中推断材料的物理属性。
+
+## R98 · 零部件条件留出
+
+[按车门表面点隔离训练视角的实测](parts98/README.md)。覆盖不足，当前部件模型未胜过最近视线基线。
