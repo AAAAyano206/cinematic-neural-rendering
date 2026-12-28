@@ -1,0 +1,681 @@
+{
+ "mode": "feature",
+ "street": "arc",
+ "seconds": 3.9830572605133057,
+ "points": 1334754,
+ "shared_weight": 0.0,
+ "shots": [
+  {
+   "view": 1,
+   "angle": 0,
+   "box": [
+    323,
+    397,
+    504,
+    547
+   ],
+   "registration": {
+    "version": 1,
+    "ok": true,
+    "method": "similarity_ecc",
+    "fallback": null,
+    "scale": 1.0177908587393574,
+    "rotation_deg": 0.17265225420583738,
+    "translation": [
+     -5.824294841203777,
+     -9.295794912502304
+    ],
+    "center_shift": [
+     0.0827113898633911,
+     0.3674955436954974
+    ],
+    "box": [
+     323,
+     397,
+     504,
+     547
+    ],
+    "coarse_shift": [
+     0.0,
+     0.0
+    ],
+    "coarse_peak_ncc": 0.7164849042892456,
+    "corr_before": 0.7164848145797738,
+    "corr_after": 0.7363488909931213,
+    "corr_gain": 0.01986407641334753,
+    "mae_before": 22.584392482537908,
+    "mae_after": 21.63991747655853,
+    "edge_support_before": 0.705955326941605,
+    "edge_support_after": 0.7381981773952739,
+    "ecc_rho": 0.7427043788428077,
+    "ecc_iterations": 43,
+    "ecc_converged": true,
+    "candidates": [
+     {
+      "method": "identity",
+      "corr": 0.7164848145797738,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "template_translation",
+      "corr": 0.7164848145797738,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "similarity_ecc",
+      "corr": 0.7363488909931213,
+      "scale": 1.0177908587393574,
+      "rotation_deg": 0.17265225420583738,
+      "center_shift": [
+       0.0827113898633911,
+       0.3674955436954974
+      ],
+      "plausible": true
+     }
+    ],
+    "flow_tracks": 51,
+    "flow_inliers": 10,
+    "flow_inlier_ratio": 0.19607843137254902,
+    "flow_median_residual_px": 2.3403675211879484,
+    "flow_refit": {
+     "scale": 1.0159999554109398,
+     "rotation_deg": -0.10063121932366681,
+     "center_shift": [
+      -1.0782414332978192,
+      1.6373831235750913
+     ],
+     "inliers": 20
+    }
+   },
+   "affine": [
+    [
+     1.0177862644195557,
+     -0.0030669558327645063,
+     -5.8242950439453125
+    ],
+    [
+     0.0030669558327645063,
+     1.0177862644195557,
+     -9.295794486999512
+    ]
+   ],
+   "mask_ratio": 0.9627541899681091,
+   "visible_points": 33491,
+   "covered": 0.9626694321632385,
+   "changed_outside": 0,
+   "change": 23.942003248182385
+  },
+  {
+   "view": 2,
+   "angle": 45,
+   "box": [
+    232,
+    395,
+    554,
+    542
+   ],
+   "registration": {
+    "version": 1,
+    "ok": true,
+    "method": "similarity_ecc",
+    "fallback": null,
+    "scale": 1.0435890689846052,
+    "rotation_deg": 0.09113725739794241,
+    "translation": [
+     -11.478242185352574,
+     -19.42083498324996
+    ],
+    "center_shift": [
+     4.874042797625066,
+     1.6523971611923116
+    ],
+    "box": [
+     232,
+     395,
+     554,
+     542
+    ],
+    "coarse_shift": [
+     3.0,
+     -1.0
+    ],
+    "coarse_peak_ncc": 0.8066944479942322,
+    "corr_before": 0.7954421785695329,
+    "corr_after": 0.8451043532077032,
+    "corr_gain": 0.04966217463817024,
+    "mae_before": 19.45230756604736,
+    "mae_after": 17.411336641897776,
+    "edge_support_before": 0.7160456055914339,
+    "edge_support_after": 0.7803517651070222,
+    "ecc_rho": 0.8664326653329942,
+    "ecc_iterations": 140,
+    "ecc_converged": false,
+    "candidates": [
+     {
+      "method": "identity",
+      "corr": 0.7954421785695329,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "template_translation",
+      "corr": 0.8066945344635447,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       3.0,
+       -1.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "similarity_ecc",
+      "corr": 0.8451043532077032,
+      "scale": 1.0435890689846052,
+      "rotation_deg": 0.09113725739794241,
+      "center_shift": [
+       4.874042797625066,
+       1.6523971611923116
+      ],
+      "plausible": true
+     }
+    ],
+    "flow_tracks": 127,
+    "flow_inliers": 42,
+    "flow_inlier_ratio": 0.33070866141732286,
+    "flow_median_residual_px": 1.8218177442465209,
+    "flow_refit": {
+     "scale": 1.0493389979513856,
+     "rotation_deg": -0.002066617267498494,
+     "center_shift": [
+      6.378495644033421,
+      2.0298177876246086
+     ],
+     "inliers": 50
+    }
+   },
+   "affine": [
+    [
+     1.0435878038406372,
+     -0.00165997922886163,
+     -11.478241920471191
+    ],
+    [
+     0.00165997922886163,
+     1.0435878038406372,
+     -19.420835494995117
+    ]
+   ],
+   "mask_ratio": 0.9915786385536194,
+   "visible_points": 47524,
+   "covered": 0.9915193319320679,
+   "changed_outside": 0,
+   "change": 19.292011617210836
+  },
+  {
+   "view": 3,
+   "angle": 90,
+   "box": [
+    179,
+    401,
+    654,
+    567
+   ],
+   "registration": {
+    "version": 1,
+    "ok": true,
+    "method": "similarity_ecc",
+    "fallback": null,
+    "scale": 1.021688244747895,
+    "rotation_deg": 0.4508447498013074,
+    "translation": [
+     -4.382750174801797,
+     -13.68884270690991
+    ],
+    "center_shift": [
+     0.7462082270880614,
+     0.14132792181453624
+    ],
+    "box": [
+     179,
+     401,
+     654,
+     567
+    ],
+    "coarse_shift": [
+     -2.0,
+     -1.0
+    ],
+    "coarse_peak_ncc": 0.714823842048645,
+    "corr_before": 0.6920375429053713,
+    "corr_after": 0.7460940924808318,
+    "corr_gain": 0.054056549575460466,
+    "mae_before": 22.3559453564495,
+    "mae_after": 20.642218466093404,
+    "edge_support_before": 0.6805552333000766,
+    "edge_support_after": 0.7142835204910497,
+    "ecc_rho": 0.7652326852886872,
+    "ecc_iterations": 140,
+    "ecc_converged": false,
+    "candidates": [
+     {
+      "method": "identity",
+      "corr": 0.6920375429053713,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "template_translation",
+      "corr": 0.7148237900242045,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       -2.0,
+       -1.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "similarity_ecc",
+      "corr": 0.7460940924808318,
+      "scale": 1.021688244747895,
+      "rotation_deg": 0.4508447498013074,
+      "center_shift": [
+       0.7462082270880614,
+       0.14132792181453624
+      ],
+      "plausible": true
+     }
+    ],
+    "flow_tracks": 121,
+    "flow_inliers": 35,
+    "flow_inlier_ratio": 0.2892561983471074,
+    "flow_median_residual_px": 3.22832584847472,
+    "flow_refit": {
+     "scale": 1.0126145118725145,
+     "rotation_deg": 0.13048700256139328,
+     "center_shift": [
+      -0.8397485387760071,
+      -0.3071458004232568
+     ],
+     "inliers": 42
+    }
+   },
+   "affine": [
+    [
+     1.0216566324234009,
+     -0.008039301261305809,
+     -4.382750034332275
+    ],
+    [
+     0.008039301261305809,
+     1.0216566324234009,
+     -13.6888427734375
+    ]
+   ],
+   "mask_ratio": 0.9896530508995056,
+   "visible_points": 81687,
+   "covered": 0.9896306991577148,
+   "changed_outside": 0,
+   "change": 23.171025556732538
+  },
+  {
+   "view": 4,
+   "angle": 135,
+   "box": [
+    267,
+    402,
+    600,
+    546
+   ],
+   "registration": {
+    "version": 1,
+    "ok": true,
+    "method": "similarity_ecc",
+    "fallback": null,
+    "scale": 1.0204053658278278,
+    "rotation_deg": 0.8182516052276415,
+    "translation": [
+     -3.667381964877119,
+     -14.531445766179903
+    ],
+    "center_shift": [
+     -1.7739401927526046,
+     1.4083817148670619
+    ],
+    "box": [
+     267,
+     402,
+     600,
+     546
+    ],
+    "coarse_shift": [
+     -2.0,
+     1.0
+    ],
+    "coarse_peak_ncc": 0.7153393626213074,
+    "corr_before": 0.7118550049891097,
+    "corr_after": 0.7334483250986497,
+    "corr_gain": 0.02159332010953996,
+    "mae_before": 24.8708258566686,
+    "mae_after": 24.110254874061724,
+    "edge_support_before": 0.7526483088372224,
+    "edge_support_after": 0.7578715295402437,
+    "ecc_rho": 0.7506598879449818,
+    "ecc_iterations": 140,
+    "ecc_converged": false,
+    "candidates": [
+     {
+      "method": "identity",
+      "corr": 0.7118550049891097,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "template_translation",
+      "corr": 0.715339297052248,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       -2.0,
+       1.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "similarity_ecc",
+      "corr": 0.7334483250986497,
+      "scale": 1.0204053658278278,
+      "rotation_deg": 0.8182516052276415,
+      "center_shift": [
+       -1.7739401927526046,
+       1.4083817148670619
+      ],
+      "plausible": true
+     }
+    ],
+    "flow_tracks": 92,
+    "flow_inliers": 28,
+    "flow_inlier_ratio": 0.30434782608695654,
+    "flow_median_residual_px": 3.572633728565812,
+    "flow_refit": {
+     "scale": 1.011830786533026,
+     "rotation_deg": 0.6122570137005046,
+     "center_shift": [
+      -1.497698374295112,
+      2.2510167329611477
+     ],
+     "inliers": 30
+    }
+   },
+   "affine": [
+    [
+     1.020301342010498,
+     -0.014572101645171642,
+     -3.667382001876831
+    ],
+    [
+     0.014572101645171642,
+     1.020301342010498,
+     -14.531445503234863
+    ]
+   ],
+   "mask_ratio": 0.9909918308258057,
+   "visible_points": 51062,
+   "covered": 0.9909896850585938,
+   "changed_outside": 0,
+   "change": 25.679021281301207
+  },
+  {
+   "view": 5,
+   "angle": 180,
+   "box": [
+    316,
+    403,
+    500,
+    543
+   ],
+   "registration": {
+    "version": 1,
+    "ok": true,
+    "method": "similarity_ecc",
+    "fallback": null,
+    "scale": 1.075225054367786,
+    "rotation_deg": -0.7786408124973525,
+    "translation": [
+     -38.05950510694033,
+     -27.144309973769623
+    ],
+    "center_shift": [
+     -0.496861175144204,
+     2.428607317118633
+    ],
+    "box": [
+     316,
+     403,
+     500,
+     543
+    ],
+    "coarse_shift": [
+     -2.0,
+     0.0
+    ],
+    "coarse_peak_ncc": 0.756199836730957,
+    "corr_before": 0.752132069190211,
+    "corr_after": 0.7852358680322344,
+    "corr_gain": 0.03310379884202341,
+    "mae_before": 29.424596692505606,
+    "mae_after": 26.845021581730755,
+    "edge_support_before": 0.7059111535495761,
+    "edge_support_after": 0.7065424348726106,
+    "ecc_rho": 0.8016368523175715,
+    "ecc_iterations": 140,
+    "ecc_converged": false,
+    "candidates": [
+     {
+      "method": "identity",
+      "corr": 0.752132069190211,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "template_translation",
+      "corr": 0.7561997980747261,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       -2.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "similarity_ecc",
+      "corr": 0.7852358680322344,
+      "scale": 1.075225054367786,
+      "rotation_deg": -0.7786408124973525,
+      "center_shift": [
+       -0.496861175144204,
+       2.428607317118633
+      ],
+      "plausible": true
+     }
+    ],
+    "flow_tracks": 37,
+    "flow_inliers": 1,
+    "flow_inlier_ratio": 0.02702702702702703,
+    "flow_median_residual_px": 6.198267924718312,
+    "flow_refit": {
+     "scale": 1.1134441631713798,
+     "rotation_deg": 3.849254828231807,
+     "center_shift": [
+      -1.3974892403865056,
+      13.125029365389082
+     ],
+     "inliers": 7
+    }
+   },
+   "affine": [
+    [
+     1.075125813484192,
+     0.014611693099141121,
+     -38.059505462646484
+    ],
+    [
+     -0.014611693099141121,
+     1.075125813484192,
+     -27.144309997558594
+    ]
+   ],
+   "mask_ratio": 0.9893458485603333,
+   "visible_points": 34930,
+   "covered": 0.9893338084220886,
+   "changed_outside": 0,
+   "change": 28.602669918089163
+  },
+  {
+   "view": 6,
+   "angle": -90,
+   "box": [
+    165,
+    400,
+    638,
+    562
+   ],
+   "registration": {
+    "version": 1,
+    "ok": true,
+    "method": "similarity_ecc",
+    "fallback": null,
+    "scale": 0.9947358225118426,
+    "rotation_deg": 0.1515481150502117,
+    "translation": [
+     5.59114438651451,
+     0.504978544682631
+    ],
+    "center_shift": [
+     2.210627352953111,
+     -0.9723832225095634
+    ],
+    "box": [
+     165,
+     400,
+     638,
+     562
+    ],
+    "coarse_shift": [
+     2.0,
+     -1.0
+    ],
+    "coarse_peak_ncc": 0.6377198100090027,
+    "corr_before": 0.6248826845000357,
+    "corr_after": 0.6536993942679128,
+    "corr_gain": 0.02881670976787709,
+    "mae_before": 23.384970557746247,
+    "mae_after": 22.514290557380605,
+    "edge_support_before": 0.7004335720094403,
+    "edge_support_after": 0.690713710953791,
+    "ecc_rho": 0.6624458571413125,
+    "ecc_iterations": 56,
+    "ecc_converged": true,
+    "candidates": [
+     {
+      "method": "identity",
+      "corr": 0.6248826845000357,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       0.0,
+       0.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "template_translation",
+      "corr": 0.6377198127535372,
+      "scale": 1.0,
+      "rotation_deg": 0.0,
+      "center_shift": [
+       2.0,
+       -1.0
+      ],
+      "plausible": true
+     },
+     {
+      "method": "similarity_ecc",
+      "corr": 0.6536993942679128,
+      "scale": 0.9947358225118426,
+      "rotation_deg": 0.1515481150502117,
+      "center_shift": [
+       2.210627352953111,
+       -0.9723832225095634
+      ],
+      "plausible": true
+     }
+    ],
+    "flow_tracks": 90,
+    "flow_inliers": 10,
+    "flow_inlier_ratio": 0.1111111111111111,
+    "flow_median_residual_px": 2.8126050677545544,
+    "flow_refit": {
+     "scale": 0.9649933242101353,
+     "rotation_deg": 0.1951529353983483,
+     "center_shift": [
+      5.026409795647396,
+      -1.1768944188342516
+     ],
+     "inliers": 37
+    }
+   },
+   "affine": [
+    [
+     0.9947323203086853,
+     -0.0026310866232961416,
+     5.591144561767578
+    ],
+    [
+     0.0026310866232961416,
+     0.9947323203086853,
+     0.5049785375595093
+    ]
+   ],
+   "mask_ratio": 0.9891928434371948,
+   "visible_points": 81758,
+   "covered": 0.9887079000473022,
+   "changed_outside": 0,
+   "change": 30.822264207527365
+  }
+ ]
+}
