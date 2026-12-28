@@ -100,3 +100,7 @@ R95 接受上文基础数组，`baseline` 需为和 `frozen`、`plates` 同一�
 ## R98 · 真实街道成像与接地
 
 [两街复测和使用说明](evidence/r98-camera/README.md)。真实街车边沿估计成像响应，在轮下和底盘区域分别控制道路受光。
+
+## R99 · 道路接收面
+
+[同车双街与失败样例](evidence/r99/README.md) · [实现](receiver99.py) · [主仓复跑脚本](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-paired98/road)。保留轮下接触和重算外围阴影，仍未通过静帧验收。
