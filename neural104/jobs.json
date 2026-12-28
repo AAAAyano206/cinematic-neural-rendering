@@ -1,0 +1,22 @@
+{
+  "run": "R104",
+  "fit_jobs": [
+    {"id": "r104-fold-1", "fold": 1, "gpu_slot": 5, "exit": 0, "wall_s": 23},
+    {"id": "r104-fold-2", "fold": 2, "gpu_slot": 5, "exit": 0, "wall_s": 14},
+    {"id": "r104-fold-3", "fold": 3, "gpu_slot": 5, "exit": 0, "wall_s": 23},
+    {"id": "r104-fold-4", "fold": 4, "gpu_slot": 5, "exit": 0, "wall_s": 16}
+  ],
+  "production_cuda_jobs": 4,
+  "production_cuda_retries": 0,
+  "cuda_job_wall_total_s": 76,
+  "internal_fit_and_predict_sum_s": 46.864,
+  "internal_fit_stage_total_s": 48.151,
+  "cpu_smoke": {"fold": 3, "steps_per_branch": 3, "exit": 0, "internal_s": 0.684},
+  "local_scoring": [
+    {"attempt": 1, "stage": "import", "outcome": "technical_error", "reason": "selected Python lacked PyTorch"},
+    {"attempt": 2, "stage": "sheets_and_metrics", "outcome": "success", "evaluate_and_render_s": 0.978},
+    {"attempt": 3, "stage": "sheets_metrics_and_transparent_frames", "outcome": "success", "evaluate_and_render_s": 1.894}
+  ],
+  "render_counts": {"held_out_cameras": 23, "comparison_sheets": 23, "native_transparent_png": 115},
+  "cpu_unit_tests": 4
+}

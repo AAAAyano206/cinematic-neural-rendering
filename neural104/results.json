@@ -1,0 +1,1597 @@
+{
+  "capture_scan_sha256": "9da756d10d8a14e473268abb564a40a977f33853ce98d9170fa3139394d6adb1",
+  "folds": [
+    {
+      "fold": 1,
+      "side": "A",
+      "audit": {
+        "test_views": 6,
+        "guard_views": 9,
+        "active_train_views": 74,
+        "camera_overlap": 0,
+        "exact_rgb_duplicates": 0,
+        "min_camera_gap_deg": 15.019805908203125
+      },
+      "training": {
+        "hardware": "NVIDIA GeForce RTX 5090",
+        "python": "3.12.16",
+        "torch": "2.14.1+cu130",
+        "numpy": "2.5.5",
+        "seed": 104017,
+        "steps": 700,
+        "batch": 1024,
+        "lr": 0.003,
+        "train_rays": 15999,
+        "target_rays": 7735,
+        "train_views": 74,
+        "query_views": 6,
+        "train_tracks": 3319,
+        "tracks_with_normals": 3317,
+        "min_gap_deg": 12.898991584777832,
+        "prepare_s": 0.35273513989523053,
+        "modes": {
+          "no_geometry": {
+            "fit_and_predict_s": 14.131382422056049,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.07457000017166138
+              },
+              {
+                "step": 351,
+                "loss": 0.063715860247612
+              },
+              {
+                "step": 700,
+                "loss": 0.06507909297943115
+              }
+            ],
+            "parameters": 7171
+          },
+          "geometry": {
+            "fit_and_predict_s": 0.8711970108561218,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.07457000017166138
+              },
+              {
+                "step": 351,
+                "loss": 0.06394320726394653
+              },
+              {
+                "step": 700,
+                "loss": 0.06481905281543732
+              }
+            ],
+            "parameters": 7171
+          }
+        },
+        "total_s": 15.373148060869426
+      },
+      "views": [
+        {
+          "view": 1,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 714,
+              "scored": 79,
+              "rendered_pixels": 5165,
+              "mae": {
+                "median": 11.53075122833252,
+                "nearest": 10.972338676452637,
+                "angular": 11.309737205505371,
+                "no_geometry": 9.346038818359375,
+                "geometry": 8.541779518127441
+              },
+              "luma_edge_mae": {
+                "median": 6.888373851776123,
+                "nearest": 7.072755813598633,
+                "angular": 6.919441223144531,
+                "no_geometry": 6.990371227264404,
+                "geometry": 6.9329118728637695
+              },
+              "neighbor_pairs": 109
+            },
+            {
+              "part": "glass",
+              "queries": 98,
+              "scored": 6,
+              "rendered_pixels": 1235,
+              "mae": {
+                "median": 81.17549133300781,
+                "nearest": 29.266252517700195,
+                "angular": 28.45060920715332,
+                "no_geometry": 27.03862762451172,
+                "geometry": 36.45149230957031
+              },
+              "luma_edge_mae": {
+                "median": 19.512178421020508,
+                "nearest": 29.265792846679688,
+                "angular": 27.492385864257812,
+                "no_geometry": 27.370254516601562,
+                "geometry": 27.426992416381836
+              },
+              "neighbor_pairs": 3
+            },
+            {
+              "part": "wheel",
+              "queries": 473,
+              "scored": 229,
+              "rendered_pixels": 3710,
+              "mae": {
+                "median": 38.85011672973633,
+                "nearest": 44.36048889160156,
+                "angular": 43.898311614990234,
+                "no_geometry": 43.687339782714844,
+                "geometry": 43.664546966552734
+              },
+              "luma_edge_mae": {
+                "median": 47.579200744628906,
+                "nearest": 56.6402587890625,
+                "angular": 56.17757797241211,
+                "no_geometry": 56.1800422668457,
+                "geometry": 56.175437927246094
+              },
+              "neighbor_pairs": 385
+            }
+          ]
+        },
+        {
+          "view": 2,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 714,
+              "scored": 115,
+              "rendered_pixels": 6124,
+              "mae": {
+                "median": 8.89791488647461,
+                "nearest": 6.649815082550049,
+                "angular": 6.34973669052124,
+                "no_geometry": 8.21120548248291,
+                "geometry": 8.299210548400879
+              },
+              "luma_edge_mae": {
+                "median": 5.859000205993652,
+                "nearest": 5.960219860076904,
+                "angular": 5.44683313369751,
+                "no_geometry": 5.646609306335449,
+                "geometry": 5.555044174194336
+              },
+              "neighbor_pairs": 182
+            },
+            {
+              "part": "glass",
+              "queries": 98,
+              "scored": 16,
+              "rendered_pixels": 1259,
+              "mae": {
+                "median": 60.068817138671875,
+                "nearest": 43.187679290771484,
+                "angular": 47.1895751953125,
+                "no_geometry": 59.11606216430664,
+                "geometry": 57.99937057495117
+              },
+              "luma_edge_mae": {
+                "median": 16.08481788635254,
+                "nearest": 12.234844207763672,
+                "angular": 11.462665557861328,
+                "no_geometry": 11.459700584411621,
+                "geometry": 11.523751258850098
+              },
+              "neighbor_pairs": 12
+            },
+            {
+              "part": "wheel",
+              "queries": 484,
+              "scored": 0,
+              "rendered_pixels": 4714,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 3,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 714,
+              "scored": 0,
+              "rendered_pixels": 4835,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 98,
+              "scored": 0,
+              "rendered_pixels": 1115,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 483,
+              "scored": 0,
+              "rendered_pixels": 3660,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 4,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 714,
+              "scored": 0,
+              "rendered_pixels": 3720,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 98,
+              "scored": 0,
+              "rendered_pixels": 982,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 455,
+              "scored": 0,
+              "rendered_pixels": 2609,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 5,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 714,
+              "scored": 0,
+              "rendered_pixels": 5616,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 98,
+              "scored": 0,
+              "rendered_pixels": 1143,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 484,
+              "scored": 1,
+              "rendered_pixels": 4353,
+              "mae": {
+                "median": 14.643725395202637,
+                "nearest": 7.295478820800781,
+                "angular": 7.9402756690979,
+                "no_geometry": 9.974339485168457,
+                "geometry": 10.744441986083984
+              },
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 6,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 714,
+              "scored": 0,
+              "rendered_pixels": 4364,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 98,
+              "scored": 0,
+              "rendered_pixels": 1009,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 484,
+              "scored": 0,
+              "rendered_pixels": 3277,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "side": "A",
+      "audit": {
+        "test_views": 6,
+        "guard_views": 3,
+        "active_train_views": 77,
+        "camera_overlap": 0,
+        "exact_rgb_duplicates": 0,
+        "min_camera_gap_deg": 12.89324951171875
+      },
+      "training": {
+        "hardware": "NVIDIA GeForce RTX 5090",
+        "python": "3.12.16",
+        "torch": "2.14.1+cu130",
+        "numpy": "2.5.5",
+        "seed": 104017,
+        "steps": 700,
+        "batch": 1024,
+        "lr": 0.003,
+        "train_rays": 14314,
+        "target_rays": 5574,
+        "train_views": 77,
+        "query_views": 6,
+        "train_tracks": 2944,
+        "tracks_with_normals": 2942,
+        "min_gap_deg": 14.216083526611328,
+        "prepare_s": 0.2617671398911625,
+        "modes": {
+          "no_geometry": {
+            "fit_and_predict_s": 7.483788860030472,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.08678796142339706
+              },
+              {
+                "step": 351,
+                "loss": 0.07392751425504684
+              },
+              {
+                "step": 700,
+                "loss": 0.07496967166662216
+              }
+            ],
+            "parameters": 7171
+          },
+          "geometry": {
+            "fit_and_predict_s": 0.8555425279773772,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.08678796142339706
+              },
+              {
+                "step": 351,
+                "loss": 0.0733262374997139
+              },
+              {
+                "step": 700,
+                "loss": 0.07449236512184143
+              }
+            ],
+            "parameters": 7171
+          }
+        },
+        "total_s": 8.614472299814224
+      },
+      "views": [
+        {
+          "view": 1,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 311,
+              "scored": 75,
+              "rendered_pixels": 7249,
+              "mae": {
+                "median": 9.329312324523926,
+                "nearest": 4.192121505737305,
+                "angular": 4.697457790374756,
+                "no_geometry": 3.6994802951812744,
+                "geometry": 4.051077365875244
+              },
+              "luma_edge_mae": {
+                "median": 5.307317733764648,
+                "nearest": 6.038296699523926,
+                "angular": 5.578071117401123,
+                "no_geometry": 5.569642066955566,
+                "geometry": 5.566074848175049
+              },
+              "neighbor_pairs": 111
+            },
+            {
+              "part": "glass",
+              "queries": 155,
+              "scored": 0,
+              "rendered_pixels": 3542,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 463,
+              "scored": 292,
+              "rendered_pixels": 7515,
+              "mae": {
+                "median": 42.497467041015625,
+                "nearest": 46.7200927734375,
+                "angular": 44.484619140625,
+                "no_geometry": 44.43637466430664,
+                "geometry": 44.48307418823242
+              },
+              "luma_edge_mae": {
+                "median": 48.66834259033203,
+                "nearest": 53.63898468017578,
+                "angular": 50.49394989013672,
+                "no_geometry": 50.48411560058594,
+                "geometry": 50.493003845214844
+              },
+              "neighbor_pairs": 490
+            }
+          ]
+        },
+        {
+          "view": 2,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 311,
+              "scored": 181,
+              "rendered_pixels": 6873,
+              "mae": {
+                "median": 9.607734680175781,
+                "nearest": 4.35366153717041,
+                "angular": 5.11216402053833,
+                "no_geometry": 4.245223522186279,
+                "geometry": 4.4785919189453125
+              },
+              "luma_edge_mae": {
+                "median": 4.951932430267334,
+                "nearest": 5.774438381195068,
+                "angular": 4.962228775024414,
+                "no_geometry": 4.962303638458252,
+                "geometry": 4.975445747375488
+              },
+              "neighbor_pairs": 311
+            },
+            {
+              "part": "glass",
+              "queries": 155,
+              "scored": 0,
+              "rendered_pixels": 3399,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 463,
+              "scored": 313,
+              "rendered_pixels": 8187,
+              "mae": {
+                "median": 40.429229736328125,
+                "nearest": 42.5672492980957,
+                "angular": 39.65717315673828,
+                "no_geometry": 39.597564697265625,
+                "geometry": 39.61518478393555
+              },
+              "luma_edge_mae": {
+                "median": 48.97285079956055,
+                "nearest": 59.8028678894043,
+                "angular": 55.223262786865234,
+                "no_geometry": 55.222572326660156,
+                "geometry": 55.21849060058594
+              },
+              "neighbor_pairs": 529
+            }
+          ]
+        },
+        {
+          "view": 3,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 311,
+              "scored": 0,
+              "rendered_pixels": 8522,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 155,
+              "scored": 0,
+              "rendered_pixels": 3928,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 463,
+              "scored": 4,
+              "rendered_pixels": 9486,
+              "mae": {
+                "median": 38.752357482910156,
+                "nearest": 89.20132446289062,
+                "angular": 85.6183853149414,
+                "no_geometry": 85.37052154541016,
+                "geometry": 85.3558349609375
+              },
+              "luma_edge_mae": {
+                "median": 68.8609619140625,
+                "nearest": 240.3175048828125,
+                "angular": 235.7494354248047,
+                "no_geometry": 235.7458953857422,
+                "geometry": 235.73434448242188
+              },
+              "neighbor_pairs": 2
+            }
+          ]
+        },
+        {
+          "view": 4,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 311,
+              "scored": 0,
+              "rendered_pixels": 7982,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 155,
+              "scored": 0,
+              "rendered_pixels": 3600,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 463,
+              "scored": 19,
+              "rendered_pixels": 9946,
+              "mae": {
+                "median": 34.50950622558594,
+                "nearest": 70.66055297851562,
+                "angular": 64.98194122314453,
+                "no_geometry": 65.09363555908203,
+                "geometry": 65.0551986694336
+              },
+              "luma_edge_mae": {
+                "median": 36.509132385253906,
+                "nearest": 65.0573959350586,
+                "angular": 58.21369934082031,
+                "no_geometry": 58.21855926513672,
+                "geometry": 58.2332763671875
+              },
+              "neighbor_pairs": 18
+            }
+          ]
+        },
+        {
+          "view": 5,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 311,
+              "scored": 0,
+              "rendered_pixels": 6667,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 155,
+              "scored": 0,
+              "rendered_pixels": 2804,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 463,
+              "scored": 152,
+              "rendered_pixels": 8006,
+              "mae": {
+                "median": 37.268253326416016,
+                "nearest": 47.400238037109375,
+                "angular": 44.99763488769531,
+                "no_geometry": 44.7487678527832,
+                "geometry": 44.792232513427734
+              },
+              "luma_edge_mae": {
+                "median": 36.00453567504883,
+                "nearest": 57.60635757446289,
+                "angular": 53.13148498535156,
+                "no_geometry": 53.143341064453125,
+                "geometry": 53.15687942504883
+              },
+              "neighbor_pairs": 223
+            }
+          ]
+        },
+        {
+          "view": 6,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 311,
+              "scored": 0,
+              "rendered_pixels": 6086,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 155,
+              "scored": 0,
+              "rendered_pixels": 2660,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 463,
+              "scored": 56,
+              "rendered_pixels": 8562,
+              "mae": {
+                "median": 31.359529495239258,
+                "nearest": 57.97257995605469,
+                "angular": 48.98832702636719,
+                "no_geometry": 48.51976013183594,
+                "geometry": 48.480224609375
+              },
+              "luma_edge_mae": {
+                "median": 22.167217254638672,
+                "nearest": 58.40669250488281,
+                "angular": 48.06773376464844,
+                "no_geometry": 48.07706832885742,
+                "geometry": 48.085506439208984
+              },
+              "neighbor_pairs": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "side": "B",
+      "audit": {
+        "test_views": 3,
+        "guard_views": 2,
+        "active_train_views": 81,
+        "camera_overlap": 0,
+        "exact_rgb_duplicates": 0,
+        "min_camera_gap_deg": 13.22021484375
+      },
+      "training": {
+        "hardware": "NVIDIA GeForce RTX 5090",
+        "python": "3.12.16",
+        "torch": "2.14.1+cu130",
+        "numpy": "2.5.5",
+        "seed": 104017,
+        "steps": 700,
+        "batch": 1024,
+        "lr": 0.003,
+        "train_rays": 13945,
+        "target_rays": 4156,
+        "train_views": 81,
+        "query_views": 3,
+        "train_tracks": 2924,
+        "tracks_with_normals": 2922,
+        "min_gap_deg": 8.00439739227295,
+        "prepare_s": 0.2710590120404959,
+        "modes": {
+          "no_geometry": {
+            "fit_and_predict_s": 14.301251736003906,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.08798541128635406
+              },
+              {
+                "step": 351,
+                "loss": 0.08198173344135284
+              },
+              {
+                "step": 700,
+                "loss": 0.07797911018133163
+              }
+            ],
+            "parameters": 7171
+          },
+          "geometry": {
+            "fit_and_predict_s": 0.8917933411430568,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.08798541128635406
+              },
+              {
+                "step": 351,
+                "loss": 0.08170800656080246
+              },
+              {
+                "step": 700,
+                "loss": 0.0776616558432579
+              }
+            ],
+            "parameters": 7171
+          }
+        },
+        "total_s": 15.476813555927947
+      },
+      "views": [
+        {
+          "view": 1,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 860,
+              "scored": 269,
+              "rendered_pixels": 19955,
+              "mae": {
+                "median": 14.456890106201172,
+                "nearest": 10.616063117980957,
+                "angular": 11.1964111328125,
+                "no_geometry": 9.966163635253906,
+                "geometry": 12.25434684753418
+              },
+              "luma_edge_mae": {
+                "median": 11.984121322631836,
+                "nearest": 7.621778964996338,
+                "angular": 9.47164249420166,
+                "no_geometry": 9.429221153259277,
+                "geometry": 9.484855651855469
+              },
+              "neighbor_pairs": 454
+            },
+            {
+              "part": "glass",
+              "queries": 357,
+              "scored": 41,
+              "rendered_pixels": 8586,
+              "mae": {
+                "median": 17.655555725097656,
+                "nearest": 21.645647048950195,
+                "angular": 14.297139167785645,
+                "no_geometry": 11.163695335388184,
+                "geometry": 18.646291732788086
+              },
+              "luma_edge_mae": {
+                "median": 13.213019371032715,
+                "nearest": 7.385900974273682,
+                "angular": 5.371964931488037,
+                "no_geometry": 5.3698015213012695,
+                "geometry": 5.470732688903809
+              },
+              "neighbor_pairs": 53
+            },
+            {
+              "part": "wheel",
+              "queries": 213,
+              "scored": 0,
+              "rendered_pixels": 4551,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 2,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 897,
+              "scored": 862,
+              "rendered_pixels": 21027,
+              "mae": {
+                "median": 15.34619140625,
+                "nearest": 13.954066276550293,
+                "angular": 16.317663192749023,
+                "no_geometry": 14.028860092163086,
+                "geometry": 14.1351957321167
+              },
+              "luma_edge_mae": {
+                "median": 10.392218589782715,
+                "nearest": 11.271873474121094,
+                "angular": 10.019655227661133,
+                "no_geometry": 10.026373863220215,
+                "geometry": 10.039745330810547
+              },
+              "neighbor_pairs": 1419
+            },
+            {
+              "part": "glass",
+              "queries": 357,
+              "scored": 0,
+              "rendered_pixels": 7956,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 5,
+              "scored": 5,
+              "rendered_pixels": 135,
+              "mae": {
+                "median": 46.349910736083984,
+                "nearest": 30.434892654418945,
+                "angular": 41.1242790222168,
+                "no_geometry": 42.346675872802734,
+                "geometry": 42.270103454589844
+              },
+              "luma_edge_mae": {
+                "median": 53.418487548828125,
+                "nearest": 34.27467346191406,
+                "angular": 42.35770034790039,
+                "no_geometry": 42.5225944519043,
+                "geometry": 42.35601806640625
+              },
+              "neighbor_pairs": 3
+            }
+          ]
+        },
+        {
+          "view": 3,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 897,
+              "scored": 718,
+              "rendered_pixels": 22342,
+              "mae": {
+                "median": 18.183622360229492,
+                "nearest": 18.845632553100586,
+                "angular": 19.6302490234375,
+                "no_geometry": 17.0692195892334,
+                "geometry": 17.094667434692383
+              },
+              "luma_edge_mae": {
+                "median": 11.434052467346191,
+                "nearest": 12.081138610839844,
+                "angular": 11.402543067932129,
+                "no_geometry": 11.631428718566895,
+                "geometry": 11.644754409790039
+              },
+              "neighbor_pairs": 1174
+            },
+            {
+              "part": "glass",
+              "queries": 357,
+              "scored": 153,
+              "rendered_pixels": 8462,
+              "mae": {
+                "median": 15.099674224853516,
+                "nearest": 19.119962692260742,
+                "angular": 18.217864990234375,
+                "no_geometry": 24.079484939575195,
+                "geometry": 22.66119956970215
+              },
+              "luma_edge_mae": {
+                "median": 12.140045166015625,
+                "nearest": 12.2396240234375,
+                "angular": 11.883787155151367,
+                "no_geometry": 12.063491821289062,
+                "geometry": 12.244272232055664
+              },
+              "neighbor_pairs": 259
+            },
+            {
+              "part": "wheel",
+              "queries": 213,
+              "scored": 137,
+              "rendered_pixels": 6036,
+              "mae": {
+                "median": 38.30799865722656,
+                "nearest": 42.05489730834961,
+                "angular": 36.980289459228516,
+                "no_geometry": 36.18630599975586,
+                "geometry": 36.0261344909668
+              },
+              "luma_edge_mae": {
+                "median": 44.52661895751953,
+                "nearest": 56.262210845947266,
+                "angular": 47.051963806152344,
+                "no_geometry": 47.08551025390625,
+                "geometry": 47.07012939453125
+              },
+              "neighbor_pairs": 234
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "side": "B",
+      "audit": {
+        "test_views": 8,
+        "guard_views": 6,
+        "active_train_views": 77,
+        "camera_overlap": 0,
+        "exact_rgb_duplicates": 0,
+        "min_camera_gap_deg": 12.123733520507812
+      },
+      "training": {
+        "hardware": "NVIDIA GeForce RTX 5090",
+        "python": "3.12.16",
+        "torch": "2.14.1+cu130",
+        "numpy": "2.5.5",
+        "seed": 104017,
+        "steps": 700,
+        "batch": 1024,
+        "lr": 0.003,
+        "train_rays": 16186,
+        "target_rays": 14594,
+        "train_views": 77,
+        "query_views": 8,
+        "train_tracks": 3347,
+        "tracks_with_normals": 3345,
+        "min_gap_deg": 8.003612518310547,
+        "prepare_s": 0.3297411750536412,
+        "modes": {
+          "no_geometry": {
+            "fit_and_predict_s": 7.443658067146316,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.07491105049848557
+              },
+              {
+                "step": 351,
+                "loss": 0.074979268014431
+              },
+              {
+                "step": 700,
+                "loss": 0.07486569136381149
+              }
+            ],
+            "parameters": 7171
+          },
+          "geometry": {
+            "fit_and_predict_s": 0.8850094738882035,
+            "training_trace": [
+              {
+                "step": 1,
+                "loss": 0.07491105049848557
+              },
+              {
+                "step": 351,
+                "loss": 0.07489114999771118
+              },
+              {
+                "step": 700,
+                "loss": 0.0743035152554512
+              }
+            ],
+            "parameters": 7171
+          }
+        },
+        "total_s": 8.686495479894802
+      },
+      "views": [
+        {
+          "view": 1,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1302,
+              "scored": 12,
+              "rendered_pixels": 4218,
+              "mae": {
+                "median": 20.96786880493164,
+                "nearest": 21.64478302001953,
+                "angular": 21.663959503173828,
+                "no_geometry": 21.60525894165039,
+                "geometry": 21.606016159057617
+              },
+              "luma_edge_mae": {
+                "median": 10.546185493469238,
+                "nearest": 16.958738327026367,
+                "angular": 16.404096603393555,
+                "no_geometry": 16.44049835205078,
+                "geometry": 16.4405517578125
+              },
+              "neighbor_pairs": 12
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 60,
+              "rendered_pixels": 2354,
+              "mae": {
+                "median": 84.7154312133789,
+                "nearest": 70.22623443603516,
+                "angular": 70.13745880126953,
+                "no_geometry": 64.98748779296875,
+                "geometry": 64.61930084228516
+              },
+              "luma_edge_mae": {
+                "median": 35.405155181884766,
+                "nearest": 37.5981559753418,
+                "angular": 37.432403564453125,
+                "no_geometry": 37.43034744262695,
+                "geometry": 36.90678787231445
+              },
+              "neighbor_pairs": 67
+            },
+            {
+              "part": "wheel",
+              "queries": 187,
+              "scored": 46,
+              "rendered_pixels": 966,
+              "mae": {
+                "median": 23.226825714111328,
+                "nearest": 31.83553695678711,
+                "angular": 31.81111717224121,
+                "no_geometry": 33.048397064208984,
+                "geometry": 33.072853088378906
+              },
+              "luma_edge_mae": {
+                "median": 33.29720687866211,
+                "nearest": 42.93241500854492,
+                "angular": 39.40302276611328,
+                "no_geometry": 39.37368392944336,
+                "geometry": 39.3836784362793
+              },
+              "neighbor_pairs": 56
+            }
+          ]
+        },
+        {
+          "view": 2,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1325,
+              "scored": 0,
+              "rendered_pixels": 5650,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 13,
+              "rendered_pixels": 2849,
+              "mae": {
+                "median": 59.707176208496094,
+                "nearest": 53.6713981628418,
+                "angular": 53.51213073730469,
+                "no_geometry": 52.97502136230469,
+                "geometry": 56.7380485534668
+              },
+              "luma_edge_mae": {
+                "median": 55.753143310546875,
+                "nearest": 56.31168746948242,
+                "angular": 55.999412536621094,
+                "no_geometry": 55.98957443237305,
+                "geometry": 57.130279541015625
+              },
+              "neighbor_pairs": 14
+            },
+            {
+              "part": "wheel",
+              "queries": 191,
+              "scored": 1,
+              "rendered_pixels": 1263,
+              "mae": {
+                "median": 120.48761749267578,
+                "nearest": 139.16140747070312,
+                "angular": 132.83274841308594,
+                "no_geometry": 126.01753997802734,
+                "geometry": 125.5937271118164
+              },
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 3,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1325,
+              "scored": 0,
+              "rendered_pixels": 7556,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 0,
+              "rendered_pixels": 3498,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 153,
+              "scored": 12,
+              "rendered_pixels": 1460,
+              "mae": {
+                "median": 37.73030471801758,
+                "nearest": 61.57015609741211,
+                "angular": 46.40032196044922,
+                "no_geometry": 45.29113006591797,
+                "geometry": 45.19219207763672
+              },
+              "luma_edge_mae": {
+                "median": 19.31496810913086,
+                "nearest": 40.850738525390625,
+                "angular": 28.47764015197754,
+                "no_geometry": 28.62062644958496,
+                "geometry": 28.56824493408203
+              },
+              "neighbor_pairs": 9
+            }
+          ]
+        },
+        {
+          "view": 4,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1312,
+              "scored": 0,
+              "rendered_pixels": 4215,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 0,
+              "rendered_pixels": 2108,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 188,
+              "scored": 0,
+              "rendered_pixels": 971,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 5,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1325,
+              "scored": 0,
+              "rendered_pixels": 6444,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 0,
+              "rendered_pixels": 2904,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 6,
+              "scored": 0,
+              "rendered_pixels": 142,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 6,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1270,
+              "scored": 0,
+              "rendered_pixels": 4041,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 0,
+              "rendered_pixels": 1973,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 177,
+              "scored": 0,
+              "rendered_pixels": 916,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        },
+        {
+          "view": 7,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1325,
+              "scored": 0,
+              "rendered_pixels": 6465,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 0,
+              "rendered_pixels": 2626,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 191,
+              "scored": 54,
+              "rendered_pixels": 1292,
+              "mae": {
+                "median": 30.672897338867188,
+                "nearest": 46.067264556884766,
+                "angular": 40.70043182373047,
+                "no_geometry": 42.31665802001953,
+                "geometry": 41.92898178100586
+              },
+              "luma_edge_mae": {
+                "median": 29.54709815979004,
+                "nearest": 43.13694763183594,
+                "angular": 35.66471481323242,
+                "no_geometry": 35.68756866455078,
+                "geometry": 35.68120574951172
+              },
+              "neighbor_pairs": 83
+            }
+          ]
+        },
+        {
+          "view": 8,
+          "parts": [
+            {
+              "part": "door",
+              "queries": 1325,
+              "scored": 0,
+              "rendered_pixels": 10560,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "glass",
+              "queries": 374,
+              "scored": 0,
+              "rendered_pixels": 3774,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            },
+            {
+              "part": "wheel",
+              "queries": 0,
+              "scored": 0,
+              "rendered_pixels": 0,
+              "mae": {},
+              "luma_edge_mae": {},
+              "neighbor_pairs": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "door": {
+      "folds": [
+        {
+          "fold": 1,
+          "views_ge_50": 2,
+          "queries": 4284,
+          "scored": 194,
+          "mean_mae": {
+            "median": 10.214333057403564,
+            "nearest": 8.811076879501343,
+            "angular": 8.829736948013306,
+            "no_geometry": 8.778622150421143,
+            "geometry": 8.42049503326416
+          },
+          "mean_luma_edge_mae": {
+            "median": 6.373687028884888,
+            "nearest": 6.5164878368377686,
+            "angular": 6.1831371784210205,
+            "no_geometry": 6.318490266799927,
+            "geometry": 6.243978023529053
+          }
+        },
+        {
+          "fold": 2,
+          "views_ge_50": 2,
+          "queries": 1866,
+          "scored": 256,
+          "mean_mae": {
+            "median": 9.468523502349854,
+            "nearest": 4.272891521453857,
+            "angular": 4.904810905456543,
+            "no_geometry": 3.972351908683777,
+            "geometry": 4.264834642410278
+          },
+          "mean_luma_edge_mae": {
+            "median": 5.129625082015991,
+            "nearest": 5.906367540359497,
+            "angular": 5.2701499462127686,
+            "no_geometry": 5.265972852706909,
+            "geometry": 5.2707602977752686
+          }
+        },
+        {
+          "fold": 3,
+          "views_ge_50": 3,
+          "queries": 2654,
+          "scored": 1849,
+          "mean_mae": {
+            "median": 15.99556795756022,
+            "nearest": 14.471920649210611,
+            "angular": 15.714774449666342,
+            "no_geometry": 13.68808110555013,
+            "geometry": 14.494736671447754
+          },
+          "mean_luma_edge_mae": {
+            "median": 11.27013079325358,
+            "nearest": 10.324930349985758,
+            "angular": 10.29794692993164,
+            "no_geometry": 10.362341245015463,
+            "geometry": 10.389785130818685
+          }
+        },
+        {
+          "fold": 4,
+          "views_ge_50": 0,
+          "queries": 10509,
+          "scored": 12,
+          "mean_mae": {},
+          "mean_luma_edge_mae": {}
+        }
+      ],
+      "qualified_folds": 1,
+      "qualified_fold_mae": {
+        "median": 15.99556795756022,
+        "nearest": 14.471920649210611,
+        "angular": 15.714774449666342,
+        "no_geometry": 13.68808110555013,
+        "geometry": 14.494736671447754
+      },
+      "folds_beating_all_comparators": 0,
+      "numeric_gate_passed": false
+    },
+    "glass": {
+      "folds": [
+        {
+          "fold": 1,
+          "views_ge_50": 0,
+          "queries": 588,
+          "scored": 22,
+          "mean_mae": {},
+          "mean_luma_edge_mae": {}
+        },
+        {
+          "fold": 2,
+          "views_ge_50": 0,
+          "queries": 930,
+          "scored": 0,
+          "mean_mae": {},
+          "mean_luma_edge_mae": {}
+        },
+        {
+          "fold": 3,
+          "views_ge_50": 1,
+          "queries": 1071,
+          "scored": 194,
+          "mean_mae": {
+            "median": 15.099674224853516,
+            "nearest": 19.119962692260742,
+            "angular": 18.217864990234375,
+            "no_geometry": 24.079484939575195,
+            "geometry": 22.66119956970215
+          },
+          "mean_luma_edge_mae": {
+            "median": 12.140045166015625,
+            "nearest": 12.2396240234375,
+            "angular": 11.883787155151367,
+            "no_geometry": 12.063491821289062,
+            "geometry": 12.244272232055664
+          }
+        },
+        {
+          "fold": 4,
+          "views_ge_50": 1,
+          "queries": 2992,
+          "scored": 73,
+          "mean_mae": {
+            "median": 84.7154312133789,
+            "nearest": 70.22623443603516,
+            "angular": 70.13745880126953,
+            "no_geometry": 64.98748779296875,
+            "geometry": 64.61930084228516
+          },
+          "mean_luma_edge_mae": {
+            "median": 35.405155181884766,
+            "nearest": 37.5981559753418,
+            "angular": 37.432403564453125,
+            "no_geometry": 37.43034744262695,
+            "geometry": 36.90678787231445
+          }
+        }
+      ],
+      "qualified_folds": 0,
+      "qualified_fold_mae": {},
+      "folds_beating_all_comparators": 0,
+      "numeric_gate_passed": false
+    },
+    "wheel": {
+      "folds": [
+        {
+          "fold": 1,
+          "views_ge_50": 1,
+          "queries": 2863,
+          "scored": 230,
+          "mean_mae": {
+            "median": 38.85011672973633,
+            "nearest": 44.36048889160156,
+            "angular": 43.898311614990234,
+            "no_geometry": 43.687339782714844,
+            "geometry": 43.664546966552734
+          },
+          "mean_luma_edge_mae": {
+            "median": 47.579200744628906,
+            "nearest": 56.6402587890625,
+            "angular": 56.17757797241211,
+            "no_geometry": 56.1800422668457,
+            "geometry": 56.175437927246094
+          }
+        },
+        {
+          "fold": 2,
+          "views_ge_50": 4,
+          "queries": 2778,
+          "scored": 836,
+          "mean_mae": {
+            "median": 37.888619899749756,
+            "nearest": 48.665040016174316,
+            "angular": 44.531938552856445,
+            "no_geometry": 44.32561683654785,
+            "geometry": 44.342679023742676
+          },
+          "mean_luma_edge_mae": {
+            "median": 38.95323657989502,
+            "nearest": 57.363725662231445,
+            "angular": 51.72910785675049,
+            "no_geometry": 51.73177433013916,
+            "geometry": 51.73847007751465
+          }
+        },
+        {
+          "fold": 3,
+          "views_ge_50": 1,
+          "queries": 431,
+          "scored": 142,
+          "mean_mae": {
+            "median": 38.30799865722656,
+            "nearest": 42.05489730834961,
+            "angular": 36.980289459228516,
+            "no_geometry": 36.18630599975586,
+            "geometry": 36.0261344909668
+          },
+          "mean_luma_edge_mae": {
+            "median": 44.52661895751953,
+            "nearest": 56.262210845947266,
+            "angular": 47.051963806152344,
+            "no_geometry": 47.08551025390625,
+            "geometry": 47.07012939453125
+          }
+        },
+        {
+          "fold": 4,
+          "views_ge_50": 1,
+          "queries": 1093,
+          "scored": 113,
+          "mean_mae": {
+            "median": 30.672897338867188,
+            "nearest": 46.067264556884766,
+            "angular": 40.70043182373047,
+            "no_geometry": 42.31665802001953,
+            "geometry": 41.92898178100586
+          },
+          "mean_luma_edge_mae": {
+            "median": 29.54709815979004,
+            "nearest": 43.13694763183594,
+            "angular": 35.66471481323242,
+            "no_geometry": 35.68756866455078,
+            "geometry": 35.68120574951172
+          }
+        }
+      ],
+      "qualified_folds": 1,
+      "qualified_fold_mae": {
+        "median": 37.888619899749756,
+        "nearest": 48.665040016174316,
+        "angular": 44.531938552856445,
+        "no_geometry": 44.32561683654785,
+        "geometry": 44.342679023742676
+      },
+      "folds_beating_all_comparators": 0,
+      "numeric_gate_passed": false
+    }
+  },
+  "evaluate_and_render_s": 1.8935215419624,
+  "runtime": {
+    "python": "3.11.15",
+    "opencv": "5.1.0",
+    "numpy": "2.3.5"
+  }
+}
