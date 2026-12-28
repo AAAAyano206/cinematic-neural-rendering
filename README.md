@@ -75,3 +75,18 @@ R93 未改变灯具及轮组保护区的任何像素。正后窗内外断层、�
 [evidence](evidence/) 含逐角对齐、前景改动、车外保护、接触和历史散列。离线检查使用合成小样验证前后层遮挡、同视角采样隔离、接地限幅、配准位移、车辆与灯轮保护，并检查 R92/R93 六视角入口和历史数值。通过 **6 项测试**。本仓携带代码和数值结果，完整历史图像在主仓发布。
 
 实拍街景来源和署名见主仓。Málaga Urban Dataset Extract 04 街景的历史合成遵循 CC BY 4.0。原始点云、实拍底片和生成参考由各自来源管理。[R87 原始报告和失败对照](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-26-prism78#r87--把摄影颜色约束到实车点云背景能否保持原样) · [R91–R93 街景报告](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-fusion91/street) · [R92 六角与局部放大](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-fusion91/street/r92) · [街景来源和许可](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-26-capture37/sources.md)
+
+## R95 · 接地、投影与同摄响应
+
+在 R94 冻结双街六角上，车底过深阴影像素从 **24,109 → 15,786**（弯街）和 **20,334 → 4,656**（暗街）。两街轮区合计 **88,188 像素零改动**。正前、正后和若干侧角仍可见悬浮、错反光或灰窗，P1 两街各 **0/6**，P2 冻结。[主仓 R95 六角、失败对照与逐角证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-relight95/fusion)
+
+```bash
+python run.py views.npz settings-r95.json fused --library build/projector.dylib --mode r95
+PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -v
+```
+
+R95 接受上文基础数组，`baseline` 需为和 `frozen`、`plates` 同一相机及位置配准的上游成片。`hubs` 给四个米制轮心，`shots` 沿用 R93 的 `box`、`angle`、`window`、`protected_lamps`。R95 的 `target` 使用正数 `ambient_ev`、`contact_ev` 表示路面变暗量，后者必须更大，`dark_ev` 为实拍车暗部相对路面的有符号亮度差。例如弯街可用 `{"ambient_ev": 1.18, "contact_ev": 2.38, "dark_ev": -3.37}`。其他街道以自身底片测量重新取值。
+
+[grounding.py](grounding.py) 的 `fuse_view` 可直接吃对齐 BGR 图、遮罩、内外参及部件坐标，一次返回三个单变量图和联合图及数值。道路仅在已存在的阴影内调整衰减，遮罩精度限制轮缘保护及道路接收区。遮挡复杂的车旁或相机发生改变时，需要重新估计输入遮罩和车道平面。实拍光源方向和真实接触斑形状待验证。
+
+离线检查 **10/10** 通过，含四项 R95 新检查与六项既有检查。使用独立编译的投影库和六角命令复跑弯街、暗街，解码后 **12/12** 与主仓结果逐像素一致。NumPy 2.5.5 在旧有的批量内外参乘法处发出告警，结果核对仍通过。**跨模板待验证。**

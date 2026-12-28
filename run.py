@@ -1,4 +1,4 @@
-"""Apply the R92 or R93 core to six explicitly calibrated 800×600 BGR views."""
+"""Apply the R92, R93 or R95 core to six explicitly calibrated 800×600 BGR views."""
 import argparse
 import json
 from pathlib import Path
@@ -7,6 +7,7 @@ import cv2 as cv
 import numpy as np
 
 import fuse
+from grounding import fuse_view
 from matte import mask
 from projection import Projector, VIEWS
 import r92
@@ -64,6 +65,9 @@ def fuse_views(bundle, settings, projector, mode="r93"):
             rng = np.random.default_rng(fuse.SEED + settings.get("seed_offset", 0) + i + 1)
             corrected, _, row = fuse.fit_view(frame, base, plate, shot, (matte, k, pose, hubs),
                                               targets, "residual", rng, surface_filter=detail)
+        elif mode == "r95":
+            variants, row = fuse_view(frame, plate, base, matte, k, pose, hubs, shot, targets)
+            corrected = variants["joint"]
         else:
             corrected, row = r93.combine(frame, plate, surfaces[i], support[i], shot, matte,
                                          k, pose, hubs, outline, shot["protected_lamps"],
@@ -80,7 +84,7 @@ def main():
     parser.add_argument("settings", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--library", type=Path, required=True)
-    parser.add_argument("--mode", choices=["r92", "r93"], default="r93")
+    parser.add_argument("--mode", choices=["r92", "r93", "r95"], default="r93")
     args = parser.parse_args()
     cv.setNumThreads(2)
     cv.setRNGSeed(9301)
