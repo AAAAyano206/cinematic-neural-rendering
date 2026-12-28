@@ -51,3 +51,17 @@ R79 和 R91 的光场旋转值分别按原报告的前景统计口径计算。R9
 [evidence](evidence/) 保存逐角误差、训练摘要、输入散列及光场干预记录。离线检查在合成数值小样上验证 R79 分解恒等式、低分位 RGB 排序、R91 常量光场旋转不变性、漆面增量门控和命令行输出，并从历史 JSON 重算表中主要数值。本地复核覆盖 **5 项测试**。全尺寸历史训练与高斯合成基于原项目的数据链。本仓提供逐点算法、输入合约和数值验证。
 
 历史报告、街道来源和原始媒体请到主仓查看。[R79 报告与换光对照](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-26-prism78#r79--以同一组材料参数重建原光和新街景光) · [R91 技术报告与全部样本](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-fusion91/inverse) · [弯街旋转对照](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-28-fusion91/inverse/review/arc-rotation.jpg) · [直街旋转对照](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-28-fusion91/inverse/review/lane-rotation.jpg)
+
+## R95 · 可训练表面与方向光照
+
+[r95.py](r95.py) 以两个多层感知机（Multilayer Perceptron，MLP）分开处理车表参数和入射光。表面支路读取米制坐标、法线、漆面或玻璃标记，以及训练观测的低分位 RGB 锚点。方向支路读取与观察方向对应的镜向，通过五点锥形积分和有界反射率得到方向项。接口输出预测线性 RGB、观察无关的体色和方向反射 RGB。它可用于固定几何上的逐点逆向渲染。合成管线的相机、部件遮罩和光栅化由主项目提供。
+
+`fit_shader(position, normal, part, observation, valid, direction, depth_error)` 接收三个点级张量和四个观测级张量。坐标、法线为 `(N,3)`，部件为 `(N,)`，颜色、观察方向为 `(N,K,3)`，有效掩膜和深度差为 `(N,K)`。颜色为 0–1 线性 RGB，法线与方向为单位向量，方向指向相机，深度差以米计。每点至少有一个有效观测，主实验要求至少六个。`use_confidence=False` 将训练权重置为等权，供单因素消融。训练返回模型、低分位逐点锚点和诊断字典。部署可用 `model.terms(...)` 获取反射方向、锥宽和增益，给不同环境探针采样。五点积分同时适用于学习场和外部探针。
+
+```bash
+OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_offline test_r95_offline
+```
+
+已在 CPU 上执行 **10 项测试**，其中 R95 新增五项，覆盖方向和体色分离、常量入射积分、深度和掠射权重、训练误差下降、无效观测隔离。节点 B 的 RTX 5090 实跑 113 个训练相机、73,115 个点、1,005,325 条有效记录。原场地六个历史开发留出机位的预乘前景 MAE 由冻结颜色的 **28.15** 变为 R95 置信限幅的 **28.07**，等权消融为 **28.05**，置信直接预测为 **29.67**。街景首版反射有碎斑，独立低通返工将新增反射增量的高频残差降低约 **56%**。两街仍各 **0/6** 通过 P1，主体玻璃、黑色后围和光照分离需要独立同车测量复验。
+
+[主项目 R95 双街六角、留出图、逐角指标及复跑入口](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-relight95/inverse)
