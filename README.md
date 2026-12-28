@@ -104,3 +104,5 @@ R95 接受上文基础数组，`baseline` 需为和 `frozen`、`plates` 同一�
 ## R99 · 道路接收面
 
 [同车双街与失败样例](evidence/r99/README.md) · [实现](receiver99.py) · [主仓复跑脚本](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-paired98/road)。保留轮下接触和重算外围阴影，仍未通过静帧验收。
+
+[R105 · 受约束神经外观、六折验证与暗街对照](learn105/README.md) · [48 张原图](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-anchor101/camera)

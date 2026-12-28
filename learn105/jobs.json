@@ -1,0 +1,165 @@
+{
+  "jobs": [
+    {
+      "id": "a105-0-1",
+      "exit": 0,
+      "node": "A",
+      "seconds": 34,
+      "slot": 3,
+      "outputs": {
+        "arc-free.png": "a831c1bc095ff5aa2b5310a2680661d2ff2f3652af85ba79159d1cab2f6549aa",
+        "arc-lock.png": "5532c7ece982d1492c4adc7fd04e920473ebeff931d790e3c7799399acf15a66",
+        "lane-free.png": "ebdce47187d156a748b302e3ce75ba14a3bd9d3cd33e92fa510f72de2f8c0817",
+        "lane-lock.png": "04aee413adbedc305f6a0eec7b01e17dff881a5856d3cef4b81cec218d9d62d1"
+      }
+    },
+    {
+      "id": "a105-0-2",
+      "exit": 0,
+      "node": "A",
+      "seconds": 34,
+      "slot": 5,
+      "outputs": {
+        "arc-free.png": "df5cd4572d7592ceca825e59995b330b08e1ca6511f2c40eb71b31fe3d9544ff",
+        "arc-lock.png": "8b1898325814f6237c1e454f933aff56b966e5e2da9fd440b87fa023b3b6b61e",
+        "lane-free.png": "cb42e1c674b5e59d1062e41733b776023cea12b14b38b0f0f3541a99385a39a4",
+        "lane-lock.png": "37b5c120e57930abcb8145e7e53c490708d8c8a4a3309d82699a0e6c68aa3550"
+      }
+    },
+    {
+      "id": "a105-0-3",
+      "exit": 0,
+      "node": "A",
+      "seconds": 34,
+      "slot": 6,
+      "outputs": {
+        "arc-free.png": "fdace926a491b617ec9f4e09a462c02835e44b34581446ae1edac83fe3737e08",
+        "arc-lock.png": "5393c72eabee16267a053ed63baf728c8d607ad1e30cff2d8eea93c94023b20a",
+        "lane-free.png": "b7469771f539eda14f87dabb14150f8613faab660e2e41cdbcb54690e5eeae10",
+        "lane-lock.png": "df543981d64b2223802494012d38741416e0d4d4fcaff7388e249c19a7760ae8"
+      }
+    },
+    {
+      "id": "a105-0-4",
+      "exit": 0,
+      "node": "B",
+      "seconds": 26,
+      "slot": 6,
+      "outputs": {
+        "arc-free.png": "4c1c0e6425ef2203c246824530270ea90bb3ebfe64653ea1bad7b0c2ba6824db",
+        "arc-lock.png": "19cd3486a8d4edfb465944de13e060bc41b3467acf4d0e907c3d7990ef640631",
+        "lane-free.png": "6a6cc73fe42068717483ade1c224f373633014e6004c1c8eba714f71acb9d876",
+        "lane-lock.png": "2999f87045bc00e6eb51f134a7ef5e217377fa3807dbfecde9b95eb677c80c50"
+      }
+    },
+    {
+      "id": "a105-0-5",
+      "exit": 0,
+      "node": "B",
+      "seconds": 26,
+      "slot": 7,
+      "outputs": {
+        "arc-free.png": "8c88a11bff8a41def4f26b2b24104acd433a23d3bead90e633df218b4b08b22c",
+        "arc-lock.png": "a03be5a2d33778ab388de3b06e666dda147018700e1a2c0530e79892aed45540",
+        "lane-free.png": "941318143ab38df57a224c110e133de599e79bcda633968dfe93940ac509268b",
+        "lane-lock.png": "6d7737354900634dd87572ad66f1327cd57b24b69b5fb7228c510376aba67b8d"
+      }
+    },
+    {
+      "id": "a105-0-6",
+      "exit": 0,
+      "node": "B",
+      "seconds": 24,
+      "slot": 6,
+      "outputs": {
+        "arc-free.png": "504f7eba77dc1c7a3f022919aab5bdd49f5d0a2e8e6a0ff55d7cf7b488a6a720",
+        "arc-lock.png": "10319fa9402b0ef8487ff28a8cf9d5e6c1814ac3210870d703290af1281c1501",
+        "lane-free.png": "8f2e4cbc97dd2add25bf2a3e1d6c5e68ac7969d99d4ac5395c0b2f67cf21e697",
+        "lane-lock.png": "9f0af6b075e57455c8d7a07db89174116a11bdcb0d978387e8e21f07df54c8e6"
+      }
+    },
+    {
+      "id": "a105-1-1",
+      "exit": 0,
+      "node": "B",
+      "seconds": 30,
+      "slot": 3,
+      "outputs": {
+        "arc-free.png": "181a294e5c5866219320006eae946384caf4e6655027bb1693caf0d00d99f1ce",
+        "arc-lock.png": "d05ecd5bcafdbce9e74297c1a4c0f3006c6a3811a412fef17e837042a9ee95b4",
+        "lane-free.png": "c90c2dfad28eea8de5783c9b3405ab5441446f6d10292e789fb54bbf409b9e7c",
+        "lane-lock.png": "c481830dfbeef12017638e3adc9762a012f9cb5aa54def4c3559144cfeadca79"
+      }
+    },
+    {
+      "id": "a105-1-2",
+      "exit": 0,
+      "node": "B",
+      "seconds": 29,
+      "slot": 4,
+      "outputs": {
+        "arc-free.png": "00af0724386dd27c91d88ead2fdcecd6b267198571e666cfad0ce897decdf952",
+        "arc-lock.png": "cdd3b839d26290b1a4df7abac1e0de7c1b6cf82e4812658b0d05aa01e0e7bb31",
+        "lane-free.png": "603492657c3e84de5d7f7f7a28d68321132c7d57c8a766e2e6828540712f086e",
+        "lane-lock.png": "84c6a417e647126973e505787037018da6a04c8b1324028aaf877b07248bebbc"
+      }
+    },
+    {
+      "id": "a105-1-3",
+      "exit": 0,
+      "node": "B",
+      "seconds": 30,
+      "slot": 5,
+      "outputs": {
+        "arc-free.png": "42d8a3466c3b65dded8a0d7ac0dfd336871722291f069fbda693021db15b5337",
+        "arc-lock.png": "b1531a32594b1434ac4d51e892daba3d7ebc015600c7402bd6e2e31b5e5ec3f3",
+        "lane-free.png": "edd3704f30d8ab8973249fb9e791aea22d0b2ecaf6d733242716f3d84d65fe4a",
+        "lane-lock.png": "423c6175701a1f4f50f7d572d5dd29fea4411b76962653ad638323614e1ef6b1"
+      }
+    },
+    {
+      "id": "a105-1-4",
+      "exit": 0,
+      "node": "B",
+      "seconds": 32,
+      "slot": 6,
+      "outputs": {
+        "arc-free.png": "94bc74b47b4e986458a51048e2aa099deb0049660305ab1b18b5fd3eaa68e8ba",
+        "arc-lock.png": "5873bc711489e8ca9ea2c5a929981a3db2d13a0038939f808d0e804e700dd656",
+        "lane-free.png": "c6c43ae96b8061d49a191847d587ce6eb510d7c056f1ed955d2255573f352156",
+        "lane-lock.png": "8f39ee598d4cb5190d83287f581ea49a24cf8213b554fcfdfc9e1d25edde092c"
+      }
+    },
+    {
+      "id": "a105-1-5",
+      "exit": 0,
+      "node": "B",
+      "seconds": 34,
+      "slot": 7,
+      "outputs": {
+        "arc-free.png": "8abf3c7b7ed42d3b7818668328fcaaf92cfeeb7d0b0d81b4728eeb3d3a1d7d8e",
+        "arc-lock.png": "d71bc4ca87d486f284b9aa43022f12ca17bad58aba0b45ca424c97bc627a9a62",
+        "lane-free.png": "840cc465d8ec8838ab850fbd3c53d1b0ce12dfa128936b9d7f352fb41aec532f",
+        "lane-lock.png": "8ec4756a64201a654af3e9e31546715796e9a906222eaeebf50e20c9ddc3b16a"
+      }
+    },
+    {
+      "id": "a105-1-6",
+      "exit": 0,
+      "node": "B",
+      "seconds": 21,
+      "slot": 6,
+      "outputs": {
+        "arc-free.png": "7802f3afa7b9912c868d999696199cab0d2f0b4b2f9d5c5b5704ad8fa1b9d79e",
+        "arc-lock.png": "27662d684085b895691527f1e4b43005ddef83f31109f926dc0c4b6e3eb8d08a",
+        "lane-free.png": "0d69e11c5b98839deab8faed1f37771246980d83e6e119abd88729d0d823a0af",
+        "lane-lock.png": "0f4d644905685886a038a43565842275923c711ed1e003e2d451a3212bc1598c"
+      }
+    }
+  ],
+  "skipped_busy": [
+    1,
+    2,
+    3
+  ]
+}
