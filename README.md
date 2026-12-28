@@ -71,3 +71,9 @@ OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_offline t
 取两条街各六个视角的三维表面样本。每折同时去掉两条街的同角度。固定多层感知机、位置编码和优化器，对比共享位置颜色与自由的视线和街道响应。12 张图等权平均绝对误差从 17.98 升至 27.49，全部退化。自由分支不采用。训练目标来自生成的外观，不能当成真实材质测量。上游使用同车几何且生成参考相互依赖。
 
 运行 `python3 paired/report.py paired/96 96` 可用 Python 标准库从 14 份实测回执复算。每个训练文件名末尾为 1–6 时表示去掉该角，0 表示全量拟合。私有缓存由[主仓投影程序和图像记录](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-relight95)构造。可用 PyTorch、NumPy 和 CUDA 运行 `python paired/radiance96.py CACHE OUTPUT 1 0`，后两项为去掉的角度和响应开关。缓存用 arc-01.npz 至 lane-06.npz，xyz、direction 和 rgb 均为 N×3 浮点数，rgb 按 OpenCV 蓝绿红顺序，weight 为 N 维置信度。共享源图、注册误差和遮挡是主要限制。
+
+## R97 · 限制方向响应
+
+[训练代码](paired/radiance.py)保留 R96 的共享网络。[第二阶段](paired/calibrate.py)冻结网络，从训练折内学习街道偏移和增益，另测额外一阶角度项。运行 `python paired/calibrate.py CACHE OUTPUT 1` 测第一角。每折重训一次，输出两种响应头的系数和逐图误差。输入残差截断在 ±15，输出变化限于 ±8。位置特征和训练种子沿用上一轮。
+
+`python3 paired/report.py paired/97 97` 复算 12 张留出。共享复跑、街道响应、再加方向分别为 17.98、17.73、17.88。后两组各有九张改善，弯街正前、正侧、正后退化。图像仍缺少灯和轮辐。这只说明对生成颜色的回归略有改善，无法从中推断材料的物理属性。
