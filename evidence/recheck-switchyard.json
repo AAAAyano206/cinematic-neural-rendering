@@ -1,0 +1,18 @@
+{
+  "views_at_least_10000": 7,
+  "median_centers_in_frustum": 461616,
+  "counts_by_frame": {
+    "0": 179,
+    "180": 461616,
+    "354": 10984,
+    "600": 63812,
+    "861": 4,
+    "1100": 561745,
+    "1373": 559392,
+    "1500": 602569,
+    "1535": 609946
+  },
+  "placed_points": 1262566,
+  "route_clearance_m": 205.001,
+  "max_quaternion_norm_error": 0.0003736
+}
