@@ -65,3 +65,9 @@ OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_offline t
 已在 CPU 上执行 **10 项测试**，其中 R95 新增五项，覆盖方向和体色分离、常量入射积分、深度和掠射权重、训练误差下降、无效观测隔离。节点 B 的 RTX 5090 实跑 113 个训练相机、73,115 个点、1,005,325 条有效记录。原场地六个历史开发留出机位的预乘前景 MAE 由冻结颜色的 **28.15** 变为 R95 置信限幅的 **28.07**，等权消融为 **28.05**，置信直接预测为 **29.67**。街景首版反射有碎斑，独立低通返工将新增反射增量的高频残差降低约 **56%**。两街仍各 **0/6** 通过 P1，主体玻璃、黑色后围和光照分离需要独立同车测量复验。
 
 [主项目 R95 双街六角、留出图、逐角指标及复跑入口](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-relight95/inverse)
+
+## R96 · 同角双街留出
+
+取两条街各六个视角的三维表面样本。每折同时去掉两条街的同角度。固定多层感知机、位置编码和优化器，对比共享位置颜色与自由的视线和街道响应。12 张图等权平均绝对误差从 17.98 升至 27.49，全部退化。自由分支不采用。训练目标来自生成的外观，不能当成真实材质测量。上游使用同车几何且生成参考相互依赖。
+
+运行 `python3 paired/report.py paired/96 96` 可用 Python 标准库从 14 份实测回执复算。每个训练文件名末尾为 1–6 时表示去掉该角，0 表示全量拟合。私有缓存由[主仓投影程序和图像记录](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-relight95)构造。可用 PyTorch、NumPy 和 CUDA 运行 `python paired/radiance96.py CACHE OUTPUT 1 0`，后两项为去掉的角度和响应开关。缓存用 arc-01.npz 至 lane-06.npz，xyz、direction 和 rgb 均为 N×3 浮点数，rgb 按 OpenCV 蓝绿红顺序，weight 为 N 维置信度。共享源图、注册误差和遮挡是主要限制。
