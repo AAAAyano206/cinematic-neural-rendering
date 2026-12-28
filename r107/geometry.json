@@ -1,0 +1,161 @@
+{
+  "archive_bytes": 473760675,
+  "archive_sha256": "3e47e017d63c9f45cee3bf675640b0d16bb33ad1ee31df2c7e1d1ab0d035fa60",
+  "license_member_sha256": "4211d679dceb5d5e7d11541db839c2cbafcd7a5fa746c903da36b30c369178cc",
+  "mesh": {
+    "sha256": "20162b5ec8595ae00a09d70cd0d263e2592b9154b7d2a53c175c7fa6815091d4",
+    "counts": {
+      "v": 2836035,
+      "vt": 2948378,
+      "vn": 2835963,
+      "f": 5672461
+    },
+    "index_min": [
+      1,
+      1,
+      1
+    ],
+    "index_max": [
+      2836035,
+      2948378,
+      2835963
+    ],
+    "faces_with_repeated_position_index": 0,
+    "materials": [
+      "defaultMat"
+    ],
+    "material_libraries": [
+      "FIN_CAR.mtl"
+    ]
+  },
+  "missing_material_libraries": [
+    "FIN_CAR.mtl"
+  ],
+  "textures_png_and_zip_checked": [
+    {
+      "member": "car/textures/Model_AO.png",
+      "mode": "L",
+      "shape_wh": [
+        8192,
+        8192
+      ]
+    },
+    {
+      "member": "car/textures/Model_BaseColor.png",
+      "mode": "RGB",
+      "shape_wh": [
+        8192,
+        8192
+      ]
+    },
+    {
+      "member": "car/textures/Model_Metallic.png",
+      "mode": "L",
+      "shape_wh": [
+        8192,
+        8192
+      ]
+    },
+    {
+      "member": "car/textures/Model_Normal.png",
+      "mode": "RGB",
+      "shape_wh": [
+        8192,
+        8192
+      ]
+    },
+    {
+      "member": "car/textures/Model_Roughness.png",
+      "mode": "I;16",
+      "shape_wh": [
+        8192,
+        8192
+      ]
+    }
+  ],
+  "spatial": {
+    "obj_axes_before_horizontal_pca": [
+      0,
+      1,
+      2
+    ],
+    "horizontal_pca_columns": [
+      [
+        0.6231836673451598,
+        -0.7820755185749247
+      ],
+      [
+        0.7820755185749247,
+        0.6231836673451598
+      ]
+    ],
+    "axis_signs": [
+      1,
+      1,
+      1
+    ],
+    "extent_native_units": [
+      3663.949951171875,
+      4042.97998046875,
+      1227.85693359375
+    ],
+    "bounds_native_units": [
+      [
+        -1831.3299560546875,
+        -2023.719970703125,
+        -611.718994140625
+      ],
+      [
+        1832.6199951171875,
+        2019.260009765625,
+        616.1380004882812
+      ]
+    ],
+    "oriented_extent_display": [
+      4.455857899121765,
+      2.1146114007796633,
+      1.2278569946289062
+    ],
+    "display_units_per_obj_unit": 0.001,
+    "display_horizontal_grid_step": 0.05,
+    "center_region_half_extent_display": [
+      1.0,
+      0.45
+    ],
+    "center_column_count": 720,
+    "center_columns_with_vertices": 720,
+    "center_columns_with_lowest_vertex_below_0_30_display": 210,
+    "center_height_bin_edges_display": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.3
+    ],
+    "center_vertex_histogram": [
+      0,
+      441,
+      42224,
+      53677,
+      57833,
+      99179,
+      46197,
+      65881,
+      43654,
+      19730,
+      35492,
+      45969,
+      10700
+    ],
+    "center_height_gap_columns_at_least_0_45_display": 442
+  }
+}
