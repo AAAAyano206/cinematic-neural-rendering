@@ -1,0 +1,4310 @@
+{
+  "release": "https://github.com/SLU-AIRLab/DensePol/releases/tag/dataset-v1.0",
+  "license": "CC BY 4.0",
+  "frame_wh": [
+    1250,
+    1250
+  ],
+  "sampling": "nominal analyzer indices; all RGGB green sites in fixed boxes; uint8 DN",
+  "training_dn_range_inclusive": [
+    8,
+    250
+  ],
+  "archives": [
+    {
+      "sample": "cleaned_1468",
+      "archive": "densepol-sweeps-val-outdoor_168.tar",
+      "bytes": 142192640,
+      "sha256": "4c9256f88ca68e1cd3f3a159ec12b293333705033e89582d4b3bd430024e0c33",
+      "verified_frames": 180
+    },
+    {
+      "sample": "cleaned_1472",
+      "archive": "densepol-sweeps-val-outdoor_172.tar",
+      "bytes": 147066880,
+      "sha256": "a7ce59bd05baa964f919043900afe8ac0abd1acfb2cbfa39262dd9fece11715f",
+      "verified_frames": 180
+    },
+    {
+      "sample": "cleaned_1473",
+      "archive": "densepol-sweeps-val-outdoor_173.tar",
+      "bytes": 141946880,
+      "sha256": "3032868f2228e736102fcc2539a71a8d92a76729eec134d522af20ebf14c754d",
+      "verified_frames": 180
+    }
+  ],
+  "folds": [
+    {
+      "test_first_angles_deg": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "training_first_angles_deg": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "regions": {
+        "cleaned_1468/rear-side-window": {
+          "green_sites": 17028,
+          "accepted_training_sites": 16217,
+          "normalized_local_signature": [
+            -0.05203806043428136,
+            0.08826771128775925
+          ],
+          "training_modulation_pct": {
+            "p10": 7.080770309525938,
+            "p50": 10.94422284780854,
+            "p90": 16.12496749583961
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.7184896899402355,
+            "p50": 3.0738313674624065,
+            "p90": 8.377664242289342
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 17.513569303842868,
+            "p50": 24.432433471792407,
+            "p90": 66.2614758594946
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 203,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 1.0854722464391995,
+              "p50": 1.7738846260866752,
+              "p90": 4.848482651860255
+            },
+            "pct_of_training_mean": {
+              "p10": 4.090770262464472,
+              "p50": 6.328022655094832,
+              "p90": 9.733577815881358
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.9264628073124864,
+                "p50": 1.622754859285078,
+                "p90": 5.585099115615556
+              },
+              "pct_of_training_mean": {
+                "p10": 3.432443959270033,
+                "p50": 5.328836556004621,
+                "p90": 13.099426511104143
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.9112369337673473,
+                "p50": 1.5246697656846597,
+                "p90": 4.404643501303704
+              },
+              "pct_of_training_mean": {
+                "p10": 3.761488822146505,
+                "p50": 5.3736351928770585,
+                "p90": 8.557071552472491
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.9774585941134863,
+                "p50": 3.0400137992294542,
+                "p90": 9.025462185083505
+              },
+              "pct_of_training_mean": {
+                "p10": 8.918631915888932,
+                "p50": 10.908303656617251,
+                "p90": 15.656226599911898
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 2.11911535708026,
+                "p50": 3.1584884891951126,
+                "p90": 8.63956290334337
+              },
+              "pct_of_training_mean": {
+                "p10": 9.29274322214032,
+                "p50": 11.087607566208698,
+                "p90": 15.375065706905868
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.06193059697276626,
+                -0.19531035950936523
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.10478803267770902,
+                -0.226231355346595
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": -0.8406832598751413,
+            "other_sweeps_pool": -104.70328826891104,
+            "other_sweeps_same_class": -108.06807357818093
+          }
+        },
+        "cleaned_1468/door-paint": {
+          "green_sites": 74250,
+          "accepted_training_sites": 12624,
+          "normalized_local_signature": [
+            -0.06613260776606762,
+            0.024897443024246138
+          ],
+          "training_modulation_pct": {
+            "p10": 6.598527812366006,
+            "p50": 9.344547617840576,
+            "p90": 15.86663369449117
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 0.849054478495207,
+            "p50": 1.2253848425811982,
+            "p90": 1.8273197343980663
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.398024602763407,
+            "p50": 11.143091193647205,
+            "p90": 12.7164591661005
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 3,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.5686423883986411,
+              "p50": 0.7049428660852202,
+              "p90": 0.8880299640693348
+            },
+            "pct_of_training_mean": {
+              "p10": 4.390750026025529,
+              "p50": 5.608761151256683,
+              "p90": 7.791985905474014
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.6708203932499369,
+                "p50": 1.1726039399558574,
+                "p90": 1.5356865999719258
+              },
+              "pct_of_training_mean": {
+                "p10": 5.868256670309606,
+                "p50": 9.194637408720986,
+                "p90": 11.589072006717144
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.580092837844159,
+                "p50": 0.7186017338889511,
+                "p90": 0.90206487211497
+              },
+              "pct_of_training_mean": {
+                "p10": 4.807836760009539,
+                "p50": 5.86147804007487,
+                "p90": 7.1018603970141845
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.1572936036748567,
+                "p50": 1.3597913146900584,
+                "p90": 1.5424992976200864
+              },
+              "pct_of_training_mean": {
+                "p10": 9.479556855051461,
+                "p50": 10.933845389322617,
+                "p90": 12.643316768879346
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 1.1515513326630284,
+                "p50": 1.3969399013393973,
+                "p90": 1.8057230080356206
+              },
+              "pct_of_training_mean": {
+                "p10": 8.943850539822144,
+                "p50": 10.701536522923242,
+                "p90": 15.59542552011845
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.06193059697276626,
+                -0.19531035950936523
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/door-paint",
+                "cleaned_1473/door-paint"
+              ],
+              "normalized_coefficients": [
+                0.037330311352824636,
+                -0.23980525792130666
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 36.25112356779465,
+            "other_sweeps_pool": -18.915460211101042,
+            "other_sweeps_same_class": -16.388891124439375
+          }
+        },
+        "cleaned_1468/wheel-region": {
+          "green_sites": 4500,
+          "accepted_training_sites": 3739,
+          "normalized_local_signature": [
+            0.0013351342487946639,
+            0.13099498412086485
+          ],
+          "training_modulation_pct": {
+            "p10": 10.034270824648893,
+            "p50": 13.157471954734746,
+            "p90": 16.390576109897737
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.8932141930372322,
+            "p50": 2.190313731092841,
+            "p90": 2.4461014071214744
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 10.64761891652606,
+            "p50": 14.564229749946225,
+            "p90": 19.572744585634275
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.8688833736336118,
+              "p50": 1.084646639847897,
+              "p90": 1.326419569979293
+            },
+            "pct_of_training_mean": {
+              "p10": 4.997017222737462,
+              "p50": 6.457891457085273,
+              "p90": 8.023745814212269
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 1.0762589527308628,
+                "p50": 1.3291601358251257,
+                "p90": 1.5684383545321792
+              },
+              "pct_of_training_mean": {
+                "p10": 5.822362450024158,
+                "p50": 7.868995937136131,
+                "p90": 10.261138665198677
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.6471205906603174,
+                "p50": 0.7976310492185673,
+                "p90": 1.0041302511780885
+              },
+              "pct_of_training_mean": {
+                "p10": 3.761525824945767,
+                "p50": 4.748965274325198,
+                "p90": 5.920790846901083
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.9068594497565223,
+                "p50": 2.2883416151224716,
+                "p90": 2.6945078697365017
+              },
+              "pct_of_training_mean": {
+                "p10": 11.520463697445653,
+                "p50": 13.54656175615983,
+                "p90": 15.919758720675164
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.06193059697276626,
+                -0.19531035950936523
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 39.64966671397784,
+            "other_sweeps_pool": -72.15108337049176
+          }
+        },
+        "cleaned_1472/front-side-window": {
+          "green_sites": 15960,
+          "accepted_training_sites": 15960,
+          "normalized_local_signature": [
+            0.1170335593164649,
+            -0.1695853705762117
+          ],
+          "training_modulation_pct": {
+            "p10": 19.52623169009551,
+            "p50": 20.628879271534803,
+            "p90": 21.774643613531342
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 19.117012285703584,
+            "p50": 20.974099083287854,
+            "p90": 23.16904485166589
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 76.44257054109688,
+            "p50": 80.68633628396825,
+            "p90": 85.73343360203695
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 10.184489840134674,
+              "p50": 11.073592210471507,
+              "p90": 12.14179106530983
+            },
+            "pct_of_training_mean": {
+              "p10": 10.28115141143925,
+              "p50": 10.87991653860088,
+              "p90": 11.592702906463355
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 9.213215146371724,
+                "p50": 9.901178381048052,
+                "p90": 10.776517681205434
+              },
+              "pct_of_training_mean": {
+                "p10": 9.19315969958928,
+                "p50": 9.738832431301182,
+                "p90": 10.40309315617067
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 10.703564881714751,
+                "p50": 11.685174865368635,
+                "p90": 12.85120613149105
+              },
+              "pct_of_training_mean": {
+                "p10": 10.768351518477049,
+                "p50": 11.49269185615012,
+                "p90": 12.292165926849197
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 4.1695622732684035,
+                "p50": 4.686937205720593,
+                "p90": 5.306666119702929
+              },
+              "pct_of_training_mean": {
+                "p10": 4.070140675184579,
+                "p50": 4.613582554593481,
+                "p90": 5.234417734800223
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 6.486094711866234,
+                "p50": 7.06209967488694,
+                "p90": 7.776865439890987
+              },
+              "pct_of_training_mean": {
+                "p10": 6.386869797563002,
+                "p50": 6.951725027497545,
+                "p90": 7.6016579239730735
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.028578572934475705,
+                -0.15960273871811384
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.04843082609412693,
+                -0.1402803280586047
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": -18.00892907051086,
+            "other_sweeps_pool": 52.62694386479887,
+            "other_sweeps_same_class": 28.61849634916922
+          }
+        },
+        "cleaned_1472/door-paint": {
+          "green_sites": 35700,
+          "accepted_training_sites": 16603,
+          "normalized_local_signature": [
+            0.07174714206671337,
+            -0.11936921452972553
+          ],
+          "training_modulation_pct": {
+            "p10": 8.164947776458943,
+            "p50": 14.061821557886658,
+            "p90": 21.16151879959079
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 0.9720380992733857,
+            "p50": 1.53430079618518,
+            "p90": 2.5525114601109355
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.099786770264405,
+            "p50": 9.43364172206228,
+            "p90": 11.253692414071152
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 77415,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.730829027494879,
+              "p50": 1.4649848311691,
+              "p90": 2.028179944332104
+            },
+            "pct_of_training_mean": {
+              "p10": 5.945254108180908,
+              "p50": 13.543510250786397,
+              "p90": 16.906820798715632
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.7129749878735813,
+                "p50": 1.4053469322555197,
+                "p90": 2.330951164939612
+              },
+              "pct_of_training_mean": {
+                "p10": 6.10805640666767,
+                "p50": 12.862495363740603,
+                "p90": 19.271533275634802
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.7417046620111062,
+                "p50": 1.4407517217437493,
+                "p90": 2.0123213925535146
+              },
+              "pct_of_training_mean": {
+                "p10": 6.020500442228632,
+                "p50": 13.306897852119194,
+                "p90": 16.82880474320972
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 0.7055474845540343,
+                "p50": 1.0709918871744577,
+                "p90": 1.8949911946052995
+              },
+              "pct_of_training_mean": {
+                "p10": 6.556084300495216,
+                "p50": 9.681986611467943,
+                "p90": 15.058135455922619
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 0.5230493009419531,
+                "p50": 0.7226957903347306,
+                "p90": 1.797902202326269
+              },
+              "pct_of_training_mean": {
+                "p10": 4.873793255869503,
+                "p50": 6.5879158058475635,
+                "p90": 14.501770769875867
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.028578572934475705,
+                -0.15960273871811384
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/door-paint",
+                "cleaned_1473/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.03160956356356586,
+                -0.16767192914432083
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": -3.4550254504375655,
+            "other_sweeps_pool": 24.726996296834592,
+            "other_sweeps_same_class": 48.78197721711987
+          }
+        },
+        "cleaned_1472/roof-glare": {
+          "green_sites": 11162,
+          "accepted_training_sites": 6911,
+          "normalized_local_signature": [
+            -0.07215206706669869,
+            0.2831613780000478
+          ],
+          "training_modulation_pct": {
+            "p10": 13.662975362019086,
+            "p50": 29.268544348965857,
+            "p90": 33.83376953224868
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 13.976748917798524,
+            "p50": 26.751104971789196,
+            "p90": 46.14304249041518
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 51.57347884628,
+            "p50": 74.70907265056472,
+            "p90": 115.20182756830894
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 529,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 7.079312584330952,
+              "p50": 14.751951377510858,
+              "p90": 26.551418930486967
+            },
+            "pct_of_training_mean": {
+              "p10": 7.090907573867734,
+              "p50": 16.020109828690323,
+              "p90": 19.420070145167585
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 9.706956268573585,
+                "p50": 20.154610721453622,
+                "p90": 36.22165558520667
+              },
+              "pct_of_training_mean": {
+                "p10": 9.280518749832865,
+                "p50": 22.008087971870978,
+                "p90": 26.48520718313251
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 6.895773890666593,
+                "p50": 14.241756216804017,
+                "p90": 25.68561238820619
+              },
+              "pct_of_training_mean": {
+                "p10": 6.886199297918692,
+                "p50": 15.422063734162915,
+                "p90": 18.857726017184245
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 14.703893433535185,
+                "p50": 26.21930433026113,
+                "p90": 44.44530596006435
+              },
+              "pct_of_training_mean": {
+                "p10": 15.45562748956236,
+                "p50": 27.919282490161724,
+                "p90": 32.32799915102327
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 24.391858152904472,
+                "p50": 37.71855608232022,
+                "p90": 60.652872975562566
+              },
+              "pct_of_training_mean": {
+                "p10": 27.41159659222329,
+                "p50": 39.109225191361666,
+                "p90": 43.30035870522461
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.028578572934475705,
+                -0.15960273871811384
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                0.11664152513728619,
+                -0.4920293126832061
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 29.9254721542635,
+            "other_sweeps_pool": -26.85919161103851,
+            "other_sweeps_same_class": -77.70387523599518
+          }
+        },
+        "cleaned_1473/rear-side-window": {
+          "green_sites": 23240,
+          "accepted_training_sites": 23240,
+          "normalized_local_signature": [
+            0.12143913285370364,
+            -0.27565952294458074
+          ],
+          "training_modulation_pct": {
+            "p10": 19.183565407812967,
+            "p50": 30.2025554849424,
+            "p90": 40.777514846602706
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 6.7861565574333,
+            "p50": 8.853833224031636,
+            "p90": 13.40289210513578
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 17.890113341264488,
+            "p50": 20.5081043141969,
+            "p90": 33.825613570443785
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 4.574176458953911,
+              "p50": 5.551004038266775,
+              "p90": 7.820456167585592
+            },
+            "pct_of_training_mean": {
+              "p10": 12.765732257302599,
+              "p50": 18.793980552368282,
+              "p90": 24.09491702720687
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 5.399073994677235,
+                "p50": 6.254998001598402,
+                "p90": 8.377101725004232
+              },
+              "pct_of_training_mean": {
+                "p10": 14.817557568124512,
+                "p50": 21.02594504571318,
+                "p90": 26.579306100724512
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 4.563566715034515,
+                "p50": 5.559859325079607,
+                "p90": 7.738941339027175
+              },
+              "pct_of_training_mean": {
+                "p10": 12.542276196465883,
+                "p50": 18.89319162108773,
+                "p90": 24.02603274909115
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 5.994624139889276,
+                "p50": 6.890176476807442,
+                "p90": 9.046507190375133
+              },
+              "pct_of_training_mean": {
+                "p10": 16.779394366363082,
+                "p50": 23.010924074572678,
+                "p90": 28.574047386142034
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 5.6065295261613555,
+                "p50": 6.465717440158114,
+                "p90": 8.561092249255678
+              },
+              "pct_of_training_mean": {
+                "p10": 15.552997033093966,
+                "p50": 21.641618745207573,
+                "p90": 27.156731409039217
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -3.4483272512454234e-05,
+                0.03972782188783014
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1472/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.032497749441091774,
+                -0.04065882964422623
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 10.143436692089514,
+            "other_sweeps_pool": -9.440617411221663,
+            "other_sweeps_same_class": -2.928161840791632
+          }
+        },
+        "cleaned_1473/front-side-window": {
+          "green_sites": 23650,
+          "accepted_training_sites": 23645,
+          "normalized_local_signature": [
+            0.07589140586295849,
+            -0.23344917251899253
+          ],
+          "training_modulation_pct": {
+            "p10": 20.15457666444558,
+            "p50": 24.585224523623193,
+            "p90": 30.73712323610296
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 4.14306969640073,
+            "p50": 4.737951514286764,
+            "p90": 6.688934356186366
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 12.377956462095048,
+            "p50": 15.185034381261076,
+            "p90": 18.475399197421716
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 210,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 3.145901213391039,
+              "p50": 3.553255549492607,
+              "p90": 4.78375143318932
+            },
+            "pct_of_training_mean": {
+              "p10": 15.853975217962711,
+              "p50": 18.1591251963752,
+              "p90": 21.388668856788637
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 3.662876829305985,
+                "p50": 4.279797502997854,
+                "p90": 5.979827199287061
+              },
+              "pct_of_training_mean": {
+                "p10": 18.76454519104623,
+                "p50": 21.991701072591702,
+                "p90": 25.69103175220465
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 3.0802966418919517,
+                "p50": 3.499805426587442,
+                "p90": 4.7768415876615204
+              },
+              "pct_of_training_mean": {
+                "p10": 15.30980870650684,
+                "p50": 17.973916758222426,
+                "p90": 21.360283933352193
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 4.021183615551545,
+                "p50": 4.649287727070705,
+                "p90": 6.478531131857444
+              },
+              "pct_of_training_mean": {
+                "p10": 20.668128292598304,
+                "p50": 23.90738512610708,
+                "p90": 27.628987541694915
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 3.804421072320362,
+                "p50": 4.420327479701829,
+                "p90": 6.186788608248433
+              },
+              "pct_of_training_mean": {
+                "p10": 19.52111862244203,
+                "p50": 22.74469829980884,
+                "p90": 26.380326039776786
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -3.4483272512454234e-05,
+                0.03972782188783014
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1472/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.032497749441091774,
+                -0.04065882964422623
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 18.269547685770647,
+            "other_sweeps_pool": -8.710940764390873,
+            "other_sweeps_same_class": -3.424006286424097
+          }
+        },
+        "cleaned_1473/door-paint": {
+          "green_sites": 32825,
+          "accepted_training_sites": 32546,
+          "normalized_local_signature": [
+            0.0029134806389359037,
+            -0.3602413013128878
+          ],
+          "training_modulation_pct": {
+            "p10": 34.34342208006251,
+            "p50": 36.04278059187837,
+            "p90": 39.370811951582326
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 7.394414636534,
+            "p50": 8.552762896201376,
+            "p90": 11.398336007923055
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 13.809265299084704,
+            "p50": 15.201526878048291,
+            "p90": 17.659306975358607
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 58055,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 4.9930124775473335,
+              "p50": 5.797260488074169,
+              "p90": 7.719451431670423
+            },
+            "pct_of_training_mean": {
+              "p10": 23.100376698707933,
+              "p50": 24.489672168465944,
+              "p90": 26.698368970917656
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 7.878240074195928,
+                "p50": 8.978678447670719,
+                "p90": 12.21372179149337
+              },
+              "pct_of_training_mean": {
+                "p10": 36.35488001034061,
+                "p50": 37.91323063055772,
+                "p90": 42.24418976860474
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 4.616651257491421,
+                "p50": 5.4330523733447444,
+                "p90": 7.180333604409428
+              },
+              "pct_of_training_mean": {
+                "p10": 21.294740353838307,
+                "p50": 22.9406968390134,
+                "p90": 24.944096084640435
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 8.284752682510586,
+                "p50": 9.432599660375377,
+                "p90": 12.760129459502046
+              },
+              "pct_of_training_mean": {
+                "p10": 38.253931552188305,
+                "p50": 39.81322867331164,
+                "p90": 44.137576915198196
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 7.4496595519001,
+                "p50": 8.503108836707712,
+                "p90": 11.640167972102908
+              },
+              "pct_of_training_mean": {
+                "p10": 34.352170578877434,
+                "p50": 35.91218734381556,
+                "p90": 40.245541683077896
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -3.4483272512454234e-05,
+                0.03972782188783014
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/door-paint",
+                "cleaned_1472/door-paint"
+              ],
+              "normalized_coefficients": [
+                0.0028072671503228744,
+                -0.047235885752739695
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 39.491579964374225,
+            "other_sweeps_pool": -5.011437989203005,
+            "other_sweeps_same_class": 5.277955092355901
+          }
+        },
+        "cleaned_1473/door-glare": {
+          "green_sites": 3536,
+          "accepted_training_sites": 953,
+          "normalized_local_signature": [
+            0.11664152513728619,
+            -0.4920293126832061
+          ],
+          "training_modulation_pct": {
+            "p10": 44.38831286074203,
+            "p50": 50.27004655326602,
+            "p90": 56.29039758971677
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 9.063092791025799,
+            "p50": 23.735723619649562,
+            "p90": 59.84894188796749
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 11.281682754707381,
+            "p50": 23.115172715966576,
+            "p90": 47.769088013389876
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 367,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 5.454515350838658,
+              "p50": 15.250958530896051,
+              "p90": 40.07729425706047
+            },
+            "pct_of_training_mean": {
+              "p10": 26.518300906927703,
+              "p50": 32.23876985820248,
+              "p90": 36.429719734296604
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 6.602650746410864,
+                "p50": 21.226359398948595,
+                "p90": 56.119722193644805
+              },
+              "pct_of_training_mean": {
+                "p10": 31.916829450029287,
+                "p50": 45.024114391649036,
+                "p90": 51.166962188206455
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 5.321025807563478,
+                "p50": 14.793359038088994,
+                "p90": 38.370445486892905
+              },
+              "pct_of_training_mean": {
+                "p10": 26.273767201277252,
+                "p50": 31.601796845659713,
+                "p90": 35.56484684684151
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 6.995449078475214,
+                "p50": 22.127568302096314,
+                "p90": 58.17539331581363
+              },
+              "pct_of_training_mean": {
+                "p10": 33.90978275853087,
+                "p50": 46.96163339257967,
+                "p90": 53.10258492703127
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 8.40157741709598,
+                "p50": 25.212899121128874,
+                "p90": 64.96077091296779
+              },
+              "pct_of_training_mean": {
+                "p10": 40.94469009233131,
+                "p50": 53.448831299208415,
+                "p90": 59.45454546244934
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -3.4483272512454234e-05,
+                0.03972782188783014
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -0.07215206706669869,
+                0.2831613780000478
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 29.811397130953587,
+            "other_sweeps_pool": -4.303291751786231,
+            "other_sweeps_same_class": -18.711566060524177
+          }
+        }
+      }
+    },
+    {
+      "test_first_angles_deg": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "training_first_angles_deg": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "regions": {
+        "cleaned_1468/rear-side-window": {
+          "green_sites": 17028,
+          "accepted_training_sites": 16199,
+          "normalized_local_signature": [
+            -0.032972984826725636,
+            0.10697830385718372
+          ],
+          "training_modulation_pct": {
+            "p10": 8.133741967764465,
+            "p50": 12.178557117161608,
+            "p90": 19.014239567801322
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.9795851221959646,
+            "p50": 3.473527012439829,
+            "p90": 10.099050223857253
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 16.931702231864776,
+            "p50": 24.561134896365388,
+            "p90": 65.07053784170016
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 40,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.8296334516785643,
+              "p50": 1.114674840480398,
+              "p90": 2.0916899053918256
+            },
+            "pct_of_training_mean": {
+              "p10": 2.5838773187186477,
+              "p50": 3.9433990047642737,
+              "p90": 5.05113103273568
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 1.5110702608857516,
+                "p50": 2.625198405200389,
+                "p90": 7.428548450080057
+              },
+              "pct_of_training_mean": {
+                "p10": 6.044771360607183,
+                "p50": 9.195644946343615,
+                "p90": 14.184718150850978
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.8296732081047724,
+                "p50": 1.2139566179830545,
+                "p90": 2.791322115566916
+              },
+              "pct_of_training_mean": {
+                "p10": 2.9630192677575664,
+                "p50": 4.315378861551762,
+                "p90": 5.912588112555177
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 4.874287453176231,
+                "p50": 10.153827500272792,
+                "p90": 26.66296439457296
+              },
+              "pct_of_training_mean": {
+                "p10": 23.12101750698864,
+                "p50": 35.76258600404587,
+                "p90": 41.40269262797865
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 5.859214139117371,
+                "p50": 11.56361150492818,
+                "p90": 30.598824470710966
+              },
+              "pct_of_training_mean": {
+                "p10": 28.055542969322733,
+                "p50": 40.709061617119175,
+                "p90": 46.33623340319775
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.017194300430803156,
+                -0.28763285474082884
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.014784411930233998,
+                -0.33973699487372483
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 53.071493226066224,
+            "other_sweeps_pool": -288.907860326489,
+            "other_sweeps_same_class": -342.69936317306343
+          }
+        },
+        "cleaned_1468/door-paint": {
+          "green_sites": 74250,
+          "accepted_training_sites": 21115,
+          "normalized_local_signature": [
+            -0.05536422620999559,
+            0.1162833919909395
+          ],
+          "training_modulation_pct": {
+            "p10": 8.83415193669119,
+            "p50": 12.69128932741376,
+            "p90": 15.706710629395939
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.144274922032401,
+            "p50": 1.4668669967977166,
+            "p90": 1.7894266202347742
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.316267370385889,
+            "p50": 10.166372289086599,
+            "p90": 12.286696272174918
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 22325,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.6379219736334879,
+              "p50": 0.8514693182963203,
+              "p90": 1.0578673503829472
+            },
+            "pct_of_training_mean": {
+              "p10": 4.895672958243933,
+              "p50": 7.3861792484026045,
+              "p90": 9.214147937726338
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.7691987172809551,
+                "p50": 1.5785013990068766,
+                "p90": 1.8686001890898616
+              },
+              "pct_of_training_mean": {
+                "p10": 5.918661941592957,
+                "p50": 13.782663399266395,
+                "p90": 16.429732278688345
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.5612273724370394,
+                "p50": 0.6747253539108343,
+                "p90": 0.8044091880096558
+              },
+              "pct_of_training_mean": {
+                "p10": 4.620260625844176,
+                "p50": 5.646831311441487,
+                "p90": 6.803903555390215
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 3.5745016572747934,
+                "p50": 4.554959846080047,
+                "p90": 4.992545971444309
+              },
+              "pct_of_training_mean": {
+                "p10": 27.707225576678237,
+                "p50": 40.25811998581534,
+                "p90": 43.08755846880218
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 3.5454263373091424,
+                "p50": 4.532284120886385,
+                "p90": 4.969622158529762
+              },
+              "pct_of_training_mean": {
+                "p10": 27.47960923742388,
+                "p50": 40.06664589707563,
+                "p90": 42.88890291503348
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.017194300430803156,
+                -0.28763285474082884
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/door-paint",
+                "cleaned_1473/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.04412118986544235,
+                -0.28566554131037664
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 59.02946224644759,
+            "other_sweeps_pool": -192.09245571475063,
+            "other_sweeps_same_class": -190.70321705170747
+          }
+        },
+        "cleaned_1468/wheel-region": {
+          "green_sites": 4500,
+          "accepted_training_sites": 4079,
+          "normalized_local_signature": [
+            0.003500304200636396,
+            0.11846057002419914
+          ],
+          "training_modulation_pct": {
+            "p10": 8.897431727540585,
+            "p50": 11.888028950362244,
+            "p90": 14.981740991761445
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.5593176339268235,
+            "p50": 1.9891149318349752,
+            "p90": 2.3479104359675245
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 10.473112964160977,
+            "p50": 15.027522085176166,
+            "p90": 20.152957184174767
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 1689,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.9131827714517139,
+              "p50": 1.0961105479527755,
+              "p90": 1.2943895575110818
+            },
+            "pct_of_training_mean": {
+              "p10": 4.934862847947517,
+              "p50": 6.520280854173459,
+              "p90": 8.552798089366355
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 1.9148542155126762,
+                "p50": 2.2379305917148846,
+                "p90": 2.51163957074524
+              },
+              "pct_of_training_mean": {
+                "p10": 10.283672512932819,
+                "p50": 13.403932935682324,
+                "p90": 17.107507724964815
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.6207966370645072,
+                "p50": 0.7788598351902395,
+                "p90": 0.9851141073865879
+              },
+              "pct_of_training_mean": {
+                "p10": 3.5790510479804802,
+                "p50": 4.610930825110668,
+                "p90": 6.0546855172815635
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 5.313492228681429,
+                "p50": 6.865247312296304,
+                "p90": 8.429185015589821
+              },
+              "pct_of_training_mean": {
+                "p10": 37.284023299166265,
+                "p50": 40.420253777028826,
+                "p90": 44.13332308578699
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.017194300430803156,
+                -0.28763285474082884
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 65.6001649125235,
+            "other_sweeps_pool": -201.55517765555908
+          }
+        },
+        "cleaned_1472/front-side-window": {
+          "green_sites": 15960,
+          "accepted_training_sites": 15960,
+          "normalized_local_signature": [
+            0.05523456743443396,
+            -0.2459367469420069
+          ],
+          "training_modulation_pct": {
+            "p10": 24.01586821407561,
+            "p50": 25.214531202716145,
+            "p90": 26.73359539974533
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 22.79505942172165,
+            "p50": 24.86386377810433,
+            "p90": 27.345746101118344
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 69.53535917341138,
+            "p50": 73.5649163563182,
+            "p90": 78.30772365163988
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 2.436407874934094,
+              "p50": 2.813509078239014,
+              "p90": 3.2287897627183146
+            },
+            "pct_of_training_mean": {
+              "p10": 2.5129035744478947,
+              "p50": 2.855778050684261,
+              "p90": 3.2035939141270577
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 15.462319791458633,
+                "p50": 16.860950941944726,
+                "p90": 18.54559695572178
+              },
+              "pct_of_training_mean": {
+                "p10": 16.29257330630665,
+                "p50": 17.091284705122128,
+                "p90": 18.127295456022875
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 5.861285891774398,
+                "p50": 6.569636160272847,
+                "p90": 7.380339944613995
+              },
+              "pct_of_training_mean": {
+                "p10": 6.042812278849257,
+                "p50": 6.67009415447788,
+                "p90": 7.326509634585787
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 6.539856128335052,
+                "p50": 7.439813158249923,
+                "p90": 8.232032014116529
+              },
+              "pct_of_training_mean": {
+                "p10": 6.626447216325628,
+                "p50": 7.575285300432346,
+                "p90": 8.299903524777939
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 3.8022962733756325,
+                "p50": 4.647703811316232,
+                "p90": 5.359459783698452
+              },
+              "pct_of_training_mean": {
+                "p10": 3.8306168301817567,
+                "p50": 4.73050454025269,
+                "p90": 5.438344374638971
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.045092016973470615,
+                -0.2509997302462787
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window"
+              ],
+              "normalized_coefficients": [
+                -0.014618105490152534,
+                -0.22209864460732795
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 60.97371104888971,
+            "other_sweeps_pool": 55.6774962729274,
+            "other_sweeps_same_class": 72.32212427638636
+          }
+        },
+        "cleaned_1472/door-paint": {
+          "green_sites": 35700,
+          "accepted_training_sites": 4397,
+          "normalized_local_signature": [
+            0.04378932305189662,
+            -0.025509846058101505
+          ],
+          "training_modulation_pct": {
+            "p10": 4.604627409356889,
+            "p50": 8.825321617327893,
+            "p90": 17.250178939110796
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 0.5411415445094471,
+            "p50": 1.0885070257705716,
+            "p90": 1.8849739659689715
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 8.745962294205423,
+            "p50": 11.04414571002446,
+            "p90": 12.202750492621147
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 99,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.48040779198975525,
+              "p50": 0.57716981903076,
+              "p90": 0.6945322127890095
+            },
+            "pct_of_training_mean": {
+              "p10": 4.027127990683976,
+              "p50": 4.929968979582745,
+              "p90": 6.011762780445791
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.5244044240850758,
+                "p50": 0.8416254115301732,
+                "p90": 1.2877629181387906
+              },
+              "pct_of_training_mean": {
+                "p10": 4.5067737819247995,
+                "p50": 6.964563114856849,
+                "p90": 11.272973772014275
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.5200056710098677,
+                "p50": 0.6615172959081674,
+                "p90": 0.9080950044033712
+              },
+              "pct_of_training_mean": {
+                "p10": 4.109890889279508,
+                "p50": 5.557223427546533,
+                "p90": 8.432501972088415
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.6131819115148942,
+                "p50": 2.8680255499094596,
+                "p90": 4.224396366807468
+              },
+              "pct_of_training_mean": {
+                "p10": 15.319609692786903,
+                "p50": 24.671917555170115,
+                "p90": 31.414481278842164
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 1.3056211693261646,
+                "p50": 2.5040759867071003,
+                "p90": 3.796720611156767
+              },
+              "pct_of_training_mean": {
+                "p10": 12.39632203555338,
+                "p50": 21.53550476964461,
+                "p90": 28.270644068555022
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.045092016973470615,
+                -0.2509997302462787
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/door-paint",
+                "cleaned_1473/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.09369796449638845,
+                -0.21476892228585615
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 20.20714959576101,
+            "other_sweeps_pool": -254.249321146072,
+            "other_sweeps_same_class": -209.21544416339538
+          }
+        },
+        "cleaned_1472/roof-glare": {
+          "green_sites": 11162,
+          "accepted_training_sites": 6827,
+          "normalized_local_signature": [
+            0.01142321847625683,
+            0.3567369874105798
+          ],
+          "training_modulation_pct": {
+            "p10": 16.677305337172537,
+            "p50": 35.705490396897495,
+            "p90": 41.49292981187241
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 17.498606132464992,
+            "p50": 34.33146145954605,
+            "p90": 59.12925331055064
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 49.366388682895554,
+            "p50": 70.60964542995785,
+            "p90": 112.28745704757225
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 1.9494870920406182,
+              "p50": 3.3140798119538406,
+              "p90": 5.519718424025707
+            },
+            "pct_of_training_mean": {
+              "p10": 1.9053825745297626,
+              "p50": 3.356786135678205,
+              "p90": 3.9733524015108705
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 12.857163703526737,
+                "p50": 24.727683541596317,
+                "p90": 42.21624864167957
+              },
+              "pct_of_training_mean": {
+                "p10": 12.149642211304988,
+                "p50": 25.820912579482826,
+                "p90": 29.578706776718427
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 4.082360520716419,
+                "p50": 8.253101947251924,
+                "p90": 14.58914904431619
+              },
+              "pct_of_training_mean": {
+                "p10": 4.004102784413457,
+                "p50": 8.460779874020412,
+                "p90": 10.372355502605439
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 33.01323527294658,
+                "p50": 50.25056515777742,
+                "p90": 79.10467335145864
+              },
+              "pct_of_training_mean": {
+                "p10": 36.17455876893042,
+                "p50": 49.87889199543318,
+                "p90": 53.64192489402809
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 73.14933538375087,
+                "p50": 103.39634201751961,
+                "p90": 160.98629392564175
+              },
+              "pct_of_training_mean": {
+                "p10": 86.76215850896918,
+                "p50": 100.46337797914738,
+                "p90": 104.22904803679425
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.045092016973470615,
+                -0.2509997302462787
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.08789417755169622,
+                -0.779624903354454
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 67.23283947468492,
+            "other_sweeps_pool": -93.17245988844991,
+            "other_sweeps_same_class": -289.0775652095856
+          }
+        },
+        "cleaned_1473/rear-side-window": {
+          "green_sites": 23240,
+          "accepted_training_sites": 23240,
+          "normalized_local_signature": [
+            0.015759935362528496,
+            -0.4134727511866965
+          ],
+          "training_modulation_pct": {
+            "p10": 26.52329617198409,
+            "p50": 41.42426687584499,
+            "p90": 55.62696146863654
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 9.128205618419619,
+            "p50": 11.439115729455803,
+            "p90": 16.769904388468234
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 12.43133780028907,
+            "p50": 16.091758314100847,
+            "p90": 29.517943713282833
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 1.1958260743101399,
+              "p50": 1.4373611039441136,
+              "p90": 1.800636461550933
+            },
+            "pct_of_training_mean": {
+              "p10": 3.7089346221341835,
+              "p50": 5.051704921446143,
+              "p90": 6.161472317613536
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 6.250999920012798,
+                "p50": 7.911226196402973,
+                "p90": 11.74003122448854
+              },
+              "pct_of_training_mean": {
+                "p10": 18.363878140802573,
+                "p50": 28.56959288593505,
+                "p90": 38.76629722671543
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 2.5818358261447307,
+                "p50": 3.1953354180754507,
+                "p90": 4.344568420571803
+              },
+              "pct_of_training_mean": {
+                "p10": 7.56837499394453,
+                "p50": 11.505081180400406,
+                "p90": 14.765157327174194
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 8.242084252478977,
+                "p50": 9.878138059101328,
+                "p90": 13.792073294982092
+              },
+              "pct_of_training_mean": {
+                "p10": 25.12571263082241,
+                "p50": 35.3496917410519,
+                "p90": 45.55285953206732
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 4.213591621794975,
+                "p50": 6.038941987494788,
+                "p90": 9.728523692436402
+              },
+              "pct_of_training_mean": {
+                "p10": 11.8690173686215,
+                "p50": 22.00155307033504,
+                "p90": 32.166003243336554
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                0.004268367021083761,
+                0.07116877671379895
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1472/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.011130791303854162,
+                -0.0694792215424116
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 59.729628537813674,
+            "other_sweeps_pool": -23.731870741688876,
+            "other_sweeps_same_class": 22.989616414287404
+          }
+        },
+        "cleaned_1473/front-side-window": {
+          "green_sites": 23650,
+          "accepted_training_sites": 23461,
+          "normalized_local_signature": [
+            -0.02664126700626046,
+            -0.35980148649247107
+          ],
+          "training_modulation_pct": {
+            "p10": 30.313447799231994,
+            "p50": 36.1078572843635,
+            "p90": 44.6454098909999
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 5.762528224880121,
+            "p50": 6.6158489813209025,
+            "p90": 9.234803895538954
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.531570938313799,
+            "p50": 12.075877449551772,
+            "p90": 14.812620432938497
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 1,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.8173466556826152,
+              "p50": 0.977667291737498,
+              "p90": 1.2456870036695058
+            },
+            "pct_of_training_mean": {
+              "p10": 4.3273108955740875,
+              "p50": 5.223676479200157,
+              "p90": 6.207649955188831
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 3.858972229320479,
+                "p50": 4.460007473835292,
+                "p90": 6.260990336999411
+              },
+              "pct_of_training_mean": {
+                "p10": 20.164967572229518,
+                "p50": 24.32246362541796,
+                "p90": 30.533139472681654
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 1.7231291612973023,
+                "p50": 2.043946669078192,
+                "p90": 2.7644980589497328
+              },
+              "pct_of_training_mean": {
+                "p10": 9.081895963777907,
+                "p50": 11.046799353353652,
+                "p90": 13.420803511893592
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 5.0720024280557485,
+                "p50": 5.7099349374420445,
+                "p90": 7.898995396924809
+              },
+              "pct_of_training_mean": {
+                "p10": 26.891481465207697,
+                "p50": 31.067665300613424,
+                "p90": 37.301396903047554
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 2.652345101932864,
+                "p50": 3.2640497360889396,
+                "p90": 4.787924980954473
+              },
+              "pct_of_training_mean": {
+                "p10": 13.746757498381,
+                "p50": 17.839400525356076,
+                "p90": 23.991109192965542
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                0.004268367021083761,
+                0.07116877671379895
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1472/front-side-window"
+              ],
+              "normalized_coefficients": [
+                0.011130791303854162,
+                -0.0694792215424116
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 54.58190616098075,
+            "other_sweeps_pool": -27.732394954212026,
+            "other_sweeps_same_class": 26.654631701398944
+          }
+        },
+        "cleaned_1473/door-paint": {
+          "green_sites": 32825,
+          "accepted_training_sites": 15896,
+          "normalized_local_signature": [
+            -0.1320317027827813,
+            -0.5458212365626518
+          ],
+          "training_modulation_pct": {
+            "p10": 53.7305481514024,
+            "p50": 56.09005951303227,
+            "p90": 62.678398273933766
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 11.10256428679194,
+            "p50": 12.55634218499705,
+            "p90": 17.26054669000882
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.29598827510669,
+            "p50": 9.762635330237895,
+            "p90": 10.481749251908333
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 1.3192748418507478,
+              "p50": 1.5632165023470006,
+              "p90": 2.0442500662427117
+            },
+            "pct_of_training_mean": {
+              "p10": 6.1484951594716994,
+              "p50": 6.984797682833658,
+              "p90": 7.8745836728680665
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 7.567474259399015,
+                "p50": 8.577829947467997,
+                "p90": 11.699715074565173
+              },
+              "pct_of_training_mean": {
+                "p10": 36.577285455089196,
+                "p50": 38.3340238232376,
+                "p90": 42.6022430790536
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 2.858196798124119,
+                "p50": 3.33528989651861,
+                "p90": 4.4713327713715
+              },
+              "pct_of_training_mean": {
+                "p10": 13.527618079788372,
+                "p50": 15.001092511859653,
+                "p90": 16.64188464960565
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 8.960572401307433,
+                "p50": 10.096615345883958,
+                "p90": 13.561755309383393
+              },
+              "pct_of_training_mean": {
+                "p10": 43.34149089520591,
+                "p50": 45.10235913687907,
+                "p90": 49.37228042459574
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 8.449180844598233,
+                "p50": 9.53905324913727,
+                "p90": 12.881242700824746
+              },
+              "pct_of_training_mean": {
+                "p10": 40.85501563478984,
+                "p50": 42.61556289235627,
+                "p90": 46.88206636580209
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                0.004268367021083761,
+                0.07116877671379895
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/door-paint",
+                "cleaned_1472/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.005787451579049488,
+                0.04538677296641899
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 60.86742007301049,
+            "other_sweeps_pool": -17.65620886774373,
+            "other_sweeps_same_class": -11.169031168920117
+          }
+        },
+        "cleaned_1473/door-glare": {
+          "green_sites": 3536,
+          "accepted_training_sites": 810,
+          "normalized_local_signature": [
+            -0.08789417755169622,
+            -0.779624903354454
+          ],
+          "training_modulation_pct": {
+            "p10": 71.66602436862813,
+            "p50": 78.61251446609128,
+            "p90": 89.0446733404826
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 18.070436203939977,
+            "p50": 35.04950549121105,
+            "p90": 89.44418379919306
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 7.029100221306614,
+            "p50": 8.736202895073195,
+            "p90": 13.090493115620413
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 5,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 1.7807112943070182,
+              "p50": 3.4779863258083816,
+              "p90": 8.832684371416628
+            },
+            "pct_of_training_mean": {
+              "p10": 6.881681637360131,
+              "p50": 7.87117492959519,
+              "p90": 8.715063201708038
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 12.724720343629414,
+                "p50": 24.283738672932657,
+                "p90": 62.08064857453381
+              },
+              "pct_of_training_mean": {
+                "p10": 49.819450747951024,
+                "p50": 54.53994368708142,
+                "p90": 61.638391012384396
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 4.774008845966848,
+                "p50": 9.156441927146183,
+                "p90": 23.504290605087977
+              },
+              "pct_of_training_mean": {
+                "p10": 18.364858895634146,
+                "p50": 20.730241765688053,
+                "p90": 23.483746263522097
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 14.449075187207237,
+                "p50": 27.34612047597297,
+                "p90": 68.72389480137997
+              },
+              "pct_of_training_mean": {
+                "p10": 56.614303756760464,
+                "p50": 61.34136924931713,
+                "p90": 68.43756307731185
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 21.305338718933786,
+                "p50": 39.48709907904045,
+                "p90": 95.88604534729878
+              },
+              "pct_of_training_mean": {
+                "p10": 83.88163060064312,
+                "p50": 88.57143549635217,
+                "p90": 95.70544047847113
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                0.004268367021083761,
+                0.07116877671379895
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                0.01142321847625683,
+                0.3567369874105798
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 61.9907165936471,
+            "other_sweeps_pool": -12.470540126074114,
+            "other_sweeps_same_class": -62.39737247350992
+          }
+        }
+      }
+    },
+    {
+      "test_first_angles_deg": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "training_first_angles_deg": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "regions": {
+        "cleaned_1468/rear-side-window": {
+          "green_sites": 17028,
+          "accepted_training_sites": 16196,
+          "normalized_local_signature": [
+            -0.016575280004444148,
+            0.08314402564446319
+          ],
+          "training_modulation_pct": {
+            "p10": 6.115624039368467,
+            "p50": 9.733397351728655,
+            "p90": 15.3140544303814
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.677143446997551,
+            "p50": 2.7830251209610166,
+            "p90": 7.896458004139776
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 16.303017132901022,
+            "p50": 25.63822085070094,
+            "p90": 69.91449674780924
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 28,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.9482439911049616,
+              "p50": 1.6538675127011833,
+              "p90": 4.213594064321385
+            },
+            "pct_of_training_mean": {
+              "p10": 3.8171564009645502,
+              "p50": 5.325318020726922,
+              "p90": 10.387781376570192
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 1.1902380714238083,
+                "p50": 2.792101856413913,
+                "p90": 6.920681559117876
+              },
+              "pct_of_training_mean": {
+                "p10": 5.185800275250809,
+                "p50": 9.805757821619657,
+                "p90": 12.626344044805528
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.8880166736610773,
+                "p50": 1.5200530367959075,
+                "p90": 4.235571236395954
+              },
+              "pct_of_training_mean": {
+                "p10": 3.605234105252437,
+                "p50": 5.104849678047261,
+                "p90": 8.640013484593043
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.8685065345330223,
+                "p50": 4.1424969706724015,
+                "p90": 9.64615846646781
+              },
+              "pct_of_training_mean": {
+                "p10": 9.295666513656421,
+                "p50": 14.453045956531835,
+                "p90": 17.202599194723742
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 2.2968790421259886,
+                "p50": 4.955595301632002,
+                "p90": 12.027310420596622
+              },
+              "pct_of_training_mean": {
+                "p10": 10.818722257576912,
+                "p50": 17.432984666990897,
+                "p90": 20.303673357276562
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.1087913821313048,
+                -0.22074090068794355
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window"
+              ],
+              "normalized_coefficients": [
+                -0.08574654910249872,
+                -0.2525952327505348
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 47.94028395447286,
+            "other_sweeps_pool": -47.39346228463723,
+            "other_sweeps_same_class": -77.78314521040679
+          }
+        },
+        "cleaned_1468/door-paint": {
+          "green_sites": 74250,
+          "accepted_training_sites": 13960,
+          "normalized_local_signature": [
+            -0.09409471219233549,
+            0.03207776839930589
+          ],
+          "training_modulation_pct": {
+            "p10": 10.536008573242666,
+            "p50": 13.046922915083815,
+            "p90": 16.001130912240498
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.3151273871021019,
+            "p50": 1.6109099014014245,
+            "p90": 1.8638776485414947
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.386661390669287,
+            "p50": 10.46255228939863,
+            "p90": 12.006926468933411
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 1976,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.662539307010032,
+              "p50": 0.8003905296791057,
+              "p90": 0.9530834447044481
+            },
+            "pct_of_training_mean": {
+              "p10": 5.465987612226612,
+              "p50": 6.597462661952304,
+              "p90": 7.797237242808298
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.9617692030835673,
+                "p50": 1.2583057392117916,
+                "p90": 1.5329709716755893
+              },
+              "pct_of_training_mean": {
+                "p10": 7.507487968296116,
+                "p50": 10.149437194216649,
+                "p90": 13.504393610715367
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.6015187326921263,
+                "p50": 0.7653782972995959,
+                "p90": 0.9805980671105275
+              },
+              "pct_of_training_mean": {
+                "p10": 5.148247029988734,
+                "p50": 6.319040791130089,
+                "p90": 7.677919342775845
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.5646884133827608,
+                "p50": 1.8610305849722144,
+                "p90": 2.135535577300756
+              },
+              "pct_of_training_mean": {
+                "p10": 12.247197756394552,
+                "p50": 15.004472415792705,
+                "p90": 18.74107110735034
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 1.376400121063391,
+                "p50": 1.6553064321835396,
+                "p90": 1.934138476142173
+              },
+              "pct_of_training_mean": {
+                "p10": 10.728366086717553,
+                "p50": 13.37014691961576,
+                "p90": 16.952028720020916
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.1087913821313048,
+                -0.22074090068794355
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/door-paint",
+                "cleaned_1473/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.13415059871528448,
+                -0.2073407029792455
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 37.73998823569444,
+            "other_sweeps_pool": -47.83551174978009,
+            "other_sweeps_same_class": -31.732889851610047
+          }
+        },
+        "cleaned_1468/wheel-region": {
+          "green_sites": 4500,
+          "accepted_training_sites": 3740,
+          "normalized_local_signature": [
+            0.0032783722903384424,
+            0.1284117478409833
+          ],
+          "training_modulation_pct": {
+            "p10": 9.832859879273391,
+            "p50": 12.900141383117091,
+            "p90": 16.128911132772117
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 1.8859784445793621,
+            "p50": 2.178566161795901,
+            "p90": 2.4415216062696583
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 10.82923346270821,
+            "p50": 14.8102279427127,
+            "p90": 19.823883182788446
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 1,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.6370341416227765,
+              "p50": 0.7784644757265016,
+              "p90": 0.9650885105609938
+            },
+            "pct_of_training_mean": {
+              "p10": 3.6390620004753753,
+              "p50": 4.5585171915116565,
+              "p90": 5.770998565451782
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 1.08397416943394,
+                "p50": 1.3322912594474228,
+                "p90": 1.5890248582070703
+              },
+              "pct_of_training_mean": {
+                "p10": 6.298318376924891,
+                "p50": 7.8086763308272396,
+                "p90": 9.349652486600203
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.6203423104803557,
+                "p50": 0.772071525061458,
+                "p90": 0.9707484943412678
+              },
+              "pct_of_training_mean": {
+                "p10": 3.6444906446736454,
+                "p50": 4.5160314999633595,
+                "p90": 5.622506028531607
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.844976951344022,
+                "p50": 2.27559677770508,
+                "p90": 2.7706824201566658
+              },
+              "pct_of_training_mean": {
+                "p10": 11.70412487444092,
+                "p50": 13.288967872843905,
+                "p90": 14.868408747087363
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.1087913821313048,
+                -0.22074090068794355
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 42.166491366342264,
+            "other_sweeps_pool": -70.18208092940756
+          }
+        },
+        "cleaned_1472/front-side-window": {
+          "green_sites": 15960,
+          "accepted_training_sites": 15960,
+          "normalized_local_signature": [
+            -0.013073351205453589,
+            -0.18367609652197497
+          ],
+          "training_modulation_pct": {
+            "p10": 17.5638887553105,
+            "p50": 18.414760191502378,
+            "p90": 19.568182446913063
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 15.95387776985601,
+            "p50": 17.365385606062148,
+            "p90": 19.08547529394456
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 72.489159746683,
+            "p50": 76.65628912449884,
+            "p90": 81.59754024041005
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 11.417528252080231,
+              "p50": 12.469012980856853,
+              "p90": 13.696035515055373
+            },
+            "pct_of_training_mean": {
+              "p10": 12.494574504589803,
+              "p50": 13.235771494875886,
+              "p90": 14.079211213656649
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 17.00784132883026,
+                "p50": 18.768213375838727,
+                "p90": 20.802263498548804
+              },
+              "pct_of_training_mean": {
+                "p10": 18.707819921395124,
+                "p50": 19.971670846027273,
+                "p90": 21.183837617070658
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 11.145388254432932,
+                "p50": 12.145139339312912,
+                "p90": 13.361356304867913
+              },
+              "pct_of_training_mean": {
+                "p10": 12.098557218634555,
+                "p50": 12.905826761838476,
+                "p90": 13.845213071348567
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 19.475406165788733,
+                "p50": 21.31381076213312,
+                "p90": 23.456848053442823
+              },
+              "pct_of_training_mean": {
+                "p10": 21.44332444796314,
+                "p50": 22.680524051084916,
+                "p90": 23.834013887973327
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 16.881296898470225,
+                "p50": 18.596781590238116,
+                "p90": 20.598191275963554
+              },
+              "pct_of_training_mean": {
+                "p10": 18.55292979896499,
+                "p50": 19.799361680618087,
+                "p90": 20.964224093246663
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.13731829113340585,
+                -0.1959600366787537
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window"
+              ],
+              "normalized_coefficients": [
+                -0.08691385870216224,
+                -0.16365519202838877
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 35.37933375060766,
+            "other_sweeps_pool": -13.56347811828915,
+            "other_sweeps_same_class": 0.8627679012818357
+          }
+        },
+        "cleaned_1472/door-paint": {
+          "green_sites": 35700,
+          "accepted_training_sites": 4307,
+          "normalized_local_signature": [
+            0.017234804173250795,
+            0.0013764742694538888
+          ],
+          "training_modulation_pct": {
+            "p10": 1.8360967485947794,
+            "p50": 7.054863544549334,
+            "p90": 12.28280048997557
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 0.20561300304551416,
+            "p50": 0.8091785901087948,
+            "p90": 1.4373935159846232
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 8.96087096129231,
+            "p50": 11.149058759462468,
+            "p90": 12.177916593184255
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 0.6211883766218808,
+              "p50": 0.9098229375970792,
+              "p90": 1.4124496025015363
+            },
+            "pct_of_training_mean": {
+              "p10": 4.755421184476675,
+              "p50": 7.943845000543148,
+              "p90": 13.783940051949788
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 0.7745966692414834,
+                "p50": 0.9617692030835673,
+                "p90": 1.4888474289418197
+              },
+              "pct_of_training_mean": {
+                "p10": 6.1173100720743285,
+                "p50": 8.1810688200921,
+                "p90": 14.263723207204054
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 0.5986413155883288,
+                "p50": 0.8578731531721394,
+                "p90": 1.3646677852064155
+              },
+              "pct_of_training_mean": {
+                "p10": 4.6202178771022835,
+                "p50": 7.491411153972896,
+                "p90": 13.336443900930657
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 1.438734172454024,
+                "p50": 1.6090479918974077,
+                "p90": 1.9374059942791209
+              },
+              "pct_of_training_mean": {
+                "p10": 12.046424180253307,
+                "p50": 13.723533911055188,
+                "p90": 18.094503680994972
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 1.804546633881314,
+                "p50": 1.9808831366087252,
+                "p90": 2.346507888892669
+              },
+              "pct_of_training_mean": {
+                "p10": 14.703553963013139,
+                "p50": 16.83983220764836,
+                "p90": 22.06009748838268
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.13731829113340585,
+                -0.1959600366787537
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/door-paint",
+                "cleaned_1473/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.18981535689807763,
+                -0.1919900559143195
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 8.429921337728585,
+            "other_sweeps_pool": -67.74744489804563,
+            "other_sweeps_same_class": -105.83902394624741
+          }
+        },
+        "cleaned_1472/roof-glare": {
+          "green_sites": 11162,
+          "accepted_training_sites": 6827,
+          "normalized_local_signature": [
+            0.08813529014046881,
+            0.2524671160729446
+          ],
+          "training_modulation_pct": {
+            "p10": 12.613179625260885,
+            "p50": 26.78083719134104,
+            "p90": 30.703142855381305
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 13.745518491120258,
+            "p50": 26.92804476068345,
+            "p90": 46.486187487440944
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 58.48831688630354,
+            "p50": 85.03695609516923,
+            "p90": 126.51939343402698
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 7.166071680441498,
+              "p50": 14.501704880614712,
+              "p90": 25.298316051416933
+            },
+            "pct_of_training_mean": {
+              "p10": 6.834069765596875,
+              "p50": 14.328114523532124,
+              "p90": 16.7975028522078
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 10.235558738498753,
+                "p50": 19.198090182793358,
+                "p90": 32.23171185366698
+              },
+              "pct_of_training_mean": {
+                "p10": 9.851081567719268,
+                "p50": 18.922685637246058,
+                "p90": 21.618092647560086
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 6.912383574551122,
+                "p50": 14.277270092991818,
+                "p90": 25.20754241557498
+              },
+              "pct_of_training_mean": {
+                "p10": 6.621832722348575,
+                "p50": 14.083494858878824,
+                "p90": 16.802528000577755
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 11.81276543296533,
+                "p50": 20.533090883499096,
+                "p90": 33.7445771640452
+              },
+              "pct_of_training_mean": {
+                "p10": 11.834941530654161,
+                "p50": 19.995542471502255,
+                "p90": 22.478850741405136
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 24.065296255016847,
+                "p50": 35.394096774802854,
+                "p90": 55.26931557390165
+              },
+              "pct_of_training_mean": {
+                "p10": 26.219290252292204,
+                "p50": 33.21234887457759,
+                "p90": 35.37104665084119
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1473/rear-side-window",
+                "cleaned_1473/front-side-window",
+                "cleaned_1473/door-paint",
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.13731829113340585,
+                -0.1959600366787537
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1473/door-glare"
+              ],
+              "normalized_coefficients": [
+                -0.3241341203215373,
+                -0.6251863166784539
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 25.573488198959016,
+            "other_sweeps_pool": -5.669685872413699,
+            "other_sweeps_same_class": -75.51604202103736
+          }
+        },
+        "cleaned_1473/rear-side-window": {
+          "green_sites": 23240,
+          "accepted_training_sites": 23240,
+          "normalized_local_signature": [
+            -0.10217429189791494,
+            -0.3127254080785665
+          ],
+          "training_modulation_pct": {
+            "p10": 21.04885969136821,
+            "p50": 32.860031628898646,
+            "p90": 45.138149071387346
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 6.92491965955558,
+            "p50": 8.507693679556883,
+            "p90": 12.3810134877225
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 13.87367208718612,
+            "p50": 17.24577984582958,
+            "p90": 30.460345086787363
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 4.531188217969617,
+              "p50": 5.641121957906985,
+              "p90": 8.101832782457103
+            },
+            "pct_of_training_mean": {
+              "p10": 13.605406861044733,
+              "p50": 21.87909857980494,
+              "p90": 29.534308485730737
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 5.246983211556596,
+                "p50": 7.161529160407962,
+                "p90": 11.032565430903334
+              },
+              "pct_of_training_mean": {
+                "p10": 16.089412859654836,
+                "p50": 28.0514462948465,
+                "p90": 39.831864442903246
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 4.647728893947358,
+                "p50": 5.688329062569427,
+                "p90": 7.9515797175213505
+              },
+              "pct_of_training_mean": {
+                "p10": 13.890149268020236,
+                "p50": 22.05524621688206,
+                "p90": 29.25793238900328
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 6.1126834082820665,
+                "p50": 7.945651395354346,
+                "p90": 11.81476098415465
+              },
+              "pct_of_training_mean": {
+                "p10": 18.964058421763472,
+                "p50": 30.91513479917628,
+                "p90": 42.69547725050205
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 4.8450071246098485,
+                "p50": 6.804354300010684,
+                "p90": 10.672977489525909
+              },
+              "pct_of_training_mean": {
+                "p10": 14.759788583419539,
+                "p50": 26.743525153303025,
+                "p90": 38.519467007888224
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -0.002515812799695862,
+                0.05230017261752932
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1472/front-side-window"
+              ],
+              "normalized_coefficients": [
+                -0.014824315604948868,
+                -0.05026603543875589
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 21.375725211951146,
+            "other_sweeps_pool": -10.20870180535356,
+            "other_sweeps_same_class": 4.662580060208022
+          }
+        },
+        "cleaned_1473/front-side-window": {
+          "green_sites": 23650,
+          "accepted_training_sites": 23460,
+          "normalized_local_signature": [
+            -0.14199200420412766,
+            -0.26138419365106297
+          ],
+          "training_modulation_pct": {
+            "p10": 24.86282525427979,
+            "p50": 29.699438705757913,
+            "p90": 37.00220150595486
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 4.398994946771908,
+            "p50": 5.137746584499998,
+            "p90": 7.1529280249112945
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.929207457788207,
+            "p50": 12.488113397875253,
+            "p90": 15.104736725066493
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 3.2000933145851684,
+              "p50": 3.578533607188533,
+              "p90": 4.8229356550405695
+            },
+            "pct_of_training_mean": {
+              "p10": 17.483312528053634,
+              "p50": 20.849315820009505,
+              "p90": 25.342303237572636
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 3.1144823004794873,
+                "p50": 3.566043559277798,
+                "p90": 5.01663898109747
+              },
+              "pct_of_training_mean": {
+                "p10": 16.325451093456103,
+                "p50": 21.38912612895276,
+                "p90": 27.207925066893388
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 3.1503865969858555,
+                "p50": 3.567508536446236,
+                "p90": 4.8267226020550975
+              },
+              "pct_of_training_mean": {
+                "p10": 17.38870950208281,
+                "p50": 20.72440423000438,
+                "p90": 25.14398538710888
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 3.6312338722437567,
+                "p50": 4.059029011040004,
+                "p90": 5.6237563383012015
+              },
+              "pct_of_training_mean": {
+                "p10": 19.197174954846258,
+                "p50": 24.25004172989334,
+                "p90": 30.084413671042338
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 2.8662442257609753,
+                "p50": 3.3445354704769947,
+                "p90": 4.739880571215716
+              },
+              "pct_of_training_mean": {
+                "p10": 14.986650271011161,
+                "p50": 20.075697549763724,
+                "p90": 25.86479311917773
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -0.002515812799695862,
+                0.05230017261752932
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1472/front-side-window"
+              ],
+              "normalized_coefficients": [
+                -0.014824315604948868,
+                -0.05026603543875589
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 3.1077562259478997,
+            "other_sweeps_pool": -13.375560944811049,
+            "other_sweeps_same_class": 6.14063693519088
+          }
+        },
+        "cleaned_1473/door-paint": {
+          "green_sites": 32825,
+          "accepted_training_sites": 15896,
+          "normalized_local_signature": [
+            -0.28553600160381976,
+            -0.4160578802279449
+          ],
+          "training_modulation_pct": {
+            "p10": 48.36104385203511,
+            "p50": 50.31688948878754,
+            "p90": 57.20936409168869
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 9.329440110080732,
+            "p50": 10.501763025752556,
+            "p90": 14.561740664382675
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 9.785637392115017,
+            "p50": 10.26404260857267,
+            "p90": 11.049857352826944
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 0,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 4.644261692310916,
+              "p50": 5.323405473091473,
+              "p90": 7.185152995912791
+            },
+            "pct_of_training_mean": {
+              "p10": 23.840041482977803,
+              "p50": 25.6304103838304,
+              "p90": 28.397721567838424
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 4.373213921133975,
+                "p50": 5.055525030432876,
+                "p90": 6.614378277661476
+              },
+              "pct_of_training_mean": {
+                "p10": 22.563364654791464,
+                "p50": 24.22631268048078,
+                "p90": 26.267104504859528
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 4.885768188097948,
+                "p50": 5.609828949992249,
+                "p90": 7.56011716372668
+              },
+              "pct_of_training_mean": {
+                "p10": 25.075323518415342,
+                "p50": 27.046160016996488,
+                "p90": 29.9347690231724
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 4.9523834376251195,
+                "p50": 5.684059242707053,
+                "p90": 7.383451272523418
+              },
+              "pct_of_training_mean": {
+                "p10": 25.571068262723056,
+                "p50": 27.238948221975697,
+                "p90": 29.289969452804755
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 5.08657200831144,
+                "p50": 5.830208585693796,
+                "p90": 7.55348569608695
+              },
+              "pct_of_training_mean": {
+                "p10": 26.256164882368736,
+                "p50": 27.938071006135203,
+                "p90": 29.975310814994636
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -0.002515812799695862,
+                0.05230017261752932
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1468/door-paint",
+                "cleaned_1472/door-paint"
+              ],
+              "normalized_coefficients": [
+                -0.03842995400954235,
+                0.01672712133437989
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": -11.639605967719824,
+            "other_sweeps_pool": -12.435386190330998,
+            "other_sweeps_same_class": -15.321185582835305
+          }
+        },
+        "cleaned_1473/door-glare": {
+          "green_sites": 3536,
+          "accepted_training_sites": 809,
+          "normalized_local_signature": [
+            -0.3241341203215373,
+            -0.6251863166784539
+          ],
+          "training_modulation_pct": {
+            "p10": 62.2222523950206,
+            "p50": 70.78587949681662,
+            "p90": 81.09501909422323
+          },
+          "training_modulation_amplitude_dn": {
+            "p10": 14.316539500293194,
+            "p50": 28.15353246753226,
+            "p90": 72.94660575496337
+          },
+          "training_unmodulated_floor_dn": {
+            "p10": 8.648353705023148,
+            "p50": 11.517160437341218,
+            "p90": 17.050121768103136
+          },
+          "training_fit_modulation_exceeds_mean": 0,
+          "test_dn_outside_training_range": 14,
+          "test_pair_mean_error": {
+            "dn": {
+              "p10": 8.355437995289918,
+              "p50": 15.909031763959321,
+              "p90": 40.68532152429424
+            },
+            "pct_of_training_mean": {
+              "p10": 36.0733326108839,
+              "p50": 39.89343626681303,
+              "p90": 45.57170798665795
+            }
+          },
+          "difference_models": {
+            "zero": {
+              "dn": {
+                "p10": 10.469011940434486,
+                "p50": 17.34598896959563,
+                "p90": 42.275839525261375
+              },
+              "pct_of_training_mean": {
+                "p10": 39.474103236839866,
+                "p50": 45.15295774960042,
+                "p90": 50.97016715958742
+              }
+            },
+            "local": {
+              "dn": {
+                "p10": 8.541567444407235,
+                "p50": 16.32246918161088,
+                "p90": 42.012889427382206
+              },
+              "pct_of_training_mean": {
+                "p10": 37.042034408340804,
+                "p50": 41.08165128774593,
+                "p90": 47.208339829250214
+              }
+            },
+            "other_sweeps_pool": {
+              "dn": {
+                "p10": 11.148585048849426,
+                "p50": 18.49248090651269,
+                "p90": 45.16943726410926
+              },
+              "pct_of_training_mean": {
+                "p10": 42.440785856375264,
+                "p50": 48.126079561600115,
+                "p90": 53.907828704509335
+              }
+            },
+            "other_sweeps_same_class": {
+              "dn": {
+                "p10": 11.995404558021708,
+                "p50": 20.107361223781414,
+                "p90": 49.06436089688306
+              },
+              "pct_of_training_mean": {
+                "p10": 46.58169146509792,
+                "p50": 52.04273495006849,
+                "p90": 57.73238256230893
+              }
+            }
+          },
+          "cross_sweep_transfers": {
+            "other_sweeps_pool": {
+              "donors": [
+                "cleaned_1468/rear-side-window",
+                "cleaned_1468/door-paint",
+                "cleaned_1468/wheel-region",
+                "cleaned_1472/front-side-window",
+                "cleaned_1472/door-paint",
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                -0.002515812799695862,
+                0.05230017261752932
+              ]
+            },
+            "other_sweeps_same_class": {
+              "donors": [
+                "cleaned_1472/roof-glare"
+              ],
+              "normalized_coefficients": [
+                0.08813529014046881,
+                0.2524671160729446
+              ]
+            }
+          },
+          "gain_pct_vs_zero": {
+            "local": 9.016699380873938,
+            "other_sweeps_pool": -6.584556051648693,
+            "other_sweeps_same_class": -15.258750575490353
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "cleaned_1468/rear-side-window": {
+      "class": "window",
+      "green_sites": 17028,
+      "accepted_training_sites_range": [
+        16196,
+        16217
+      ],
+      "training_modulation_pct_p50_median_fold": 10.94422284780854,
+      "test_pair_mean_error_pct_p50_median_fold": 5.325318020726922,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 9.195644946343615,
+        "local": 5.104849678047261,
+        "other_sweeps_pool": 14.453045956531835,
+        "other_sweeps_same_class": 17.432984666990897
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 2.625198405200389,
+        "local": 1.5200530367959075,
+        "other_sweeps_pool": 4.1424969706724015,
+        "other_sweeps_same_class": 4.955595301632002
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            -0.8406832598751413,
+            53.071493226066224,
+            47.94028395447286
+          ],
+          "aggregate_pct": 44.486224644014136
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -104.70328826891104,
+            -288.907860326489,
+            -47.39346228463723
+          ],
+          "aggregate_pct": -57.17272731673568
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            -108.06807357818093,
+            -342.69936317306343,
+            -77.78314521040679
+          ],
+          "aggregate_pct": -89.57870566678008
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1468/door-paint": {
+      "class": "paint",
+      "green_sites": 74250,
+      "accepted_training_sites_range": [
+        12624,
+        21115
+      ],
+      "training_modulation_pct_p50_median_fold": 12.69128932741376,
+      "test_pair_mean_error_pct_p50_median_fold": 6.597462661952304,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 10.149437194216649,
+        "local": 5.86147804007487,
+        "other_sweeps_pool": 15.004472415792705,
+        "other_sweeps_same_class": 13.37014691961576
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 1.2583057392117916,
+        "local": 0.7186017338889511,
+        "other_sweeps_pool": 1.8610305849722144,
+        "other_sweeps_same_class": 1.6553064321835396
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            36.25112356779465,
+            59.02946224644759,
+            37.73998823569444
+          ],
+          "aggregate_pct": 42.24824561292072
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -18.915460211101042,
+            -192.09245571475063,
+            -47.83551174978009
+          ],
+          "aggregate_pct": -47.83551174978009
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            -16.388891124439375,
+            -190.70321705170747,
+            -31.732889851610047
+          ],
+          "aggregate_pct": -31.732889851610047
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1468/wheel-region": {
+      "class": "wheel",
+      "green_sites": 4500,
+      "accepted_training_sites_range": [
+        3739,
+        4079
+      ],
+      "training_modulation_pct_p50_median_fold": 12.900141383117091,
+      "test_pair_mean_error_pct_p50_median_fold": 6.457891457085273,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 7.868995937136131,
+        "local": 4.610930825110668,
+        "other_sweeps_pool": 13.54656175615983
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 1.3322912594474228,
+        "local": 0.7788598351902395,
+        "other_sweeps_pool": 2.2883416151224716
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            39.64966671397784,
+            65.6001649125235,
+            42.166491366342264
+          ],
+          "aggregate_pct": 41.403822521367495
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -72.15108337049176,
+            -201.55517765555908,
+            -70.18208092940756
+          ],
+          "aggregate_pct": -72.15108337049176
+        }
+      },
+      "same_class_passed": null
+    },
+    "cleaned_1472/front-side-window": {
+      "class": "window",
+      "green_sites": 15960,
+      "accepted_training_sites_range": [
+        15960,
+        15960
+      ],
+      "training_modulation_pct_p50_median_fold": 20.628879271534803,
+      "test_pair_mean_error_pct_p50_median_fold": 10.87991653860088,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 17.091284705122128,
+        "local": 11.49269185615012,
+        "other_sweeps_pool": 7.575285300432346,
+        "other_sweeps_same_class": 6.951725027497545
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 16.860950941944726,
+        "local": 11.685174865368635,
+        "other_sweeps_pool": 7.439813158249923,
+        "other_sweeps_same_class": 7.06209967488694
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            -18.00892907051086,
+            60.97371104888971,
+            35.37933375060766
+          ],
+          "aggregate_pct": 32.757004201645245
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            52.62694386479887,
+            55.6774962729274,
+            -13.56347811828915
+          ],
+          "aggregate_pct": 55.6774962729274
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            28.61849634916922,
+            72.32212427638636,
+            0.8627679012818357
+          ],
+          "aggregate_pct": 59.325907048905655
+        }
+      },
+      "same_class_passed": true
+    },
+    "cleaned_1472/door-paint": {
+      "class": "paint",
+      "green_sites": 35700,
+      "accepted_training_sites_range": [
+        4307,
+        16603
+      ],
+      "training_modulation_pct_p50_median_fold": 8.825321617327893,
+      "test_pair_mean_error_pct_p50_median_fold": 7.943845000543148,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 8.1810688200921,
+        "local": 7.491411153972896,
+        "other_sweeps_pool": 13.723533911055188,
+        "other_sweeps_same_class": 16.83983220764836
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 0.9617692030835673,
+        "local": 0.8578731531721394,
+        "other_sweeps_pool": 1.6090479918974077,
+        "other_sweeps_same_class": 1.9808831366087252
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            -3.4550254504375655,
+            20.20714959576101,
+            8.429921337728585
+          ],
+          "aggregate_pct": 8.429921337728585
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            24.726996296834592,
+            -254.249321146072,
+            -67.74744489804563
+          ],
+          "aggregate_pct": -67.74744489804563
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            48.78197721711987,
+            -209.21544416339538,
+            -105.83902394624741
+          ],
+          "aggregate_pct": -105.83902394624741
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1472/roof-glare": {
+      "class": "glare",
+      "green_sites": 11162,
+      "accepted_training_sites_range": [
+        6827,
+        6911
+      ],
+      "training_modulation_pct_p50_median_fold": 29.268544348965857,
+      "test_pair_mean_error_pct_p50_median_fold": 14.328114523532124,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 22.008087971870978,
+        "local": 14.083494858878824,
+        "other_sweeps_pool": 27.919282490161724,
+        "other_sweeps_same_class": 39.109225191361666
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 20.154610721453622,
+        "local": 14.241756216804017,
+        "other_sweeps_pool": 26.21930433026113,
+        "other_sweeps_same_class": 37.71855608232022
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            29.9254721542635,
+            67.23283947468492,
+            25.573488198959016
+          ],
+          "aggregate_pct": 36.00764011449223
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -26.85919161103851,
+            -93.17245988844991,
+            -5.669685872413699
+          ],
+          "aggregate_pct": -26.85919161103851
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            -77.70387523599518,
+            -289.0775652095856,
+            -75.51604202103736
+          ],
+          "aggregate_pct": -77.70387523599518
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1473/rear-side-window": {
+      "class": "window",
+      "green_sites": 23240,
+      "accepted_training_sites_range": [
+        23240,
+        23240
+      ],
+      "training_modulation_pct_p50_median_fold": 32.860031628898646,
+      "test_pair_mean_error_pct_p50_median_fold": 18.793980552368282,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 28.0514462948465,
+        "local": 18.89319162108773,
+        "other_sweeps_pool": 30.91513479917628,
+        "other_sweeps_same_class": 22.00155307033504
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 7.161529160407962,
+        "local": 5.559859325079607,
+        "other_sweeps_pool": 7.945651395354346,
+        "other_sweeps_same_class": 6.465717440158114
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            10.143436692089514,
+            59.729628537813674,
+            21.375725211951146
+          ],
+          "aggregate_pct": 32.64806590539785
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -9.440617411221663,
+            -23.731870741688876,
+            -10.20870180535356
+          ],
+          "aggregate_pct": -10.20870180535356
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            -2.928161840791632,
+            22.989616414287404,
+            4.662580060208022
+          ],
+          "aggregate_pct": 21.56713475990335
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1473/front-side-window": {
+      "class": "window",
+      "green_sites": 23650,
+      "accepted_training_sites_range": [
+        23460,
+        23645
+      ],
+      "training_modulation_pct_p50_median_fold": 29.699438705757913,
+      "test_pair_mean_error_pct_p50_median_fold": 18.1591251963752,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 21.991701072591702,
+        "local": 17.973916758222426,
+        "other_sweeps_pool": 24.25004172989334,
+        "other_sweeps_same_class": 20.075697549763724
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 4.279797502997854,
+        "local": 3.499805426587442,
+        "other_sweeps_pool": 4.649287727070705,
+        "other_sweeps_same_class": 3.3445354704769947
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            18.269547685770647,
+            54.58190616098075,
+            3.1077562259478997
+          ],
+          "aggregate_pct": 18.269547685770647
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -8.710940764390873,
+            -27.732394954212026,
+            -13.375560944811049
+          ],
+          "aggregate_pct": -10.269058540979415
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            -3.424006286424097,
+            26.654631701398944,
+            6.14063693519088
+          ],
+          "aggregate_pct": 8.712393445616161
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1473/door-paint": {
+      "class": "paint",
+      "green_sites": 32825,
+      "accepted_training_sites_range": [
+        15896,
+        32546
+      ],
+      "training_modulation_pct_p50_median_fold": 50.31688948878754,
+      "test_pair_mean_error_pct_p50_median_fold": 24.489672168465944,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 37.91323063055772,
+        "local": 22.9406968390134,
+        "other_sweeps_pool": 39.81322867331164,
+        "other_sweeps_same_class": 35.91218734381556
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 8.577829947467997,
+        "local": 5.4330523733447444,
+        "other_sweeps_pool": 9.432599660375377,
+        "other_sweeps_same_class": 8.503108836707712
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            39.491579964374225,
+            60.86742007301049,
+            -11.639605967719824
+          ],
+          "aggregate_pct": 39.491579964374225
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -5.011437989203005,
+            -17.65620886774373,
+            -12.435386190330998
+          ],
+          "aggregate_pct": -5.011437989203005
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            5.277955092355901,
+            -11.169031168920117,
+            -15.321185582835305
+          ],
+          "aggregate_pct": 5.277955092355901
+        }
+      },
+      "same_class_passed": false
+    },
+    "cleaned_1473/door-glare": {
+      "class": "glare",
+      "green_sites": 3536,
+      "accepted_training_sites_range": [
+        809,
+        953
+      ],
+      "training_modulation_pct_p50_median_fold": 70.78587949681662,
+      "test_pair_mean_error_pct_p50_median_fold": 32.23876985820248,
+      "test_difference_error_pct_p50_median_fold": {
+        "zero": 45.15295774960042,
+        "local": 31.601796845659713,
+        "other_sweeps_pool": 48.126079561600115,
+        "other_sweeps_same_class": 53.448831299208415
+      },
+      "test_difference_error_dn_p50_median_fold": {
+        "zero": 21.226359398948595,
+        "local": 14.793359038088994,
+        "other_sweeps_pool": 22.127568302096314,
+        "other_sweeps_same_class": 25.212899121128874
+      },
+      "gain_pct_vs_zero": {
+        "local": {
+          "folds_pct": [
+            29.811397130953587,
+            61.9907165936471,
+            9.016699380873938
+          ],
+          "aggregate_pct": 30.011679365701415
+        },
+        "other_sweeps_pool": {
+          "folds_pct": [
+            -4.303291751786231,
+            -12.470540126074114,
+            -6.584556051648693
+          ],
+          "aggregate_pct": -6.584556051648693
+        },
+        "other_sweeps_same_class": {
+          "folds_pct": [
+            -18.711566060524177,
+            -62.39737247350992,
+            -15.258750575490353
+          ],
+          "aggregate_pct": -18.372824202599247
+        }
+      },
+      "same_class_passed": false
+    }
+  },
+  "same_class_gate": {
+    "minimum_aggregate_gain_pct": 10.0,
+    "maximum_worse_folds_per_region": 0,
+    "passed_regions": 1,
+    "eligible_regions": 9,
+    "all_eligible_passed": false
+  }
+}

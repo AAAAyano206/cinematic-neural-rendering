@@ -1,0 +1,25 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "archive_seconds": [
+    {
+      "archive": "densepol-sweeps-val-outdoor_168.tar",
+      "verify_decode_s": 1.2309062500135042
+    },
+    {
+      "archive": "densepol-sweeps-val-outdoor_172.tar",
+      "verify_decode_s": 1.3076117919990793
+    },
+    {
+      "archive": "densepol-sweeps-val-outdoor_173.tar",
+      "verify_decode_s": 1.3078978330013342
+    }
+  ],
+  "fold_seconds": [
+    0.13394945801701397,
+    0.07615191594231874,
+    0.06941316596930847
+  ],
+  "total_seconds": 4.130974208004773
+}

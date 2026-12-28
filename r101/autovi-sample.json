@@ -1,0 +1,37 @@
+{
+  "release": "https://zenodo.org/records/10459003",
+  "archive": "underbody_pipes.zip",
+  "archive_bytes_from_content_range": 950320460,
+  "sample_range_inclusive": [
+    0,
+    4194303
+  ],
+  "sample_bytes": 4194304,
+  "sample_sha256": "e768b21fa3548e2914bdad158944ac9104e329f2532071fab0742b2a861bb362",
+  "complete_local_members_in_prefix": 380,
+  "license": "CC BY-NC-SA 4.0",
+  "license_text_sha256": "54ba83c69ae94a75398c083e3b2de8519e76c31276145e3648ba24496b8a4369",
+  "release_readme_sha256": "891fdde866107a87a578185f409583bef384c7ba302f59baca7b8c3a1aacdd0c",
+  "photos": [
+    {
+      "member": "underbody_pipes/test/good/0005.png",
+      "bytes": 1776543,
+      "crc32": "91653799",
+      "sha256": "953e4b186b2907ef43ddaa42e441453951d964f4ac8f9a5c93dce634defa5a5a",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "member": "underbody_pipes/test/good/0155.png",
+      "bytes": 1807931,
+      "crc32": "610d7e39",
+      "sha256": "35c18184eb7cd869266dadf7840c9e9d595721857a61de6f43ddfbc2632ce4f8",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1000,
+      "height": 750
+    }
+  ]
+}
