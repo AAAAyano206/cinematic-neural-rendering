@@ -46,3 +46,7 @@ python verify.py --district inputs/district.npz --street-root inputs/street
 下一轮的重开条件是同车轮拱、座舱、车底和受损分件的联合测量，以及带有视角重叠的街区采集。留出反向机位用于检验同一台车从完整到受损时的结构与遮挡连续性。
 
 车辆扫描及远景数据的来源、许可与署名沿用主仓记录。 [车辆试拍与来源](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-14-vehicle-splats) · [车辆脚本原址](https://github.com/AAAAyano206/epic-scene-replication/tree/main/skills/vehicle-splats) · [Switchyard 远景实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-17-switchyard/gaussian)
+
+## R99 · 同车六角从头重训
+
+[点云融合前排除邻近机位的三组配对实验](rebuild99/README.md)。相同机位数量下，三倍训练步数未能修复缺失视角。
