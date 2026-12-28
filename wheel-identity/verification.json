@@ -1,0 +1,19 @@
+{
+  "method": "Export camera calibration again and rerun audit from specialty repository source",
+  "runs": 2,
+  "technical_failures": 0,
+  "elapsed_seconds_original": 0.33387245901394635,
+  "elapsed_seconds_replay": 0.33127316704485565,
+  "opencv_threads": 1,
+  "calibration_reexport_byte_match": true,
+  "metrics_match_except_elapsed_seconds": true,
+  "diagnostics_byte_matches": [
+    "wheels-r100.png",
+    "wheels-retake.png",
+    "cross-front.png",
+    "cross-rear.png"
+  ],
+  "verified_source_frame_hashes": 14,
+  "verified_geometry_observations": 20,
+  "verified_pair_records": 56
+}
