@@ -20,7 +20,7 @@ python -m pytest -q
 python examples/reproduce.py --out output
 ```
 
-样例生成一段 12 帧、6 fps 的原创短预演。输出 `preview.mp4`、`still.png` 和含每帧投影覆盖率的 `result.json`。 [输入示例](examples/input.json) · [实际输出示例](examples/output.json)
+样例生成一段 12 帧、6 fps 的原创短预演。输出 `preview.mp4`、`still.png` 和含每帧投影覆盖率的 `result.json`。 [输入示例](examples/input.json) · [实际输出示例](examples/output.json) · [独立预演](examples/preview.mp4) · [独立静帧](examples/still.png)
 
 ## Python SDK
 
