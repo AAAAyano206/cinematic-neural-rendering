@@ -11,3 +11,5 @@
 [四秒摄影纠偏 · H3](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　同种子及首尾图下比较完整、稀疏、实拍立面三路参考。Full 与 Street 的轮组、底盘更易辨，Sparse 把短墩画成长带。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/h3/normal.mp4)。P1 退回，跨模板待验证。
 
 [四秒摄影纠偏 · Timing](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　参考片按时长配对，增加有因果约束的接触局部生成信号。局部可见擦火，顶盖轮廓仍藏在水雾中。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/review/roof-1.jpg)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Joint](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　双车同轨迹切换诊断机位，重测顶框截面。低机位暴露悬空观感，外壳不能证明承力结构。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/low/normal.mp4)。P1 退回，跨模板待验证。
