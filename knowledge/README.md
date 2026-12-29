@@ -5,3 +5,5 @@
 [实验记录](../research/2026/12/29) · [跨仓专题](https://github.com/AAAAyano206/epic-scene-replication/tree/main/knowledge)
 
 [四秒悬架实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-suspension) · 按变形后世界坐标投影接触阴影和方向性玻璃调光。同状态三组材质对照，仍见采集环境、悬浮感和底盘简化。未训练新权重，几何法线仅为估计。
+
+[四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 用 16 个 BA46 表面支点回写顶棚形变，补底盘筋板和几何遮蔽。同状态切换底盘组件，仍有轮胎缩入轮拱和双车交叠。没有实测内梁或新网络训练。 P1 退回，跨模板待验证。
