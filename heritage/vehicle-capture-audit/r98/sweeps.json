@@ -1,0 +1,37 @@
+{
+  "release": "https://github.com/SLU-AIRLab/DensePol/releases/tag/dataset-v1.0",
+  "license": "CC BY 4.0",
+  "captures": [
+    {
+      "sample": "cleaned_1468",
+      "archive": "densepol-sweeps-val-outdoor_168.tar",
+      "sha256": "4c9256f88ca68e1cd3f3a159ec12b293333705033e89582d4b3bd430024e0c33",
+      "regions": {
+        "rear-side-window": [102, 146, 360, 278],
+        "door-paint": [130, 450, 680, 720],
+        "wheel-region": [1080, 1140, 1180, 1230]
+      }
+    },
+    {
+      "sample": "cleaned_1472",
+      "archive": "densepol-sweeps-val-outdoor_172.tar",
+      "sha256": "a7ce59bd05baa964f919043900afe8ac0abd1acfb2cbfa39262dd9fece11715f",
+      "regions": {
+        "front-side-window": [760, 366, 1040, 480],
+        "door-paint": [410, 880, 920, 1020],
+        "roof-glare": [270, 100, 505, 195]
+      }
+    },
+    {
+      "sample": "cleaned_1473",
+      "archive": "densepol-sweeps-val-outdoor_173.tar",
+      "sha256": "3032868f2228e736102fcc2539a71a8d92a76729eec134d522af20ebf14c754d",
+      "regions": {
+        "rear-side-window": [78, 430, 410, 570],
+        "front-side-window": [680, 385, 900, 600],
+        "door-paint": [230, 1010, 735, 1140],
+        "door-glare": [132, 894, 340, 928]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "file": "VermessungA6Scheinwerfer/Audi A6 - hoch aufgelöste Lichtverteilung.IES",
+    "standard": "IESNA:LM-63-2002",
+    "tilt": "TILT=NONE",
+    "lamp_count": 1.0,
+    "vertical_angles": 501,
+    "horizontal_angles": 1001,
+    "vertical_extent": [
+      -6.0,
+      4.0
+    ],
+    "horizontal_extent": [
+      -15.0,
+      15.0
+    ],
+    "photometric_type": 3.0,
+    "intensity_minmax": [
+      137.0775,
+      25963.08
+    ]
+  },
+  {
+    "file": "ValidierungKameraeinstellungen/BilderZurSimCamEinstellung/b1_1.bmp",
+    "dimensions": [
+      3840,
+      1920
+    ],
+    "sha256": "db6732e988083003f3f3c504a6bed5c47c62761e0e206197098e2d5ba4b4ac39"
+  }
+]

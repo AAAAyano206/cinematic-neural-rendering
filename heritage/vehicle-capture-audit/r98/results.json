@@ -1,0 +1,1567 @@
+{
+  "release": "https://github.com/SLU-AIRLab/DensePol/releases/tag/dataset-v1.0",
+  "license": "CC BY 4.0",
+  "frame_shape_yx": [
+    1250,
+    1250
+  ],
+  "sampling": "nominal analyzer degrees; raw RGGB green sites, uint8 digital numbers",
+  "reference_train_dn_range_inclusive": [
+    8,
+    250
+  ],
+  "aolp_reference_dolp_floor": 0.05,
+  "holdout_angles_deg": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    42,
+    47,
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    102,
+    107,
+    112,
+    117,
+    122,
+    127,
+    132,
+    137,
+    142,
+    147,
+    152,
+    157,
+    162,
+    167,
+    172,
+    177
+  ],
+  "train_angles_deg": {
+    "4": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "12": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165
+    ],
+    "36": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      150,
+      155,
+      160,
+      165,
+      170,
+      175
+    ],
+    "144": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      78,
+      79,
+      80,
+      81,
+      83,
+      84,
+      85,
+      86,
+      88,
+      89,
+      90,
+      91,
+      93,
+      94,
+      95,
+      96,
+      98,
+      99,
+      100,
+      101,
+      103,
+      104,
+      105,
+      106,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      118,
+      119,
+      120,
+      121,
+      123,
+      124,
+      125,
+      126,
+      128,
+      129,
+      130,
+      131,
+      133,
+      134,
+      135,
+      136,
+      138,
+      139,
+      140,
+      141,
+      143,
+      144,
+      145,
+      146,
+      148,
+      149,
+      150,
+      151,
+      153,
+      154,
+      155,
+      156,
+      158,
+      159,
+      160,
+      161,
+      163,
+      164,
+      165,
+      166,
+      168,
+      169,
+      170,
+      171,
+      173,
+      174,
+      175,
+      176,
+      178,
+      179
+    ]
+  },
+  "captures": [
+    {
+      "sample": "cleaned_1468",
+      "bytes": 142192640,
+      "archive": "densepol-sweeps-val-outdoor_168.tar",
+      "sha256": "4c9256f88ca68e1cd3f3a159ec12b293333705033e89582d4b3bd430024e0c33",
+      "frames_verified": 180,
+      "regions": {
+        "rear-side-window": {
+          "green_sites": 17028,
+          "accepted_sites": 16194,
+          "dark_rejected": 0,
+          "bright_rejected": 834,
+          "reference_mean_dn": {
+            "p10": 19.265972,
+            "p50": 28.125,
+            "p90": 77.193056
+          },
+          "reference_dolp": {
+            "p10": 0.072747,
+            "p50": 0.109897,
+            "p90": 0.164288
+          },
+          "aolp_supported_sites": 15885,
+          "holdout_outside_training_dn_range": 3,
+          "constant4_holdout_rmse_dn": {
+            "p10": 1.865252,
+            "p50": 2.890358,
+            "p90": 7.521081
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 1.495283,
+                "p50": 2.296798,
+                "p90": 5.3775
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.392582,
+                "p50": 8.087412,
+                "p90": 11.796101
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.004596,
+                "p50": 0.02438,
+                "p90": 0.062036
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 2.511639,
+                "p50": 11.628474,
+                "p90": 24.991521
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 1620
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 1.296656,
+                "p50": 1.835925,
+                "p90": 3.875308
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 4.534506,
+                "p50": 6.52219,
+                "p90": 8.861513
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.002159,
+                "p50": 0.011902,
+                "p90": 0.031583
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.787091,
+                "p50": 3.916521,
+                "p90": 9.537307
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 307
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 1.224369,
+                "p50": 1.727336,
+                "p90": 3.660682
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 4.267905,
+                "p50": 6.137367,
+                "p90": 8.356392
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.00105,
+                "p50": 0.005967,
+                "p90": 0.016304
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.332334,
+                "p50": 1.707816,
+                "p90": 4.627051
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 80
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 1.199794,
+                "p50": 1.691797,
+                "p90": 3.616846
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 4.202518,
+                "p50": 6.014742,
+                "p90": 8.203173
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 2.296798,
+            "5": 2.201497,
+            "10": 2.119227,
+            "15": 2.076677,
+            "20": 2.067864,
+            "25": 2.075255,
+            "30": 2.085799,
+            "35": 2.132924,
+            "40": 2.188137
+          }
+        },
+        "door-paint": {
+          "green_sites": 74250,
+          "accepted_sites": 13571,
+          "dark_rejected": 60679,
+          "bright_rejected": 0,
+          "reference_mean_dn": {
+            "p10": 11.145833,
+            "p50": 12.159722,
+            "p90": 13.708333
+          },
+          "reference_dolp": {
+            "p10": 0.086621,
+            "p50": 0.111126,
+            "p90": 0.154316
+          },
+          "aolp_supported_sites": 13570,
+          "holdout_outside_training_dn_range": 1100,
+          "constant4_holdout_rmse_dn": {
+            "p10": 1.238839,
+            "p50": 1.493039,
+            "p90": 1.755942
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 0.990544,
+                "p50": 1.231441,
+                "p90": 1.568402
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 7.969694,
+                "p50": 10.014464,
+                "p90": 12.857245
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.007028,
+                "p50": 0.036205,
+                "p90": 0.088112
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 1.305865,
+                "p50": 8.176042,
+                "p90": 21.355637
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 573
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 0.912595,
+                "p50": 1.08043,
+                "p90": 1.277698
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 7.268293,
+                "p50": 8.809581,
+                "p90": 10.574244
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.003844,
+                "p50": 0.020544,
+                "p90": 0.04901
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.812011,
+                "p50": 4.408736,
+                "p90": 11.238984
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 133
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 0.871943,
+                "p50": 1.023834,
+                "p90": 1.18605
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 6.922528,
+                "p50": 8.329126,
+                "p90": 9.866805
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.001831,
+                "p50": 0.010067,
+                "p90": 0.024758
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.460267,
+                "p50": 2.44167,
+                "p90": 6.155665
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 18
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 0.853773,
+                "p50": 0.999698,
+                "p90": 1.155499
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 6.790259,
+                "p50": 8.133206,
+                "p90": 9.620945
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 1.231441,
+            "5": 1.229679,
+            "10": 1.236957,
+            "15": 1.242115,
+            "20": 1.235805,
+            "25": 1.225628,
+            "30": 1.231855,
+            "35": 1.261505,
+            "40": 1.29396
+          }
+        },
+        "wheel-region": {
+          "green_sites": 4500,
+          "accepted_sites": 3755,
+          "dark_rejected": 745,
+          "bright_rejected": 0,
+          "reference_mean_dn": {
+            "p10": 12.923611,
+            "p50": 17.055556,
+            "p90": 22.080556
+          },
+          "reference_dolp": {
+            "p10": 0.09751,
+            "p50": 0.127202,
+            "p90": 0.15817
+          },
+          "aolp_supported_sites": 3704,
+          "holdout_outside_training_dn_range": 16,
+          "constant4_holdout_rmse_dn": {
+            "p10": 1.691482,
+            "p50": 1.980811,
+            "p90": 2.309401
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 1.15174,
+                "p50": 1.475815,
+                "p90": 1.954681
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 6.623068,
+                "p50": 8.666751,
+                "p90": 11.432322
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.005972,
+                "p50": 0.033257,
+                "p90": 0.080075
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 1.142887,
+                "p50": 6.929404,
+                "p90": 16.855386
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 36
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 1.035738,
+                "p50": 1.275061,
+                "p90": 1.583229
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.948418,
+                "p50": 7.469069,
+                "p90": 9.275878
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.003173,
+                "p50": 0.016582,
+                "p90": 0.040566
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.675227,
+                "p50": 3.97002,
+                "p90": 9.854391
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 18
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 0.991861,
+                "p50": 1.201884,
+                "p90": 1.466397
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.646065,
+                "p50": 7.058142,
+                "p90": 8.673204
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.001622,
+                "p50": 0.008492,
+                "p90": 0.021147
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.40863,
+                "p50": 2.046767,
+                "p90": 4.952476
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 6
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 0.96503,
+                "p50": 1.172288,
+                "p90": 1.421705
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.51158,
+                "p50": 6.891746,
+                "p90": 8.446018
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 1.475815,
+            "5": 1.451898,
+            "10": 1.443561,
+            "15": 1.448543,
+            "20": 1.444827,
+            "25": 1.442303,
+            "30": 1.44147,
+            "35": 1.441432,
+            "40": 1.447595
+          }
+        }
+      }
+    },
+    {
+      "sample": "cleaned_1472",
+      "bytes": 147066880,
+      "archive": "densepol-sweeps-val-outdoor_172.tar",
+      "sha256": "a7ce59bd05baa964f919043900afe8ac0abd1acfb2cbfa39262dd9fece11715f",
+      "frames_verified": 180,
+      "regions": {
+        "front-side-window": {
+          "green_sites": 15960,
+          "accepted_sites": 15960,
+          "dark_rejected": 0,
+          "bright_rejected": 0,
+          "reference_mean_dn": {
+            "p10": 92.458333,
+            "p50": 98.114583,
+            "p90": 104.513889
+          },
+          "reference_dolp": {
+            "p10": 0.202718,
+            "p50": 0.213051,
+            "p90": 0.225563
+          },
+          "aolp_supported_sites": 15960,
+          "holdout_outside_training_dn_range": 0,
+          "constant4_holdout_rmse_dn": {
+            "p10": 16.24953,
+            "p50": 17.775705,
+            "p90": 19.609398
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 10.825722,
+                "p50": 12.165588,
+                "p90": 13.694069
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 11.208012,
+                "p50": 12.393339,
+                "p90": 13.678665
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.006036,
+                "p50": 0.023968,
+                "p90": 0.044096
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 11.096989,
+                "p50": 14.003224,
+                "p90": 16.981425
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 8.209542,
+                "p50": 9.046159,
+                "p90": 9.995665
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 8.537277,
+                "p50": 9.214806,
+                "p90": 9.933694
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.001228,
+                "p50": 0.006631,
+                "p90": 0.015952
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 3.050863,
+                "p50": 4.503173,
+                "p90": 6.01524
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 7.801056,
+                "p50": 8.574554,
+                "p90": 9.456435
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 8.136379,
+                "p50": 8.740805,
+                "p90": 9.38055
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.000583,
+                "p50": 0.003119,
+                "p90": 0.007492
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.524495,
+                "p50": 1.259254,
+                "p90": 2.004795
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 7.761457,
+                "p50": 8.516938,
+                "p90": 9.397492
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 8.088404,
+                "p50": 8.682594,
+                "p90": 9.320663
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 12.165588,
+            "5": 11.234755,
+            "10": 10.38077,
+            "15": 9.509946,
+            "20": 8.902713,
+            "25": 8.856945,
+            "30": 9.491546,
+            "35": 10.683795,
+            "40": 12.198411
+          }
+        },
+        "door-paint": {
+          "green_sites": 35700,
+          "accepted_sites": 4577,
+          "dark_rejected": 31103,
+          "bright_rejected": 20,
+          "reference_mean_dn": {
+            "p10": 10.381944,
+            "p50": 11.576389,
+            "p90": 13.430556
+          },
+          "reference_dolp": {
+            "p10": 0.040701,
+            "p50": 0.084183,
+            "p90": 0.138374
+          },
+          "aolp_supported_sites": 3626,
+          "holdout_outside_training_dn_range": 324,
+          "constant4_holdout_rmse_dn": {
+            "p10": 0.939119,
+            "p50": 1.236033,
+            "p90": 1.724013
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 0.913012,
+                "p50": 1.193633,
+                "p90": 1.598042
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 7.408635,
+                "p50": 10.306618,
+                "p90": 14.54964
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.005268,
+                "p50": 0.031906,
+                "p90": 0.075996
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 2.973692,
+                "p50": 13.778637,
+                "p90": 38.862933
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 511
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 0.829993,
+                "p50": 1.029976,
+                "p90": 1.302317
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 6.584137,
+                "p50": 8.825492,
+                "p90": 12.194274
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.00327,
+                "p50": 0.016505,
+                "p90": 0.04093
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 1.106751,
+                "p50": 6.359349,
+                "p90": 17.999486
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 385
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 0.793631,
+                "p50": 0.97122,
+                "p90": 1.227163
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 6.267745,
+                "p50": 8.271958,
+                "p90": 11.535057
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.001711,
+                "p50": 0.00888,
+                "p90": 0.021823
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.517828,
+                "p50": 2.817982,
+                "p90": 7.847344
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 259
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 0.774492,
+                "p50": 0.950848,
+                "p90": 1.209946
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 6.141442,
+                "p50": 8.109829,
+                "p90": 11.40281
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 1.193633,
+            "5": 1.189367,
+            "10": 1.205545,
+            "15": 1.198585,
+            "20": 1.175572,
+            "25": 1.153279,
+            "30": 1.161602,
+            "35": 1.213352,
+            "40": 1.287134
+          }
+        },
+        "roof-glare": {
+          "green_sites": 11162,
+          "accepted_sites": 6832,
+          "dark_rejected": 0,
+          "bright_rejected": 4330,
+          "reference_mean_dn": {
+            "p10": 74.577083,
+            "p50": 105.788194,
+            "p90": 161.874306
+          },
+          "reference_dolp": {
+            "p10": 0.142614,
+            "p50": 0.30418,
+            "p90": 0.350596
+          },
+          "aolp_supported_sites": 6832,
+          "holdout_outside_training_dn_range": 5,
+          "constant4_holdout_rmse_dn": {
+            "p10": 12.307885,
+            "p50": 23.929221,
+            "p90": 41.275968
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 7.547603,
+                "p50": 15.3051,
+                "p90": 26.9313
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 7.311098,
+                "p50": 15.670736,
+                "p90": 19.004311
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.005624,
+                "p50": 0.022926,
+                "p90": 0.04245
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 10.427892,
+                "p50": 13.011028,
+                "p90": 15.093674
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 6
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 5.51471,
+                "p50": 10.864605,
+                "p90": 18.943746
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.390282,
+                "p50": 11.216109,
+                "p90": 13.322542
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.00105,
+                "p50": 0.005853,
+                "p90": 0.014313
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 2.622579,
+                "p50": 3.877463,
+                "p90": 4.98317
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 5.227233,
+                "p50": 10.318642,
+                "p90": 17.990164
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.107244,
+                "p50": 10.648544,
+                "p90": 12.638677
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.000523,
+                "p50": 0.002939,
+                "p90": 0.007139
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.513463,
+                "p50": 1.107443,
+                "p90": 1.70366
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 5.193756,
+                "p50": 10.255534,
+                "p90": 17.912072
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 5.068391,
+                "p50": 10.573838,
+                "p90": 12.579261
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 15.3051,
+            "5": 13.69303,
+            "10": 12.29881,
+            "15": 11.229767,
+            "20": 10.624977,
+            "25": 10.708336,
+            "30": 11.491003,
+            "35": 12.531665,
+            "40": 14.068478
+          }
+        }
+      }
+    },
+    {
+      "sample": "cleaned_1473",
+      "bytes": 141946880,
+      "archive": "densepol-sweeps-val-outdoor_173.tar",
+      "sha256": "3032868f2228e736102fcc2539a71a8d92a76729eec134d522af20ebf14c754d",
+      "frames_verified": 180,
+      "regions": {
+        "rear-side-window": {
+          "green_sites": 23240,
+          "accepted_sites": 23240,
+          "dark_rejected": 0,
+          "bright_rejected": 0,
+          "reference_mean_dn": {
+            "p10": 25.298611,
+            "p50": 28.1875,
+            "p90": 39.313194
+          },
+          "reference_dolp": {
+            "p10": 0.219833,
+            "p50": 0.343621,
+            "p90": 0.467584
+          },
+          "aolp_supported_sites": 23240,
+          "holdout_outside_training_dn_range": 0,
+          "constant4_holdout_rmse_dn": {
+            "p10": 6.576473,
+            "p50": 8.214148,
+            "p90": 11.931983
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 4.759313,
+                "p50": 5.941944,
+                "p90": 8.187183
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 14.156685,
+                "p50": 21.38626,
+                "p90": 27.726136
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.00446,
+                "p50": 0.024071,
+                "p90": 0.058666
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 12.080045,
+                "p50": 15.144656,
+                "p90": 18.467777
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 3.538203,
+                "p50": 4.32487,
+                "p90": 5.977343
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 10.369742,
+                "p50": 15.59724,
+                "p90": 20.093467
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.002437,
+                "p50": 0.012721,
+                "p90": 0.031081
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 2.990977,
+                "p50": 4.741295,
+                "p90": 6.547234
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 3.363947,
+                "p50": 4.090239,
+                "p90": 5.676323
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 9.803672,
+                "p50": 14.759321,
+                "p90": 19.029513
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.001039,
+                "p50": 0.005645,
+                "p90": 0.013817
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.48544,
+                "p50": 1.357245,
+                "p90": 2.289049
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 3.335948,
+                "p50": 4.060096,
+                "p90": 5.639444
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 9.738849,
+                "p50": 14.656281,
+                "p90": 18.894308
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 5.941944,
+            "5": 5.362689,
+            "10": 4.939571,
+            "15": 4.523371,
+            "20": 4.271213,
+            "25": 4.254346,
+            "30": 4.528437,
+            "35": 5.037578,
+            "40": 5.729214
+          }
+        },
+        "front-side-window": {
+          "green_sites": 23650,
+          "accepted_sites": 23493,
+          "dark_rejected": 157,
+          "bright_rejected": 0,
+          "reference_mean_dn": {
+            "p10": 16.097222,
+            "p50": 18.708333,
+            "p90": 23.368056
+          },
+          "reference_dolp": {
+            "p10": 0.246638,
+            "p50": 0.295218,
+            "p90": 0.36791
+          },
+          "aolp_supported_sites": 23493,
+          "holdout_outside_training_dn_range": 35,
+          "constant4_holdout_rmse_dn": {
+            "p10": 4.269563,
+            "p50": 4.884073,
+            "p90": 6.720305
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 3.200783,
+                "p50": 3.807984,
+                "p90": 5.16618
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 16.975894,
+                "p50": 20.567269,
+                "p90": 24.994502
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.009019,
+                "p50": 0.043482,
+                "p90": 0.09002
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 12.110934,
+                "p50": 16.087737,
+                "p90": 20.30451
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 2.445141,
+                "p50": 2.796383,
+                "p90": 3.72141
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 12.816288,
+                "p50": 15.152873,
+                "p90": 18.091542
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.003464,
+                "p50": 0.018322,
+                "p90": 0.041419
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 2.696704,
+                "p50": 5.062463,
+                "p90": 7.509417
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 2.329699,
+                "p50": 2.645381,
+                "p90": 3.518266
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 12.205401,
+                "p50": 14.347763,
+                "p90": 17.073526
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.001333,
+                "p50": 0.007294,
+                "p90": 0.017663
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.369326,
+                "p50": 1.476198,
+                "p90": 2.768985
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 2.311541,
+                "p50": 2.621623,
+                "p90": 3.49021
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 12.112926,
+                "p50": 14.231496,
+                "p90": 16.927818
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 3.807984,
+            "5": 3.477546,
+            "10": 3.208844,
+            "15": 2.946461,
+            "20": 2.800347,
+            "25": 2.788264,
+            "30": 2.959239,
+            "35": 3.274091,
+            "40": 3.675357
+          }
+        },
+        "door-paint": {
+          "green_sites": 32825,
+          "accepted_sites": 17188,
+          "dark_rejected": 15637,
+          "bright_rejected": 0,
+          "reference_mean_dn": {
+            "p10": 20.673611,
+            "p50": 22.534722,
+            "p90": 27.66875
+          },
+          "reference_dolp": {
+            "p10": 0.448887,
+            "p50": 0.467571,
+            "p90": 0.52255
+          },
+          "aolp_supported_sites": 17188,
+          "holdout_outside_training_dn_range": 1372,
+          "constant4_holdout_rmse_dn": {
+            "p10": 7.788881,
+            "p50": 8.850612,
+            "p90": 12.083103
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 5.251058,
+                "p50": 6.142678,
+                "p90": 8.269865
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 24.731062,
+                "p50": 27.452949,
+                "p90": 30.495207
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.077089,
+                "p50": 0.121784,
+                "p90": 0.165351
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 11.378495,
+                "p50": 13.45025,
+                "p90": 15.609521
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 3.731053,
+                "p50": 4.300117,
+                "p90": 5.746441
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 17.661485,
+                "p50": 19.212558,
+                "p90": 21.055823
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.018088,
+                "p50": 0.04026,
+                "p90": 0.062153
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 2.598876,
+                "p50": 3.942282,
+                "p90": 5.273325
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 3.548692,
+                "p50": 4.071064,
+                "p90": 5.456463
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 16.838031,
+                "p50": 18.18459,
+                "p90": 19.897201
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.002237,
+                "p50": 0.010536,
+                "p90": 0.021407
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.432015,
+                "p50": 1.148962,
+                "p90": 1.877814
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 3.52819,
+                "p50": 4.043855,
+                "p90": 5.420916
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 16.754351,
+                "p50": 18.058668,
+                "p90": 19.757075
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 6.142678,
+            "5": 5.410392,
+            "10": 4.830618,
+            "15": 4.431303,
+            "20": 4.232964,
+            "25": 4.26499,
+            "30": 4.549257,
+            "35": 4.938527,
+            "40": 5.498519
+          }
+        },
+        "door-glare": {
+          "green_sites": 3536,
+          "accepted_sites": 819,
+          "dark_rejected": 1180,
+          "bright_rejected": 1537,
+          "reference_mean_dn": {
+            "p10": 24.580556,
+            "p50": 44.645833,
+            "p90": 102.584722
+          },
+          "reference_dolp": {
+            "p10": 0.592652,
+            "p50": 0.653402,
+            "p90": 0.73771
+          },
+          "aolp_supported_sites": 819,
+          "holdout_outside_training_dn_range": 14,
+          "constant4_holdout_rmse_dn": {
+            "p10": 12.175492,
+            "p50": 24.623978,
+            "p90": 62.328025
+          },
+          "models": {
+            "4": {
+              "holdout_rmse_dn": {
+                "p10": 8.402889,
+                "p50": 17.123962,
+                "p90": 43.769873
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 33.968677,
+                "p50": 38.481498,
+                "p90": 43.335799
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.086686,
+                "p50": 0.16477,
+                "p90": 0.216405
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 13.349698,
+                "p50": 14.511234,
+                "p90": 15.655487
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "12": {
+              "holdout_rmse_dn": {
+                "p10": 6.048799,
+                "p50": 11.990079,
+                "p90": 30.596937
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 24.251201,
+                "p50": 27.002892,
+                "p90": 30.183064
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.032527,
+                "p50": 0.053969,
+                "p90": 0.069889
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 3.742874,
+                "p50": 4.448549,
+                "p90": 5.084906
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "36": {
+              "holdout_rmse_dn": {
+                "p10": 5.607801,
+                "p50": 11.415389,
+                "p90": 28.900331
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 23.038087,
+                "p50": 25.510784,
+                "p90": 28.582464
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.005436,
+                "p50": 0.013941,
+                "p90": 0.02156
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.879592,
+                "p50": 1.28722,
+                "p90": 1.655786
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            },
+            "144": {
+              "holdout_rmse_dn": {
+                "p10": 5.568803,
+                "p50": 11.333711,
+                "p90": 28.743885
+              },
+              "holdout_normalized_rmse_percent": {
+                "p10": 22.922036,
+                "p50": 25.368094,
+                "p90": 28.440678
+              },
+              "dolp_absolute_difference": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_axial_difference_deg": {
+                "p10": 0.0,
+                "p50": 0.0,
+                "p90": 0.0
+              },
+              "aolp_supported_sites_predicted_dolp_below_floor": 0
+            }
+          },
+          "four_angle_phase_holdout_rmse_dn_p50": {
+            "0": 17.123962,
+            "5": 15.23295,
+            "10": 13.565511,
+            "15": 12.220087,
+            "20": 11.640591,
+            "25": 11.631988,
+            "30": 12.526128,
+            "35": 13.827249,
+            "40": 15.61084
+          }
+        }
+      }
+    }
+  ]
+}

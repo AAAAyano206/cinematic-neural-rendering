@@ -1,0 +1,166 @@
+{
+  "PRO": {
+    "source_url": "https://www.elcovision.com/ExamplesHD/BMW_PRO.zip",
+    "archive_bytes": 497576518,
+    "tail_sha256": "f8ddccc2177f1bc397c4d27c43c0998234f36f820e27abc4fc5a2413cc023b9b",
+    "member_count": 2,
+    "member_extensions": {
+      ".ProX": 1,
+      ".elptc": 1
+    },
+    "samples": [
+      {
+        "name": "BMW.ProX",
+        "method": 8,
+        "crc32": 1122045535,
+        "compressed_bytes": 1136238,
+        "bytes": 1138148,
+        "offset": 0,
+        "ordinal": 0,
+        "last_byte": 1136275,
+        "sha256": "20580a92d369fcc85c35b168dceb23e60e6ea652ea038307616b597a9916e0e3",
+        "inner_member_count": 9
+      }
+    ],
+    "inventory_only": [
+      {
+        "name": "BMW.elptc",
+        "method": 8,
+        "crc32": 3886387528,
+        "compressed_bytes": 496440072,
+        "bytes": 707936942,
+        "offset": 1136276
+      }
+    ]
+  },
+  "IMG": {
+    "source_url": "https://www.elcovision.com/ExamplesHD/BMW_IMG.zip",
+    "archive_bytes": 406477540,
+    "tail_sha256": "d178747db4b30d53638a8109cc1b0fe37deb4869b39dbfdd7556f09c43da8787",
+    "member_count": 85,
+    "member_extensions": {
+      ".JPG": 85
+    },
+    "samples": [
+      {
+        "name": "P1120185.JPG",
+        "method": 8,
+        "crc32": 3693020437,
+        "compressed_bytes": 4584813,
+        "bytes": 4601299,
+        "offset": 0,
+        "ordinal": 0,
+        "last_byte": 4584854,
+        "sha256": "47fe6705f19657706af40d01c76411c9a3437df533b426c7e04a5a996bc1f096",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      },
+      {
+        "name": "P1120171.JPG",
+        "method": 8,
+        "crc32": 1157403495,
+        "compressed_bytes": 4920428,
+        "bytes": 4934852,
+        "offset": 67325504,
+        "ordinal": 14,
+        "last_byte": 72245973,
+        "sha256": "d9620253bee026087e5caa37d928a9b279f79b0ec7165729ff63d56d69818e7a",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      },
+      {
+        "name": "P1120157.JPG",
+        "method": 8,
+        "crc32": 2791359029,
+        "compressed_bytes": 4900334,
+        "bytes": 4913070,
+        "offset": 134857002,
+        "ordinal": 28,
+        "last_byte": 139757377,
+        "sha256": "2bb008eedcfb6563add5020aaacd1d3f2b704db76a8d68b856039754d437e83d",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      },
+      {
+        "name": "P1120143.JPG",
+        "method": 8,
+        "crc32": 603929678,
+        "compressed_bytes": 4547350,
+        "bytes": 4562932,
+        "offset": 202484657,
+        "ordinal": 42,
+        "last_byte": 207032048,
+        "sha256": "3aa1c61a7041b9064c847a9062ce752d4f99a6287be5b67698e07f1005a16a8a",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      },
+      {
+        "name": "P1120129.JPG",
+        "method": 8,
+        "crc32": 3230418980,
+        "compressed_bytes": 4629902,
+        "bytes": 4636809,
+        "offset": 271139046,
+        "ordinal": 56,
+        "last_byte": 275768989,
+        "sha256": "760bd5737496214f30d1240feb1441966ce52111744bb1e3bba0719e925b502f",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      },
+      {
+        "name": "P1120115.JPG",
+        "method": 8,
+        "crc32": 1989665840,
+        "compressed_bytes": 4643713,
+        "bytes": 4654599,
+        "offset": 336280143,
+        "ordinal": 70,
+        "last_byte": 340923897,
+        "sha256": "219c4cdcca3079d2570bbca0ae2990647ee651bd92f5a805db75a17f3f6bd8fb",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      },
+      {
+        "name": "P1120102.JPG",
+        "method": 8,
+        "crc32": 556685235,
+        "compressed_bytes": 4647580,
+        "bytes": 4655418,
+        "offset": 397185912,
+        "ordinal": 83,
+        "last_byte": 401833533,
+        "sha256": "37aa8ce8421ce7b2c799ac774fa81909429b43b441207f0fcf7dd45d4b38c76f",
+        "format": "JPEG",
+        "shape_wh": [
+          3648,
+          2736
+        ],
+        "mode": "RGB"
+      }
+    ]
+  }
+}

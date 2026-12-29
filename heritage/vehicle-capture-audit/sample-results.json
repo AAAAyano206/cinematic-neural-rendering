@@ -1,0 +1,147 @@
+{
+  "opencv_version": "4.11.0",
+  "opencv_seed": 0,
+  "driveact": {
+    "bytes": 60941,
+    "sha256": "f1438d31fbc686579e126f9be7c9aa8ec4f4993a07ab26b31d5ef54b73f40db0",
+    "json_files": 29,
+    "unique_json_files": 1,
+    "primitive_counts": {
+      "Point": 7,
+      "Cube": 20,
+      "Cylinder": 1
+    },
+    "camera_pose_marker_count": 7,
+    "camera_translation_count": 6,
+    "field_keys": [
+      "dimensions",
+      "id",
+      "rotation",
+      "translation",
+      "type"
+    ],
+    "elapsed_s": 0.002175041998270899
+  },
+  "icsens": {
+    "archive_sha256": "d425f4e9da8a003fde068e6951d8aa5f8c18a789b2039b45e8c5db05e4dd85d8",
+    "bytes": 10745613,
+    "pairs": [
+      {
+        "frame": 0,
+        "size_px": [
+          1934,
+          860
+        ],
+        "photos_sha256": [
+          "0593cae5b3aff9d1a5901b5161e53061cdbe4c4095a0da32b1e07fa5dd15db59",
+          "9731be2a1b5bfc0a92e79a6e301c3fbc1c7895a67de2baea3bd763b525e6387e"
+        ],
+        "calibration_sha256": "9bf900aba1c45f0abb4ce5eb7a6eadbc096e9c2b69f28d2372cd6c918cbd6067",
+        "label_sha256": "ca92e1b71ff6393b88db0e66a1c73fd486f310e49dd7e6bccce91a28be49e3c2",
+        "fitted_cad_sha256": "fdb58395a46801405b34a9dac0ec7e96feb4eeda45691ac378e8dc3bcf051fa3",
+        "fitted_cad_id": 64,
+        "symmetric_feature_matches": 42,
+        "bbox_matches_vertical_le_2px": 40,
+        "body_matches_after_review": 29,
+        "median_vertical_error_px": 0.4365234375,
+        "median_left_minus_right_disparity_px": 144.83560180664062,
+        "baseline_m": 0.8465997444421202,
+        "fitted_cad_center_depth_m": 6.631731,
+        "baseline_sign_reversed": {
+          "positive_depth": 0,
+          "median_depth_m": -4.638541538794571
+        },
+        "published_projection": {
+          "positive_depth": 29,
+          "median_depth_m": 4.638541538794571
+        }
+      },
+      {
+        "frame": 1,
+        "size_px": [
+          1934,
+          860
+        ],
+        "photos_sha256": [
+          "42671a8b2766a1e9e1cec588081e13e305a8cd59b736d1dab3139ce40eca07b7",
+          "f64e0e4b19f5ed0fce1bc68b838f3a6e7e37068eaea49f8a57a2bb0f5d7ca527"
+        ],
+        "calibration_sha256": "9bf900aba1c45f0abb4ce5eb7a6eadbc096e9c2b69f28d2372cd6c918cbd6067",
+        "label_sha256": "29ab136a7f15ada36f872826954014e56bc02e9352c21f7b88766169b59fcd15",
+        "fitted_cad_sha256": "6cbdda3f895af5a373ddbbf2242863520fdd49ff146d2cb8a38a9b4ddd724fe6",
+        "fitted_cad_id": 42,
+        "symmetric_feature_matches": 14,
+        "bbox_matches_vertical_le_2px": 12,
+        "body_matches_after_review": 8,
+        "median_vertical_error_px": 0.58062744140625,
+        "median_left_minus_right_disparity_px": 110.68414306640625,
+        "baseline_m": 0.8465997444421202,
+        "fitted_cad_center_depth_m": 7.592862,
+        "baseline_sign_reversed": {
+          "positive_depth": 0,
+          "median_depth_m": -6.069918372558927
+        },
+        "published_projection": {
+          "positive_depth": 8,
+          "median_depth_m": 6.069918372558927
+        }
+      },
+      {
+        "frame": 2,
+        "size_px": [
+          1934,
+          860
+        ],
+        "photos_sha256": [
+          "005737a5925b3697791ffd6a71776cbefecc5c9424f64581d9267a0c13f6b37a",
+          "9633d81734c22a3b1c4e5900b9a0e17e30befea8cda31c8eeb2c70dd96b9e047"
+        ],
+        "calibration_sha256": "9bf900aba1c45f0abb4ce5eb7a6eadbc096e9c2b69f28d2372cd6c918cbd6067",
+        "label_sha256": "3275d3f7e93c7f190cb6aec34b9ea90c3ae44e9c4d9425d9b1c9486cc8cec08d",
+        "fitted_cad_sha256": "a4b1e9cb7c95a813633af397e0e306a2fd4c75e55399dca0a9b1a9bd917fd0dd",
+        "fitted_cad_id": 3,
+        "symmetric_feature_matches": 63,
+        "bbox_matches_vertical_le_2px": 61,
+        "body_matches_after_review": 34,
+        "median_vertical_error_px": 0.332916259765625,
+        "median_left_minus_right_disparity_px": 94.191650390625,
+        "baseline_m": 0.8465997444421202,
+        "fitted_cad_center_depth_m": 9.027865,
+        "baseline_sign_reversed": {
+          "positive_depth": 0,
+          "median_depth_m": -7.132540876008637
+        },
+        "published_projection": {
+          "positive_depth": 34,
+          "median_depth_m": 7.132540876008637
+        }
+      }
+    ],
+    "elapsed_s": 0.822463666961994
+  },
+  "artec_buggy": {
+    "bytes": 87879995,
+    "sha256": "14ffeb4eb1660018e798e8bbf903241ee9c767a3e80feb1310f2a94895e04671",
+    "vertices": 4482701,
+    "faces": 8968826,
+    "finite_vertices": 4482701,
+    "bbox_extent_file_units": [
+      3105.8896484375,
+      1898.971435546875,
+      1485.919189453125
+    ],
+    "license_in_archive": "CC BY 3.0 Unported",
+    "license_on_source_page": "Creative Commons v4",
+    "vertex_properties": [
+      "property float x",
+      "property float y",
+      "property float z"
+    ],
+    "archive_members": [
+      "Buggy.ply",
+      "license.txt"
+    ],
+    "private_render_stride": 11,
+    "elapsed_s": 0.6201149999978952
+  }
+}

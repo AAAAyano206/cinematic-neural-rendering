@@ -1,0 +1,76 @@
+{
+  "artec-smart-stl": {
+    "source": "https://artec3d-cn-production-d9.s3.cn-north-1.amazonaws.com.cn/content-hub-3dmodels/smart_car-stl.zip",
+    "status": 206,
+    "mime": "application/octet-stream",
+    "range": "bytes 0-8191/101668187",
+    "signature": "504b03040a0000000000a192",
+    "members": [
+      [
+        "Smart car.stl/",
+        0
+      ],
+      [
+        "Smart car.stl/license.txt",
+        17471
+      ],
+      [
+        "Smart car.stl/Smart car.stl",
+        132151084
+      ]
+    ],
+    "license": {
+      "Smart car.stl/license.txt": "This 3D model by Artec Group inc. (www.artec3d.com) is licensed under the Creative Commons Attribution 3.0 Unported License. To view this license, visit http://creativecommons.org/licenses/by/3.0/ or send a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, California, 94041, USA.\r\r\nPermissions beyond the scope of this license may be available at http://www.artec3d.com/contact/.\r\r\nBelow we provide you with a copy of Creative Commons Attribution 3.0 Unported License.\r\r\n------------------------\r\r\n\r\r\nLICENSE\r\r\n\r\r\nTHE WORK (AS DEFINED BELOW) IS PROVIDED UNDER THE TERMS OF THIS CREATIVE COMMONS PUBLIC LICENSE (\"CCPL\" OR \"LICENSE\"). THE WORK IS PROTECTED BY COPYRIGHT AND/OR OTHER APPLICABLE LAW. ANY USE OF THE WORK OTHER THAN AS AUTHORIZED UNDER THIS LICENSE OR COPYRIGHT LAW IS PROHIBITED.\r\r\nBY EXERCISING ANY RIGHTS TO THE WORK PROVIDED HERE, YOU ACCEPT AND AGREE TO BE BOUND BY THE TERMS OF THIS LICENSE. TO THE EXTENT TH"
+    }
+  },
+  "artec-smart-wrl": {
+    "source": "https://artec3d-cn-production-d9.s3.cn-north-1.amazonaws.com.cn/content-hub-3dmodels/smart_car-wrl.zip",
+    "status": 206,
+    "mime": "application/octet-stream",
+    "range": "bytes 0-8191/61507713",
+    "signature": "504b03040a0000000000a992",
+    "members": [
+      [
+        "Smart car.wrl/",
+        0
+      ],
+      [
+        "Smart car.wrl/license.txt",
+        17471
+      ],
+      [
+        "Smart car.wrl/Smart car.wrl",
+        149112951
+      ]
+    ],
+    "license": {
+      "Smart car.wrl/license.txt": "This 3D model by Artec Group inc. (www.artec3d.com) is licensed under the Creative Commons Attribution 3.0 Unported License. To view this license, visit http://creativecommons.org/licenses/by/3.0/ or send a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, California, 94041, USA.\r\r\nPermissions beyond the scope of this license may be available at http://www.artec3d.com/contact/.\r\r\nBelow we provide you with a copy of Creative Commons Attribution 3.0 Unported License.\r\r\n------------------------\r\r\n\r\r\nLICENSE\r\r\n\r\r\nTHE WORK (AS DEFINED BELOW) IS PROVIDED UNDER THE TERMS OF THIS CREATIVE COMMONS PUBLIC LICENSE (\"CCPL\" OR \"LICENSE\"). THE WORK IS PROTECTED BY COPYRIGHT AND/OR OTHER APPLICABLE LAW. ANY USE OF THE WORK OTHER THAN AS AUTHORIZED UNDER THIS LICENSE OR COPYRIGHT LAW IS PROHIBITED.\r\r\nBY EXERCISING ANY RIGHTS TO THE WORK PROVIDED HERE, YOU ACCEPT AND AGREE TO BE BOUND BY THE TERMS OF THIS LICENSE. TO THE EXTENT TH"
+    }
+  },
+  "ms3d-smart": {
+    "source": "https://drive.usercontent.google.com/download?export=download&id=14RVE75ChjloXJ6v3qZim59nggXhvGc71",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "range": null,
+    "signature": "3c21444f4354595045206874"
+  },
+  "ms3d-bmw": {
+    "source": "https://drive.usercontent.google.com/download?export=download&id=1WB9v-7946N1lyPSdZWQNAxtiv6P9f1dj",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "range": null,
+    "signature": "3c21444f4354595045206874"
+  },
+  "dataworld-sample": {
+    "source": "https://www.3d-dataworld.com/app/download/6505244781/ScanData_SampleFile.zip?t=1458653267",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  "srd-indicator": {
+    "source": "https://s3.srdmotors.com/brownie/FL-HDL-IND-WL.tar.gz",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  "srd-console": {
+    "source": "https://s3.srdmotors.com/brownie/CNTCNSL-HS-RHD-WL.tar.gz",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "max_rotation_orthonormal_error": 7.689841696745248e-07,
+  "max_rotation_det_error": 8.736253482855005e-07,
+  "max_intrinsics_projection_error_px": 5.340576171875e-05,
+  "checked": "2026-12-29T01:46:44+00:00",
+  "checks": {
+    "rgb": 214,
+    "pose": 214,
+    "depth": 214,
+    "conf": 214
+  },
+  "checked_bytes": 245380373,
+  "preserved_files": 54,
+  "fetch_reserved": 254369573,
+  "cumulative_reserved": 430445808
+}

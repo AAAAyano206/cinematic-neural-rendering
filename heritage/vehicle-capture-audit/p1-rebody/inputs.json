@@ -1,0 +1,152 @@
+[
+  {
+    "file": "4710_photo_005.jpg",
+    "bytes": 300389,
+    "sha256": "448a3b4b33e481e99234531603f0811b5341168d17d7e677b6678eb42ff6d7fb"
+  },
+  {
+    "file": "4710_photo_004.jpg",
+    "bytes": 341343,
+    "sha256": "0e632e48cc16e7f2245d07c6d2961da35a26fe357fbd43299ad04ffc1caa5865"
+  },
+  {
+    "file": "4710_photo_001.jpg",
+    "bytes": 409101,
+    "sha256": "3d9250a518d21d9ffeef3c6a30afdc38b3cd5dc6010cca6141d37f52d78e0795"
+  },
+  {
+    "file": "4710_photo_003.jpg",
+    "bytes": 388259,
+    "sha256": "2e524e9196ab0109d4f13430a223a52355ccd7a50b8c8f4c80f9071fbaf5d86d"
+  },
+  {
+    "file": "4710_photo_002.jpg",
+    "bytes": 407032,
+    "sha256": "2d53264ba379da0e25e74739eed086ccb34b1571c0d684a34267633bd0a45d3a"
+  },
+  {
+    "file": "4710_photo_20090507_006.jpg",
+    "bytes": 314428,
+    "sha256": "0df939ecc27eb6a1325abe152314f11be76f9b9fb4511868fb3ca068fe965ed1"
+  },
+  {
+    "file": "4710_motorwagen.glb",
+    "bytes": 38688904,
+    "sha256": "06075d14eb6c6dd3af3ea77a762334885c2555503f945e0e87b050dd37a231c2"
+  },
+  {
+    "file": "ccsa-2016-tech-summary-v5.pdf",
+    "bytes": 909278,
+    "sha256": "796850e06ca623d3fd3c13eea3c77deea41ed6321385de9a4b3fe797a6c264b5"
+  },
+  {
+    "file": "ccsa-2016-validation-v5.pdf",
+    "bytes": 1084860,
+    "sha256": "123f9fe88d55a9ad532b0e5fe9d349561db0a585b9652446646304ee7d28be38"
+  },
+  {
+    "file": "nhtsa-2019-structural-countermeasure.pdf",
+    "bytes": 6787952,
+    "sha256": "df0eacfcd89f371e7c34841f68073e48b5013fcb2acf36d33d6a3c1cc8be5785"
+  },
+  {
+    "file": "lsdyna-2014-development.pdf",
+    "bytes": 1253050,
+    "sha256": "cee48e33e436b108e6846061114deb5dac370d70b53a09900706387e336db8ec"
+  },
+  {
+    "file": "fig7-prototype-inertia.jpg",
+    "bytes": 42947,
+    "sha256": "79321c9c2bd6598b60c9c38dfc54280cd252a3aa6f1b022546908238e37c9b70"
+  },
+  {
+    "file": "artec-buggy-obj.zip",
+    "bytes": 110836979,
+    "sha256": "fec8c92be6b8487f6ab203721caec4801a8485c41a4305047488c3f3e596afe9"
+  },
+  {
+    "file": "artec-car-body-obj.zip",
+    "bytes": 39904500,
+    "sha256": "705d5ad26fd2277bb7b570efb367a6fafd36f1b1be1c6e631defc59952b295ff"
+  },
+  {
+    "file": "artec-hubcap-hd-obj.zip",
+    "bytes": 13455966,
+    "sha256": "6843048b03ead28a4c2adff8d2002e4dd57442358643ec57022fd771dddd30ec"
+  },
+  {
+    "file": "3drealcar-sample-15.obj",
+    "bytes": 1419468,
+    "sha256": "c37ac5e47152fa277bee0683054d5e926c5efcb01557c65000bcb9b6bd780cf1"
+  },
+  {
+    "file": "3drealcar-sample-16.jpg",
+    "bytes": 1238113,
+    "sha256": "a3fe0651962b0d52120fa5769e4d08c2f55bbbd7c496a3e2eeb7379baa4df0d5"
+  },
+  {
+    "file": "3drealcar-sample-17.json",
+    "bytes": 945,
+    "sha256": "397935822c6cf6bd0d9c6e571c66ba77436a8a983038c2fa96b8fd164fc4ea70"
+  },
+  {
+    "file": "3drealcar-sample-18.jpg",
+    "bytes": 1005221,
+    "sha256": "eae6127bd96ab30e4b3d9a51a88be17278255eab9d62f88b11b268181e84b0d1"
+  },
+  {
+    "file": "3drealcar-sample-19.json",
+    "bytes": 1017,
+    "sha256": "6db94d1964d982c935ce4f58b2c4c24412b5195a194dedee5043f59994cf770b"
+  },
+  {
+    "file": "3drealcar-sample-20.jpg",
+    "bytes": 1263867,
+    "sha256": "d64535f815957eab320b63c34ff8e41ed67ffd5aa256e6fb8a694ce1c123ceae"
+  },
+  {
+    "file": "3drealcar-sample-21.json",
+    "bytes": 1010,
+    "sha256": "cd0d148bf89a78a48814298b12e49d6c06ee0496b1ba3247871724a98d6ad523"
+  },
+  {
+    "file": "3drealcar-sample-22.jpg",
+    "bytes": 1051341,
+    "sha256": "282e9e33587b31f963503d5200bfc1322eb8b09d252ca1b7ff9e059261d57359"
+  },
+  {
+    "file": "3drealcar-sample-23.json",
+    "bytes": 1043,
+    "sha256": "e4bb5cc74ab29fc00c2ddcbb34536992caea3e03bb65ec3343464e32cfd3cc92"
+  },
+  {
+    "file": "3drealcar-sample-24.jpg",
+    "bytes": 1069889,
+    "sha256": "8766f1f2a261945ddd75f12123854f8975ded197ebb9eb083d5725d407d4933c"
+  },
+  {
+    "file": "3drealcar-sample-25.json",
+    "bytes": 1008,
+    "sha256": "20b91955c28e683992c8d3e61912e4c8a47b94daa91566643a70c7ed81edd298"
+  },
+  {
+    "file": "3drealcar-sample-26.jpg",
+    "bytes": 1224421,
+    "sha256": "af2901e8711f3c5e82e014861b2a30cbaa453b5f2f80c53fcbd36a617305cd58"
+  },
+  {
+    "file": "3drealcar-sample-27.json",
+    "bytes": 1030,
+    "sha256": "20270fd73d7dedd700991843cf406fd0bf68ea7a46bbc423f139b9696a0843aa"
+  },
+  {
+    "file": "3drealcar-sample-28.json",
+    "bytes": 2166,
+    "sha256": "b088120ed51ebc47d8cef61bce50cc90f5ee09a70eeb6816ae4b53e0d291eaf4"
+  },
+  {
+    "file": "2012-toyota-camry-detailed-v5a.zip",
+    "bytes": 58506561,
+    "sha256": "6a1e252e0538eb192a1769845031a9b143653dbf4253ec0cf772a687b6e2968f"
+  }
+]
