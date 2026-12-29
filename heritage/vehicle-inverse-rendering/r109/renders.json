@@ -1,0 +1,573 @@
+{
+  "task_id": "r109-optics-cpu",
+  "backend": "NumPy analytic first-path camera rays, SciPy filtered plate probe, CPU",
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "probe_measured_direction_bin_fraction": 0.17574074074074075,
+  "resolution": [
+    800,
+    600
+  ],
+  "seed": null,
+  "foreground_threshold_u8": 128,
+  "calibration_sha256": "f169e8119a28a55c634634f71360b3559f534cc6e8e304b934accbc9b6792084",
+  "frames": [
+    {
+      "view": "01",
+      "parts": {
+        "front": {
+          "pixels": 4617,
+          "observed_probe_fraction_confidence_ge_half": 0.0,
+          "reflection_coefficient_median": 0.0825885317061103,
+          "transmission_rgb_mean": 0.795883286933193,
+          "geometry_pixels": 1872,
+          "steering_pixels": 130,
+          "opposite_steering_pixels": 116,
+          "interior_hit_beyond_glass_median_m": 0.8526064695617968
+        },
+        "hood": {
+          "pixels": 2605,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        }
+      },
+      "identity": {
+        "changed_pixels": 6411,
+        "changed_outside_domain": 0,
+        "max_code_delta": 18,
+        "domain_mae_code": 3.3499030739407365,
+        "domain_pixels": 7222,
+        "wheel_changed_pixels": 0,
+        "silhouette_outside_changed_pixels": 0,
+        "protected_car_pixels": 15464,
+        "wheel_pixels": 1784,
+        "protected_car_mae_code": 0.0,
+        "wheel_mae_code": 0.0
+      },
+      "interventions": {
+        "reflection": {
+          "changed_pixels": 3708,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.4767164825644358,
+          "domain_pixels": 4617
+        },
+        "transmission": {
+          "changed_pixels": 4468,
+          "changed_outside_domain": 0,
+          "max_code_delta": 13,
+          "domain_mae_code": 4.447621110389141,
+          "domain_pixels": 4617
+        },
+        "paint": {
+          "changed_pixels": 1976,
+          "changed_outside_domain": 0,
+          "max_code_delta": 7,
+          "domain_mae_code": 1.2451695457453615,
+          "domain_pixels": 2605
+        }
+      },
+      "negatives": {
+        "rotate-reflection": {
+          "changed_pixels": 719,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.060717637715688395,
+          "domain_pixels": 4617
+        },
+        "wrong-seat": {
+          "changed_pixels": 451,
+          "changed_outside_domain": 0,
+          "max_code_delta": 5,
+          "domain_mae_code": 0.18352465525954806,
+          "domain_pixels": 4617
+        }
+      },
+      "baseline_sha256": "32538cf1f5ce652e24104bbce2ba3acc2f9890e9f29a7347ee6aae5ecad63f25",
+      "outputs": {
+        "final": "a73274976379fe83ffaad54e2e1fc0faa71538a7192d12f56be8be517d38b08d",
+        "off-reflection": "12ca4869075ec8a4a074ed2910aad20ae7cf672a943a950e2f3147f10201ba30",
+        "off-transmission": "2a788b9b4a1a4184b7ec7f14fdbb4e0393d732357dabe3ef5b47b187496f99c9",
+        "off-paint": "7346fbad82af55acd026556c5c48937ea3b4fa80214cf1cf104ebcbeb9a1e946",
+        "rotate-reflection": "f9e92d9f8425cb9d6575a5d2cc1e93fc3a8f341f4d58dfda01ef2b0ca8037e3d",
+        "wrong-seat": "a533992bcfbbfdc6a34fca45d9dadb95b5ff23357ada371f0d0ca68cbc12cd9d"
+      }
+    },
+    {
+      "view": "02",
+      "parts": {
+        "front": {
+          "pixels": 3166,
+          "observed_probe_fraction_confidence_ge_half": 0.25994946304485156,
+          "reflection_coefficient_median": 0.11337145515120454,
+          "transmission_rgb_mean": 0.7515041833288595,
+          "geometry_pixels": 674,
+          "steering_pixels": 59,
+          "opposite_steering_pixels": 69,
+          "interior_hit_beyond_glass_median_m": 1.22461007162215
+        },
+        "side-front": {
+          "pixels": 667,
+          "observed_probe_fraction_confidence_ge_half": 1.0,
+          "reflection_coefficient_median": 0.10361792744829584,
+          "transmission_rgb_mean": 0.769102809407824,
+          "geometry_pixels": 201,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 0,
+          "interior_hit_beyond_glass_median_m": 0.29232986824397705
+        },
+        "side-rear": {
+          "pixels": 859,
+          "observed_probe_fraction_confidence_ge_half": 1.0,
+          "reflection_coefficient_median": 0.14854807701484773,
+          "transmission_rgb_mean": 0.7148921476480474,
+          "geometry_pixels": 215,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 0,
+          "interior_hit_beyond_glass_median_m": 0.35971337277755316
+        },
+        "hood": {
+          "pixels": 2519,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        },
+        "door": {
+          "pixels": 2888,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        }
+      },
+      "identity": {
+        "changed_pixels": 6530,
+        "changed_outside_domain": 0,
+        "max_code_delta": 21,
+        "domain_mae_code": 2.738125887051523,
+        "domain_pixels": 10099,
+        "wheel_changed_pixels": 0,
+        "silhouette_outside_changed_pixels": 0,
+        "protected_car_pixels": 21922,
+        "wheel_pixels": 7786,
+        "protected_car_mae_code": 0.0,
+        "wheel_mae_code": 0.0
+      },
+      "interventions": {
+        "reflection": {
+          "changed_pixels": 4042,
+          "changed_outside_domain": 0,
+          "max_code_delta": 8,
+          "domain_mae_code": 1.2684001136686558,
+          "domain_pixels": 4692
+        },
+        "transmission": {
+          "changed_pixels": 4303,
+          "changed_outside_domain": 0,
+          "max_code_delta": 20,
+          "domain_mae_code": 3.9940323955669226,
+          "domain_pixels": 4692
+        },
+        "paint": {
+          "changed_pixels": 2143,
+          "changed_outside_domain": 0,
+          "max_code_delta": 9,
+          "domain_mae_code": 0.5637753529375501,
+          "domain_pixels": 5407
+        }
+      },
+      "negatives": {
+        "rotate-reflection": {
+          "changed_pixels": 2039,
+          "changed_outside_domain": 0,
+          "max_code_delta": 5,
+          "domain_mae_code": 0.36295822676896844,
+          "domain_pixels": 4692
+        },
+        "wrong-seat": {
+          "changed_pixels": 180,
+          "changed_outside_domain": 0,
+          "max_code_delta": 4,
+          "domain_mae_code": 0.027635691957942597,
+          "domain_pixels": 4692
+        }
+      },
+      "baseline_sha256": "8e7dc820f89c75387ffd2fbfa23986ec91855f4a8eecfb06d30d0942be758a61",
+      "outputs": {
+        "final": "35f97ebd3c633f5d638efbe652672628ccfa9a8a329315f7ab1e58eb7bf6bfcf",
+        "off-reflection": "8584057df12719c93ba7e03e0deb2de973d40d19f8798aa0f89d62e7085ab2e3",
+        "off-transmission": "7074e81752cdd9521716b8baefe7cf25901e7358d03463b004501026b340a0f8",
+        "off-paint": "67a3cb959cee040d4e07749770ed304f7ff96b5e12be37e2f5ee8ac62e2313c0",
+        "rotate-reflection": "993e5a081c02542ea01cb554b1a863ce2621f36465f495e98a7ab7b4817eac5d",
+        "wrong-seat": "1dcf40ebab81ed95343b2d6465ef2052ad6ffcf4da416d1ee1528a7a5d3fb5ee"
+      }
+    },
+    {
+      "view": "03",
+      "parts": {
+        "side-front": {
+          "pixels": 1369,
+          "observed_probe_fraction_confidence_ge_half": 0.0,
+          "reflection_coefficient_median": 0.07455570801333734,
+          "transmission_rgb_mean": 0.8103119815466182,
+          "geometry_pixels": 379,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 2,
+          "interior_hit_beyond_glass_median_m": 0.20740462102722038
+        },
+        "side-rear": {
+          "pixels": 1996,
+          "observed_probe_fraction_confidence_ge_half": 0.0,
+          "reflection_coefficient_median": 0.07490210189945355,
+          "transmission_rgb_mean": 0.8094488600000049,
+          "geometry_pixels": 345,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 0,
+          "interior_hit_beyond_glass_median_m": 0.2815626900256247
+        },
+        "hood": {
+          "pixels": 292,
+          "observed_probe_fraction_confidence_ge_half": 0.4075342465753425
+        },
+        "door": {
+          "pixels": 8600,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        }
+      },
+      "identity": {
+        "changed_pixels": 9544,
+        "changed_outside_domain": 0,
+        "max_code_delta": 17,
+        "domain_mae_code": 2.0871066873351283,
+        "domain_pixels": 12257,
+        "wheel_changed_pixels": 0,
+        "silhouette_outside_changed_pixels": 0,
+        "protected_car_pixels": 32733,
+        "wheel_pixels": 11054,
+        "protected_car_mae_code": 0.0,
+        "wheel_mae_code": 0.0
+      },
+      "interventions": {
+        "reflection": {
+          "changed_pixels": 2431,
+          "changed_outside_domain": 0,
+          "max_code_delta": 2,
+          "domain_mae_code": 0.458345715700842,
+          "domain_pixels": 3365
+        },
+        "transmission": {
+          "changed_pixels": 3280,
+          "changed_outside_domain": 0,
+          "max_code_delta": 18,
+          "domain_mae_code": 3.658940069341258,
+          "domain_pixels": 3365
+        },
+        "paint": {
+          "changed_pixels": 6451,
+          "changed_outside_domain": 0,
+          "max_code_delta": 9,
+          "domain_mae_code": 0.8355075723496777,
+          "domain_pixels": 8892
+        }
+      },
+      "negatives": {
+        "rotate-reflection": {
+          "changed_pixels": 257,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.03150074294205052,
+          "domain_pixels": 3365
+        },
+        "wrong-seat": {
+          "changed_pixels": 4,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.00039623576027736503,
+          "domain_pixels": 3365
+        }
+      },
+      "baseline_sha256": "b08059e480d9cc5e5761232d67aff5ba8bb062307cb482b00e07e2ff83f925a1",
+      "outputs": {
+        "final": "d6c494f3e33131f3f68a1a57aa023e46b1c3c4b08d320e1d748d04e15d5e5893",
+        "off-reflection": "0d3eb473dfb9f189351c01bc72565214737e3f204d6f93c09ad78827bf014ea8",
+        "off-transmission": "41d23d83e09c450fa83dcb7476488e2f7e61cdc941f98485b1aabb2e60469066",
+        "off-paint": "0322ed94674722ac7b8a1a7e25065d132b7d7dd916b25df47be97de96fee19ca",
+        "rotate-reflection": "4043b32bdb864f9ac026bacef85c56d170b1f0c3fac58975b5f1483c5cbd00b2",
+        "wrong-seat": "4989fdf8720d5461680be60bf7869dcdaf2b068705c16874cac80b3b6cdbf258"
+      }
+    },
+    {
+      "view": "04",
+      "parts": {
+        "side-front": {
+          "pixels": 765,
+          "observed_probe_fraction_confidence_ge_half": 0.9986928104575163,
+          "reflection_coefficient_median": 0.11962898570331557,
+          "transmission_rgb_mean": 0.7491708446178309,
+          "geometry_pixels": 85,
+          "steering_pixels": 22,
+          "opposite_steering_pixels": 0,
+          "interior_hit_beyond_glass_median_m": 0.3001347138219053
+        },
+        "side-rear": {
+          "pixels": 922,
+          "observed_probe_fraction_confidence_ge_half": 0.7689804772234273,
+          "reflection_coefficient_median": 0.08930428196409793,
+          "transmission_rgb_mean": 0.7869435194332012,
+          "geometry_pixels": 373,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 26,
+          "interior_hit_beyond_glass_median_m": 1.2568369236983814
+        },
+        "rear": {
+          "pixels": 463,
+          "observed_probe_fraction_confidence_ge_half": 1.0,
+          "reflection_coefficient_median": 0.22240181844029716,
+          "transmission_rgb_mean": 0.6292191777561116,
+          "geometry_pixels": 52,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 0,
+          "interior_hit_beyond_glass_median_m": 0.057683230331924275
+        },
+        "door": {
+          "pixels": 1171,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        },
+        "deck": {
+          "pixels": 497,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        }
+      },
+      "identity": {
+        "changed_pixels": 2544,
+        "changed_outside_domain": 0,
+        "max_code_delta": 17,
+        "domain_mae_code": 2.075432163436354,
+        "domain_pixels": 3818,
+        "wheel_changed_pixels": 0,
+        "silhouette_outside_changed_pixels": 0,
+        "protected_car_pixels": 13238,
+        "wheel_pixels": 5320,
+        "protected_car_mae_code": 0.0,
+        "wheel_mae_code": 0.0
+      },
+      "interventions": {
+        "reflection": {
+          "changed_pixels": 1634,
+          "changed_outside_domain": 0,
+          "max_code_delta": 4,
+          "domain_mae_code": 0.684186046511628,
+          "domain_pixels": 2150
+        },
+        "transmission": {
+          "changed_pixels": 1895,
+          "changed_outside_domain": 0,
+          "max_code_delta": 12,
+          "domain_mae_code": 2.1603100775193798,
+          "domain_pixels": 2150
+        },
+        "paint": {
+          "changed_pixels": 704,
+          "changed_outside_domain": 0,
+          "max_code_delta": 7,
+          "domain_mae_code": 0.5249800159872102,
+          "domain_pixels": 1668
+        }
+      },
+      "negatives": {
+        "rotate-reflection": {
+          "changed_pixels": 1362,
+          "changed_outside_domain": 0,
+          "max_code_delta": 5,
+          "domain_mae_code": 0.5880620155038759,
+          "domain_pixels": 2150
+        },
+        "wrong-seat": {
+          "changed_pixels": 59,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.013798449612403101,
+          "domain_pixels": 2150
+        }
+      },
+      "baseline_sha256": "614ffe4443927fbc49dd28e1336d7a0d602494d2f5d6c50c4d009bcd8c33f1f6",
+      "outputs": {
+        "final": "c01bed09664a1a5ae8781a22c85f2c9ffb305fa1129974e0feed00d6eacddb18",
+        "off-reflection": "dbc55b5d77a9286fba3105c2cd16362a85d9f227cd40dbc8cadb42325534b2cf",
+        "off-transmission": "336ff1838aa5887875b4c6030815a2a419caedec426836a8e63cae86e8e92760",
+        "off-paint": "e208a72c228da5f83a56dcb8e26162564cf5e44c427ac7b40fb360a8a0add539",
+        "rotate-reflection": "6f62da8e7c1c05a78119bfd269f9114ebb2fbff820a22635302d5c5cea6fd837",
+        "wrong-seat": "f1672ffc5c7b0e3a5db2030a55423d1aef1e006fba5425a1b170b33166fd4a99"
+      }
+    },
+    {
+      "view": "05",
+      "parts": {
+        "rear": {
+          "pixels": 3705,
+          "observed_probe_fraction_confidence_ge_half": 0.0,
+          "reflection_coefficient_median": 0.0873067243760039,
+          "transmission_rgb_mean": 0.7893988801688546,
+          "geometry_pixels": 1112,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 2,
+          "interior_hit_beyond_glass_median_m": 0.884719602084482
+        },
+        "deck": {
+          "pixels": 1451,
+          "observed_probe_fraction_confidence_ge_half": 0.0
+        }
+      },
+      "identity": {
+        "changed_pixels": 4186,
+        "changed_outside_domain": 0,
+        "max_code_delta": 17,
+        "domain_mae_code": 3.435091802430825,
+        "domain_pixels": 5156,
+        "wheel_changed_pixels": 0,
+        "silhouette_outside_changed_pixels": 0,
+        "protected_car_pixels": 16848,
+        "wheel_pixels": 2468,
+        "protected_car_mae_code": 0.0,
+        "wheel_mae_code": 0.0
+      },
+      "interventions": {
+        "reflection": {
+          "changed_pixels": 3003,
+          "changed_outside_domain": 0,
+          "max_code_delta": 2,
+          "domain_mae_code": 0.5039136302294197,
+          "domain_pixels": 3705
+        },
+        "transmission": {
+          "changed_pixels": 3609,
+          "changed_outside_domain": 0,
+          "max_code_delta": 12,
+          "domain_mae_code": 3.8412055780476835,
+          "domain_pixels": 3705
+        },
+        "paint": {
+          "changed_pixels": 640,
+          "changed_outside_domain": 0,
+          "max_code_delta": 3,
+          "domain_mae_code": 0.44865609924190214,
+          "domain_pixels": 1451
+        }
+      },
+      "negatives": {
+        "rotate-reflection": {
+          "changed_pixels": 263,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.025461088618983357,
+          "domain_pixels": 3705
+        },
+        "wrong-seat": {
+          "changed_pixels": 5,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.0008097165991902834,
+          "domain_pixels": 3705
+        }
+      },
+      "baseline_sha256": "8a44ed4d78fc53df980c25f5b2e1a0988d2aa842f78f02e93122ba0d3bd92baa",
+      "outputs": {
+        "final": "f66767b9df68bc11aa5fcc70daa8412efa0a9fece8644ea0c8809c18015ef82f",
+        "off-reflection": "0e7e7e7b5c54b26d7d24c834d8ddcf516725b5e8ea7564efcf578d5cbd7c8a92",
+        "off-transmission": "4a27a380ddda611f44beb2544b09821c0efcfcad464b42be045f86f2c29cbe7f",
+        "off-paint": "7c63bd160255eb7ddbf7f32547cf65caabb40b1603dca42adbbd4e64fc221846",
+        "rotate-reflection": "ddbf88bfcb77e1d21cf8176cc56be31110f1feaeac79516c974f7bccb2b0d8ab",
+        "wrong-seat": "13e051165c7be180ccfe57c3fae9017e0642b4c60e0190ed2594c0ebd7e780c1"
+      }
+    },
+    {
+      "view": "06",
+      "parts": {
+        "side-front": {
+          "pixels": 1642,
+          "observed_probe_fraction_confidence_ge_half": 0.0,
+          "reflection_coefficient_median": 0.07454397645549876,
+          "transmission_rgb_mean": 0.8103565497174986,
+          "geometry_pixels": 357,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 1,
+          "interior_hit_beyond_glass_median_m": 0.2071075206650694
+        },
+        "side-rear": {
+          "pixels": 2594,
+          "observed_probe_fraction_confidence_ge_half": 0.07710100231303008,
+          "reflection_coefficient_median": 0.07515907135459719,
+          "transmission_rgb_mean": 0.8087677935466223,
+          "geometry_pixels": 347,
+          "steering_pixels": 0,
+          "opposite_steering_pixels": 0,
+          "interior_hit_beyond_glass_median_m": 0.9777839027621875
+        },
+        "hood": {
+          "pixels": 859,
+          "observed_probe_fraction_confidence_ge_half": 0.9953434225844005
+        },
+        "door": {
+          "pixels": 8589,
+          "observed_probe_fraction_confidence_ge_half": 1.0
+        }
+      },
+      "identity": {
+        "changed_pixels": 11206,
+        "changed_outside_domain": 0,
+        "max_code_delta": 19,
+        "domain_mae_code": 2.3740134463607134,
+        "domain_pixels": 13684,
+        "wheel_changed_pixels": 0,
+        "silhouette_outside_changed_pixels": 0,
+        "protected_car_pixels": 32668,
+        "wheel_pixels": 12414,
+        "protected_car_mae_code": 0.0,
+        "wheel_mae_code": 0.0
+      },
+      "interventions": {
+        "reflection": {
+          "changed_pixels": 3278,
+          "changed_outside_domain": 0,
+          "max_code_delta": 2,
+          "domain_mae_code": 0.48386842933585145,
+          "domain_pixels": 4236
+        },
+        "transmission": {
+          "changed_pixels": 4117,
+          "changed_outside_domain": 0,
+          "max_code_delta": 19,
+          "domain_mae_code": 3.3983317595215614,
+          "domain_pixels": 4236
+        },
+        "paint": {
+          "changed_pixels": 7278,
+          "changed_outside_domain": 0,
+          "max_code_delta": 8,
+          "domain_mae_code": 1.1793324865932826,
+          "domain_pixels": 9448
+        }
+      },
+      "negatives": {
+        "rotate-reflection": {
+          "changed_pixels": 249,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 0.02077431539187913,
+          "domain_pixels": 4236
+        },
+        "wrong-seat": {
+          "changed_pixels": 1,
+          "changed_outside_domain": 0,
+          "max_code_delta": 1,
+          "domain_mae_code": 7.869058860560277e-05,
+          "domain_pixels": 4236
+        }
+      },
+      "baseline_sha256": "3a6bd92d1a560c4b65e84014dbb7ac84a058bb29458d205191cd2d554db465d8",
+      "outputs": {
+        "final": "dc7a53ffef90038f2b6f3b22a3362cafad408b7c07cdc62f7f1741b351a335b0",
+        "off-reflection": "79f1af686c3470f4da200c21d8e4793aba8bc01164f815dc7905a73ca710726e",
+        "off-transmission": "cd46a932825cf958bfaa6f168cd040267b344f817ed33e0e2b26822c4c219682",
+        "off-paint": "bfb85f8efe41701d44cc89413db01b946cc30eadff7288878a60ff529eb5b2f7",
+        "rotate-reflection": "5543928a5a1a1d6af786336b8c83df1a4bbbb9c2bd906b3839dab77f39d5f4ab",
+        "wrong-seat": "b49beb8914223aa87e5b22986e3a57b023c374b3275d7d93b6adb1db435eb8fa"
+      }
+    }
+  ],
+  "elapsed_s": 2.2836784169776365
+}

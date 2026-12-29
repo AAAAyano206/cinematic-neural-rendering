@@ -1,0 +1,128 @@
+[
+ {
+  "frame": 276,
+  "track": 165,
+  "refraction_correlation": 0.9976114870601123,
+  "reflection_correlation": -0.4467576707098701,
+  "std": 41.17150314445038
+ },
+ {
+  "frame": 280,
+  "track": 165,
+  "refraction_correlation": 0.9978093846728784,
+  "reflection_correlation": -0.34227521224392843,
+  "std": 41.92208148146785
+ },
+ {
+  "frame": 284,
+  "track": 165,
+  "refraction_correlation": 0.9975628953515202,
+  "reflection_correlation": -0.19486524023979324,
+  "std": 43.24544687950625
+ },
+ {
+  "frame": 288,
+  "track": 68,
+  "refraction_correlation": 0.9919497707046308,
+  "reflection_correlation": 0.052498571875756246,
+  "std": 33.524043548547
+ },
+ {
+  "frame": 288,
+  "track": 165,
+  "refraction_correlation": 0.9979091889590868,
+  "reflection_correlation": -0.08174293945601124,
+  "std": 43.988268135032776
+ },
+ {
+  "frame": 292,
+  "track": 68,
+  "refraction_correlation": 0.9896668954914734,
+  "reflection_correlation": -0.04628121469984894,
+  "std": 33.77144993849386
+ },
+ {
+  "frame": 292,
+  "track": 165,
+  "refraction_correlation": 0.9967420871676288,
+  "reflection_correlation": 0.09245164204932302,
+  "std": 47.3137005536544
+ },
+ {
+  "frame": 328,
+  "track": 28,
+  "refraction_correlation": 0.9976968249555281,
+  "reflection_correlation": -0.4874360677457164,
+  "std": 34.260280528978825
+ },
+ {
+  "frame": 332,
+  "track": 28,
+  "refraction_correlation": 0.9939603365674657,
+  "reflection_correlation": 0.5034880834400884,
+  "std": 26.607697234183078
+ },
+ {
+  "frame": 332,
+  "track": 278,
+  "refraction_correlation": 0.9941520150048037,
+  "reflection_correlation": 0.16654980718400988,
+  "std": 25.526342693684974
+ },
+ {
+  "frame": 336,
+  "track": 28,
+  "refraction_correlation": 0.9982515360689395,
+  "reflection_correlation": 0.47484168488412354,
+  "std": 34.42448686395209
+ },
+ {
+  "frame": 336,
+  "track": 278,
+  "refraction_correlation": 0.9957185454020322,
+  "reflection_correlation": 0.42734647481007226,
+  "std": 26.570826565322612
+ },
+ {
+  "frame": 340,
+  "track": 15,
+  "refraction_correlation": 0.9957388635862104,
+  "reflection_correlation": 0.09738837392629746,
+  "std": 28.202665681042273
+ },
+ {
+  "frame": 340,
+  "track": 28,
+  "refraction_correlation": 0.9971141845399927,
+  "reflection_correlation": 0.4490936674635747,
+  "std": 36.5212418531814
+ },
+ {
+  "frame": 340,
+  "track": 278,
+  "refraction_correlation": 0.9967562815786994,
+  "reflection_correlation": 0.5408356384367388,
+  "std": 30.49637390152545
+ },
+ {
+  "frame": 344,
+  "track": 15,
+  "refraction_correlation": 0.9957083035945796,
+  "reflection_correlation": -0.12628220322300576,
+  "std": 28.562433121947425
+ },
+ {
+  "frame": 344,
+  "track": 28,
+  "refraction_correlation": 0.9959298028988316,
+  "reflection_correlation": -0.14694874427661317,
+  "std": 34.78400157325768
+ },
+ {
+  "frame": 344,
+  "track": 278,
+  "refraction_correlation": 0.9963780661323111,
+  "reflection_correlation": 0.5731823067514512,
+  "std": 33.245702113945406
+ }
+]
