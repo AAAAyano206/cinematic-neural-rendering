@@ -1,0 +1,146 @@
+{
+  "status": "passed",
+  "source": "procedural perspective projection with deterministic sensor noise",
+  "versions": {
+    "python": "3.11.15",
+    "opencv": "5.1.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.1"
+  },
+  "seed": 910314,
+  "image_wh": [
+    320,
+    240
+  ],
+  "camera_to_world": [
+    [
+      0.41945514627690883,
+      0.16216055208303853,
+      -0.8931748628403854,
+      1.45
+    ],
+    [
+      0.0,
+      -0.9839154163725673,
+      -0.17863497256807706,
+      0.29
+    ],
+    [
+      -0.9077760628380862,
+      0.07492935854871435,
+      -0.41270838489866085,
+      0.67
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "intrinsics": [
+    [
+      360.0,
+      0.0,
+      160.0
+    ],
+    [
+      0.0,
+      360.0,
+      120.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rim_radius_m": 0.239,
+  "initial_hub_px": [
+    160.0,
+    120.0
+  ],
+  "true_hub_px": [
+    183.5,
+    104.5
+  ],
+  "injected_translation_px": [
+    23.5,
+    -15.5
+  ],
+  "center_tolerance_px": 2.0,
+  "scale_tolerance": 0.05,
+  "gate_minimums_exclusive": {
+    "axis_ratio": 0.47,
+    "visible_frac": 0.82,
+    "supported_frac": 0.46,
+    "mode_margin": 0.016
+  },
+  "intact": {
+    "rim_gray_level": 108,
+    "accepted": true,
+    "failed_gates": [],
+    "predicted_hub_px": [
+      181.8409897228895,
+      103.82680170970744
+    ],
+    "center_error_px": 1.7903941011998095,
+    "radius_px": 53.582935531667836,
+    "axis_ratio": 0.8961181223042508,
+    "score": 0.8124532036049747,
+    "mode_margin": 0.5332706409198205,
+    "visible_frac": 1.0,
+    "supported_frac": 1.0,
+    "scale": 0.9810332542775432,
+    "translation_px": [
+      21.840989722889507,
+      -16.173198290292568
+    ]
+  },
+  "occluded": {
+    "rim_gray_level": 108,
+    "occlusion_starts_at_column": 184,
+    "accepted": false,
+    "failed_gates": [
+      "visible_frac"
+    ],
+    "predicted_hub_px": [
+      180.07399971681906,
+      104.36482062267851
+    ],
+    "center_error_px": 3.4286661261209015,
+    "radius_px": 53.582935531667836,
+    "axis_ratio": 0.8961181223042508,
+    "score": 0.5831174411053802,
+    "mode_margin": 0.26643372910121876,
+    "visible_frac": 0.51875,
+    "supported_frac": 0.7345132743362832,
+    "scale": 0.948966744387541,
+    "translation_px": [
+      20.07399971681905,
+      -15.635179377321496
+    ]
+  },
+  "high_contrast_diagnostic": {
+    "rim_gray_level": 207,
+    "within_center_tolerance": false,
+    "accepted": true,
+    "failed_gates": [],
+    "predicted_hub_px": [
+      180.2359197643994,
+      104.53156990087335
+    ],
+    "center_error_px": 3.264232902701588,
+    "radius_px": 53.582935531667836,
+    "axis_ratio": 0.8961181223042508,
+    "score": 0.9938051126081948,
+    "mode_margin": 0.6051680588090669,
+    "visible_frac": 1.0,
+    "supported_frac": 1.0,
+    "scale": 1.011033255167487,
+    "translation_px": [
+      20.23591976439939,
+      -15.468430099126653
+    ]
+  }
+}
