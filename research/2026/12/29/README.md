@@ -23,3 +23,5 @@
 [四秒轮端与顶载 · Field](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　轮端与顶载的相机投影按同一时轴回查。右前轮位移不能解释其他轮位接触。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/scan-1.jpg)。P1 退回，跨模板待验证。
 
 [四秒轮端与顶载 · Load](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　原生低机位同轨迹重放，逐帧投影检查。末步传输后仍看不清顶框残余。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/blind3.md)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Pressure](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　固定机位对齐 120 Hz 控制源与 24 fps 两个摄影版本。投影不能代替生成表面的受力观测。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/frame-touch.jpg)。P1 退回，跨模板待验证。
