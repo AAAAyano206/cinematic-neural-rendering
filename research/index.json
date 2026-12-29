@@ -45,6 +45,13 @@
       "limitation": "Full 与 Street 的轮组、底盘更易辨，Sparse 把短墩画成长带。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/h3/normal.mp4",
       "release": false
+    },
+    "reframe_timing": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe",
+      "experiment": "参考片按时长配对，增加有因果约束的接触局部生成信号",
+      "limitation": "局部可见擦火，顶盖轮廓仍藏在水雾中。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/review/roof-1.jpg",
+      "release": false
     }
   }
 ]
