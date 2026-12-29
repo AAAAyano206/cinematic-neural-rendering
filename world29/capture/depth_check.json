@@ -1,0 +1,26 @@
+{
+  "00084": {
+    "pixels": 15159,
+    "median_mesh_to_depth_ratio": 0.976638318492967,
+    "median_abs_error_m": 0.05071173286438002,
+    "p90_abs_error_m": 0.07454660224914544
+  },
+  "00227": {
+    "pixels": 13242,
+    "median_mesh_to_depth_ratio": 0.9891796576829085,
+    "median_abs_error_m": 0.03383897972106942,
+    "p90_abs_error_m": 0.10906720371246363
+  },
+  "00395": {
+    "pixels": 16271,
+    "median_mesh_to_depth_ratio": 0.9758039141877396,
+    "median_abs_error_m": 0.07033252906799303,
+    "p90_abs_error_m": 0.1684408435821534
+  },
+  "00944": {
+    "pixels": 10220,
+    "median_mesh_to_depth_ratio": 0.9840508216540401,
+    "median_abs_error_m": 0.04798990631103517,
+    "p90_abs_error_m": 0.06242527866363537
+  }
+}

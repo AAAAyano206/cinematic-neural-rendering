@@ -1,0 +1,24 @@
+{
+  "status": 200,
+  "archive_bytes": 101668187,
+  "archive_sha256": "17e72123454197900f89780cbad3977f2e3b3d417b0bce37aa59df1c1ce28688",
+  "stl_bytes": 132151084,
+  "triangles": 2643020,
+  "bounds_min": [
+    -1399.8023681640625,
+    -1529.9356689453125,
+    -1552.4630126953125
+  ],
+  "bounds_max": [
+    1440.9818115234375,
+    1511.8509521484375,
+    7.547530174255371
+  ],
+  "bounds_span": [
+    2840.7841796875,
+    3041.78662109375,
+    1560.010498046875
+  ],
+  "license_sha256": "4211d679dceb5d5e7d11541db839c2cbafcd7a5fa746c903da36b30c369178cc",
+  "length_unit": "STL has no formal unit field"
+}

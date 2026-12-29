@@ -1,0 +1,499 @@
+{
+  "2024_04_26_10_32_20": {
+    "status": "conditional_front_barrier_and_mesh_gaps",
+    "official_zip": "https://drive.google.com/file/d/157R_hLNlVGM36DPizqbjCNjA2yvnDjQZ/view",
+    "manually_reviewed_ring": [
+      {
+        "frame": "frame_00374",
+        "azimuth": 0.395,
+        "radius": 3.982,
+        "elevation": 17.208,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00392",
+        "azimuth": 19.824,
+        "radius": 3.758,
+        "elevation": 18.104,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00740",
+        "azimuth": 46.913,
+        "radius": 3.865,
+        "elevation": 17.246,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00446",
+        "azimuth": 67.581,
+        "radius": 4.097,
+        "elevation": 16.076,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00469",
+        "azimuth": 89.02,
+        "radius": 3.767,
+        "elevation": 16.914,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00813",
+        "azimuth": 114.061,
+        "radius": 3.858,
+        "elevation": 15.812,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00509",
+        "azimuth": 135.542,
+        "radius": 3.91,
+        "elevation": 14.971,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00850",
+        "azimuth": 159.621,
+        "radius": 3.951,
+        "elevation": 14.893,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00540",
+        "azimuth": 177.366,
+        "radius": 3.924,
+        "elevation": 14.583,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00558",
+        "azimuth": 202.185,
+        "radius": 3.866,
+        "elevation": 15.538,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00575",
+        "azimuth": 224.187,
+        "radius": 3.965,
+        "elevation": 15.182,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00593",
+        "azimuth": 247.054,
+        "radius": 4.299,
+        "elevation": 14.151,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00289",
+        "azimuth": 271.543,
+        "radius": 4.338,
+        "elevation": 14.304,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00951",
+        "azimuth": 291.125,
+        "radius": 4.358,
+        "elevation": 14.304,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00332",
+        "azimuth": 315.367,
+        "radius": 3.942,
+        "elevation": 16.62,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00356",
+        "azimuth": 340.415,
+        "radius": 3.847,
+        "elevation": 17.323,
+        "eligible": true
+      }
+    ],
+    "replaced": [],
+    "angular_gap_deg": 27.09,
+    "remaining_indexed_pair_compressed_bytes": 185156431,
+    "full_indexed_pair_compressed_bytes": 213155975
+  },
+  "2024_07_05_16_16_38": {
+    "status": "pass_after_alternates",
+    "official_zip": "https://drive.google.com/file/d/1nsYDY9hdat9LA4rHR0yQUFVfxNUfdChN/view",
+    "manually_reviewed_ring": [
+      {
+        "frame": "frame_00797",
+        "azimuth": 0.477,
+        "radius": 5.037,
+        "elevation": 13.94,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00409",
+        "azimuth": 22.919,
+        "radius": 5.091,
+        "elevation": 12.429,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00399",
+        "azimuth": 32.974,
+        "radius": 4.9,
+        "elevation": 12.792,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00377",
+        "azimuth": 53.854,
+        "radius": 4.59,
+        "elevation": 13.272,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00341",
+        "azimuth": 94.915,
+        "radius": 4.168,
+        "elevation": 14.027,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00314",
+        "azimuth": 123.397,
+        "radius": 4.2,
+        "elevation": 13.512,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00678",
+        "azimuth": 140.679,
+        "radius": 4.116,
+        "elevation": 14.777,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00277",
+        "azimuth": 158.283,
+        "radius": 5.056,
+        "elevation": 10.708,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00629",
+        "azimuth": 179.533,
+        "radius": 4.917,
+        "elevation": 11.55,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00956",
+        "azimuth": 202.205,
+        "radius": 4.993,
+        "elevation": 14.325,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00192",
+        "azimuth": 227.495,
+        "radius": 4.607,
+        "elevation": 13.703,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00170",
+        "azimuth": 248.168,
+        "radius": 4.009,
+        "elevation": 15.662,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00149",
+        "azimuth": 270.53,
+        "radius": 3.689,
+        "elevation": 17.332,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00128",
+        "azimuth": 292.262,
+        "radius": 3.822,
+        "elevation": 17.263,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00106",
+        "azimuth": 311.923,
+        "radius": 3.799,
+        "elevation": 17.046,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00462",
+        "azimuth": 338.6,
+        "radius": 4.86,
+        "elevation": 13.635,
+        "eligible": true
+      }
+    ],
+    "replaced": [
+      "frame_00744",
+      "frame_01074",
+      "frame_00715",
+      "frame_00694"
+    ],
+    "angular_gap_deg": 41.06,
+    "remaining_indexed_pair_compressed_bytes": 226920653,
+    "full_indexed_pair_compressed_bytes": 257637737
+  },
+  "2024_07_05_16_24_36": {
+    "status": "pass",
+    "official_zip": "https://drive.google.com/file/d/1nsYDY9hdat9LA4rHR0yQUFVfxNUfdChN/view",
+    "manually_reviewed_ring": [
+      {
+        "frame": "frame_00944",
+        "azimuth": 0.99,
+        "radius": 5.715,
+        "elevation": 11.556,
+        "eligible": true
+      },
+      {
+        "frame": "frame_01304",
+        "azimuth": 22.96,
+        "radius": 5.009,
+        "elevation": 13.033,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00473",
+        "azimuth": 42.637,
+        "radius": 5.365,
+        "elevation": 9.911,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00865",
+        "azimuth": 65.043,
+        "radius": 5.272,
+        "elevation": 10.238,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00421",
+        "azimuth": 86.435,
+        "radius": 5.121,
+        "elevation": 10.207,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00395",
+        "azimuth": 105.774,
+        "radius": 5.152,
+        "elevation": 10.2,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00787",
+        "azimuth": 135.486,
+        "radius": 4.998,
+        "elevation": 12.38,
+        "eligible": true
+      },
+      {
+        "frame": "frame_01176",
+        "azimuth": 156.502,
+        "radius": 5.082,
+        "elevation": 14.179,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00729",
+        "azimuth": 180.358,
+        "radius": 5.031,
+        "elevation": 13.871,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00705",
+        "azimuth": 200.934,
+        "radius": 5.082,
+        "elevation": 14.243,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00227",
+        "azimuth": 227.197,
+        "radius": 5.405,
+        "elevation": 12.866,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00202",
+        "azimuth": 247.744,
+        "radius": 5.173,
+        "elevation": 13.188,
+        "eligible": true
+      },
+      {
+        "frame": "frame_01046",
+        "azimuth": 267.725,
+        "radius": 5.017,
+        "elevation": 13.139,
+        "eligible": true
+      },
+      {
+        "frame": "frame_01021",
+        "azimuth": 293.326,
+        "radius": 4.856,
+        "elevation": 13.788,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00996",
+        "azimuth": 318.366,
+        "radius": 4.934,
+        "elevation": 13.571,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00084",
+        "azimuth": 339.119,
+        "radius": 4.502,
+        "elevation": 12.405,
+        "eligible": true
+      }
+    ],
+    "replaced": [],
+    "angular_gap_deg": 29.71,
+    "remaining_indexed_pair_compressed_bytes": 207416604,
+    "full_indexed_pair_compressed_bytes": 232997469
+  },
+  "2024_07_05_16_40_36": {
+    "status": "pass_after_alternates",
+    "official_zip": "https://drive.google.com/file/d/1nsYDY9hdat9LA4rHR0yQUFVfxNUfdChN/view",
+    "manually_reviewed_ring": [
+      {
+        "frame": "frame_01435",
+        "azimuth": 3.847,
+        "radius": 5.393,
+        "elevation": 15.334,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00501",
+        "azimuth": 23.057,
+        "radius": 4.841,
+        "elevation": 16.297,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00935",
+        "azimuth": 46.431,
+        "radius": 4.084,
+        "elevation": 18.772,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00446",
+        "azimuth": 68.744,
+        "radius": 4.218,
+        "elevation": 17.124,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00422",
+        "azimuth": 89.612,
+        "radius": 4.748,
+        "elevation": 15.166,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00367",
+        "azimuth": 130.283,
+        "radius": 4.745,
+        "elevation": 15.379,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00338",
+        "azimuth": 157.773,
+        "radius": 5.09,
+        "elevation": 14.385,
+        "eligible": true
+      },
+      {
+        "frame": "frame_01244",
+        "azimuth": 175.403,
+        "radius": 5.171,
+        "elevation": 15.334,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00253",
+        "azimuth": 206.744,
+        "radius": 5.92,
+        "elevation": 11.385,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00714",
+        "azimuth": 229.41,
+        "radius": 5.553,
+        "elevation": 12.807,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00684",
+        "azimuth": 251.035,
+        "radius": 5.122,
+        "elevation": 14.339,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00168",
+        "azimuth": 268.889,
+        "radius": 4.736,
+        "elevation": 14.647,
+        "eligible": true
+      },
+      {
+        "frame": "frame_01110",
+        "azimuth": 285.028,
+        "radius": 4.264,
+        "elevation": 19.67,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00133",
+        "azimuth": 296.822,
+        "radius": 4.344,
+        "elevation": 16.157,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00103",
+        "azimuth": 314.507,
+        "radius": 4.915,
+        "elevation": 14.56,
+        "eligible": true
+      },
+      {
+        "frame": "frame_00579",
+        "azimuth": 338.072,
+        "radius": 4.69,
+        "elevation": 16.223,
+        "eligible": true
+      }
+    ],
+    "replaced": [
+      "frame_00391",
+      "frame_01290",
+      "frame_00634"
+    ],
+    "angular_gap_deg": 40.67,
+    "remaining_indexed_pair_compressed_bytes": 281715922,
+    "full_indexed_pair_compressed_bytes": 315347508
+  }
+}
