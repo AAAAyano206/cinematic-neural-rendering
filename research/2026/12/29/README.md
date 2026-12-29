@@ -7,3 +7,5 @@
 ![检视帧](eight.jpg)
 
 [同源胎面镜头](../../../../gpu/tire_shot.py) · [运行环境、轨迹与对照](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-tire)。沿用原 GPU 工位依赖并将车辆动力学包置于脚本目录的上一级。依赖现有授权资产。
+
+[四秒悬架实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-suspension) · 按变形后世界坐标投影接触阴影和方向性玻璃调光。同状态三组材质对照，仍见采集环境、悬浮感和底盘简化。未训练新权重，几何法线仅为估计。

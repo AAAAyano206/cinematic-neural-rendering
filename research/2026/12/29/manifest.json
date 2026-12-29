@@ -18,5 +18,11 @@
   "media": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot/open",
   "film_sha256": "9d7366f5405485a36dc77051bd2bbce6ff15eff8063a32f1f443bf12c9650cd4",
   "stage": "P1",
-  "passed": false
+  "passed": false,
+  "suspension": {
+    "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-suspension",
+    "experiment": "按变形后世界坐标投影接触阴影和方向性玻璃调光",
+    "limitation": "同状态三组材质对照，仍见采集环境、悬浮感和底盘简化。未训练新权重，几何法线仅为估计。",
+    "release": false
+  }
 }
