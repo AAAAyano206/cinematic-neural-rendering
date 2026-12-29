@@ -52,7 +52,7 @@ def run(key,mode,clean=0,stress=0):
     select=t.as_tensor(labels==1,device=D)
     wid=index[select]
     piv=X(HUB)[wid]
-    def tire_surface(v,mat,center):
+    def tire_surface(v,mat,center,piv):
         if not flex:return v
         n=X(mat[:,1])
         diff=v-(piv@X(mat.T)+X(center))
@@ -75,7 +75,7 @@ def run(key,mode,clean=0,stress=0):
     if target!='open':
         widths=t.cat([widths,X(np.repeat(np.r_[np.full(len(fixed),.0112),np.full(4*len(inner),.009),np.full(4*len(profile),.014)][:,None],3,axis=1))])
         opacity=t.cat([opacity,X(np.full(N,.985))])
-    def body(row,view):
+    def body(row,view,mount):
         M=road._rotation(*row[3:6]);center=np.array([row[0],row[1],.56+row[2]])
         R=M@to_car;L=np.eye(4);L[:3,:3]=R;L[:3,3]=center-R@origin
         rgb=net(model,X(view@L))[use]
@@ -92,22 +92,32 @@ def run(key,mode,clean=0,stress=0):
         q=mul(quat(M),mul(axis,mul(quat(to_car),s['q'])))
         if target!='open':
             # Avoid rotating outer arch points outside the finite wheel.
+            mounted=HUB+mount
             outer=pos[select]
             rel=outer-piv
             radius=t.linalg.vector_norm(rel[:,[0,2]],dim=1)
             rel[:,[0,2]]*=t.minimum(.319/radius.clamp(min=.001),t.ones_like(radius))[:,None]
             rel[:,1]=rel[:,1].clamp(-.106,.106)
-            pos[select]=rel+piv
+            pos[select]=rel+X(mounted)[wid]
             pos=t.cat([pos,base])@X(M.T)+X(center)
-            pos[:len(pts)][select]=tire_surface(pos[:len(pts)][select],M,center)
-            wall=rubber(local_inner@M.T+center,(HUB@M.T+center)[:,None],M[:,1],flex)
-            pos=t.cat([pos,X(wall.reshape(-1,3)),X(tread_world(row,flex).reshape(-1,3))])
+            pos[:len(pts)][select]=tire_surface(pos[:len(pts)][select],M,center,X(mounted)[wid])
+            wall=rubber((local_inner+mount[:,None])@M.T+center,(mounted@M.T+center)[:,None],M[:,1],flex)
+            pos=t.cat([pos,X(wall.reshape(-1,3)),X(tread_world(row,flex,mount).reshape(-1,3))])
             q=t.cat([q,quat(M).expand(N,4)])
-            rgb=t.cat([rgb,extra/255])
+            # Rotate the material pattern through the periodic tread coordinates.
+            shade=extra.clone()
+            a=t.atan2(X(profile[:,2]),X(profile[:,0]))[None,:]+X(row[6:10])[:,None]
+            tread=((t.cos(39*a)>.8)*-5.+1.7*t.cos(11*a)).reshape(-1,1)
+            shade[-len(tread):]+=tread
+            rgb=t.cat([rgb,shade/255])
         return pos,q,rgb
     widths=t.cat([widths.repeat(2,1),X(np.full((len(block),3),.007))])
     opacity=t.cat([opacity.repeat(2),X(np.full(len(block),.985))])
-    z=np.load(sys.argv[2])[mode]
+    pack=np.load(sys.argv[2])
+    z=pack[mode]
+    mounts=pack.get('mounts',np.zeros((480,4,3)))
+    if np.max(np.abs(pack.get('block',0)))>1.e-7 or abs(float(pack.get('angle',.7926187471506534))-.7926187471506534)>1.e-7:
+        raise ValueError("off-axis obstacle probes are for CPU sensitivity only")
     if target in ('edge','split'):
         z=np.load('edge.npz')['teacher' if target=='edge' else 'split'][2]
     dest=Path('out')/target;dest.mkdir(exist_ok=True)
@@ -122,6 +132,23 @@ def run(key,mode,clean=0,stress=0):
             focus=z[i,:2] + [0., .20]
             cam.eye[:2]=focus+[6.45-4.9*u,-9.4-.55*u]
             cam.center_x=float(focus[0])
+        if '--wheel' in sys.argv or '--arc' in sys.argv:
+            # Independently calculated camera on the same continuous trajectory.
+            u=np.clip((i-130)/183,0.,1.);u=u*u*(3-2*u)
+            center=z[i,:3].astype(float)+[0,0,.57]
+            if '--wheel' in sys.argv:
+                center+=road._rotation(*z[i,3:6])@np.array([1.15*(1-u),-.65*(1-u),-.15*(1-u)])
+                eye=np.array([2.5-2.3*u,-4.8-1.6*u,1.1+.7*u])
+                cam.focal=750.
+            else:
+                center[1]+=.65*(1-u)
+                eye=np.array([-6.+8*u,-8.-1.3*u,5.3-3.6*u])
+                cam.focal=740.
+            cam.eye=center+eye
+            aim=-eye/np.linalg.norm(eye)
+            right=np.cross(aim,[0.,0.,1.]);right/=np.linalg.norm(right)
+            cam.basis=np.stack([right,np.cross(right,aim),aim])
+            cam.center_x=float(center[0])
         V[:3,:3]=np.diag([1,-1,1])@cam.basis;V[:3,3]=-V[:3,:3]@cam.eye
         intr=np.array([[cam.focal*2,0,768],[0,cam.focal*2,cam.screen_y*2],[0,0,1.]])
         K=X(intr)
@@ -134,7 +161,7 @@ def run(key,mode,clean=0,stress=0):
 
             b=cv.resize(b,(1536,864))
         else:b=plate(tex,cam,V,intr,row)
-        xyz,q,rgb=[t.cat(v).contiguous() for v in zip(body(row,V),body(row[10:20],V))]
+        xyz,q,rgb=[t.cat(v).contiguous() for v in zip(body(row,V,mounts[i]),body(row[10:20],V,np.zeros((4,3))))]
         xyz=t.cat([xyz,block[:,:3]])
         q=t.cat([q,X([1,0,0,0]).expand(len(block),4)])
         rgb=t.cat([rgb,block[:,3:]/255])

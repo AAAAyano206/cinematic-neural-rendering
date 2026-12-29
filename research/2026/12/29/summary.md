@@ -4,3 +4,4 @@
 
 [控制与结果](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot) · [CPU 联调](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。原始素材与底层运行条件见主仓。审片属于代理判断。跨模板待验证。
 第一批将显式接触环、扫描轮面与底盘合入同一深度排序，独立审查六组全退回。
+第二批将逐轮轮毂位移接入三维胎面、内壁和扫描轮面，增加同状态近景和斜后机位。
