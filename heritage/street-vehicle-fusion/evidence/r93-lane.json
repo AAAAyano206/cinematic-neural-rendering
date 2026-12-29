@@ -1,0 +1,676 @@
+{
+  "source_sha256": "143a6fc21100b0dc40297c795dc4c32d2ede85344c137302d409cecd86d32f17",
+  "source_size": [
+    1182,
+    1330
+  ],
+  "street": "lane",
+  "same_view_only": true,
+  "max_depth_difference_m": 0.08,
+  "splat_depth_tolerance_m": 0.12,
+  "point_count": 1334754,
+  "strength": 1.0,
+  "opencv": "4.11.0",
+  "views": [
+    {
+      "point_and_source_support_pixels": 16811,
+      "weighted_transfer_pixels": 9971,
+      "transferred_glass_pixels": 4355,
+      "box_outside_pixels": 450894,
+      "box_outside_changed_pixels": 0,
+      "outside_vehicle_changed_pixels": 0,
+      "protected_wheel_changed_pixels": 0,
+      "protected_lamp_changed_pixels": 0,
+      "changed_pixels": 9803,
+      "baseline_body_dark_code_p05": 7.578800201416016,
+      "output_body_dark_code_p05": 7.673059940338132,
+      "baseline_body_bright_code_p95": 96.94499969482422,
+      "output_body_bright_code_p95": 88.40666122436525,
+      "paint_shadow_gain_ev": 0.3712154476252155,
+      "paint_reflection_gain_ev": -0.04158011734437545,
+      "road_y_linear": 0.03700705245137215,
+      "view": 1,
+      "angle_deg": 0,
+      "registration": {
+        "version": 1,
+        "ok": true,
+        "method": "similarity_ecc",
+        "fallback": null,
+        "scale": 1.0205317635782647,
+        "rotation_deg": 0.029650508778477244,
+        "translation": [
+          -4.792348757872304,
+          -9.821697363807791
+        ],
+        "center_shift": [
+          0.49689873562658704,
+          0.20687452086002622
+        ],
+        "box": [
+          176,
+          405,
+          364,
+          558
+        ],
+        "coarse_shift": [
+          0.0,
+          0.0
+        ],
+        "coarse_peak_ncc": 0.8410042524337769,
+        "corr_before": 0.8410041437899314,
+        "corr_after": 0.8625315907580806,
+        "corr_gain": 0.021527446968149233,
+        "mae_before": 13.841543072658823,
+        "mae_after": 13.08443923001639,
+        "edge_support_before": 0.7422598258611419,
+        "edge_support_after": 0.7327772936312761,
+        "ecc_rho": 0.8805887695416292,
+        "ecc_iterations": 68,
+        "ecc_converged": true,
+        "candidates": [
+          {
+            "method": "identity",
+            "corr": 0.8410041437899314,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "template_translation",
+            "corr": 0.8410041437899314,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "similarity_ecc",
+            "corr": 0.8625315907580806,
+            "scale": 1.0205317635782647,
+            "rotation_deg": 0.029650508778477244,
+            "center_shift": [
+              0.49689873562658704,
+              0.20687452086002622
+            ],
+            "plausible": true
+          }
+        ],
+        "flow_tracks": 77,
+        "flow_inliers": 33,
+        "flow_inlier_ratio": 0.42857142857142855,
+        "flow_median_residual_px": 1.9813748394314599,
+        "flow_refit": {
+          "scale": 1.0111372725955305,
+          "rotation_deg": 0.25521211410213857,
+          "center_shift": [
+            0.2762513058248146,
+            0.34770974762972173
+          ],
+          "inliers": 34
+        }
+      },
+      "input_sha256": "cf9ce5a1d631725e2bc5ef0a3e21b968edfc92610b268b1d462e06c65de02fe2",
+      "output_sha256": "981445fe05c956849d152d5291173389a0b1f1cd4ca15084a5e2742ca730f82c",
+      "plate_sha256": "301cdb9909ea645cbd320a838d0f75ff415b9d946dcb61256c21d61ff22302a8"
+    },
+    {
+      "point_and_source_support_pixels": 23596,
+      "weighted_transfer_pixels": 16305,
+      "transferred_glass_pixels": 5099,
+      "box_outside_pixels": 426716,
+      "box_outside_changed_pixels": 0,
+      "outside_vehicle_changed_pixels": 0,
+      "protected_wheel_changed_pixels": 0,
+      "protected_lamp_changed_pixels": 0,
+      "changed_pixels": 16285,
+      "baseline_body_dark_code_p05": 13.796599388122559,
+      "output_body_dark_code_p05": 14.28480052947998,
+      "baseline_body_bright_code_p95": 107.9530029296875,
+      "output_body_bright_code_p95": 98.23239593505859,
+      "paint_shadow_gain_ev": 0.4924042470439681,
+      "paint_reflection_gain_ev": 0.000709162463476035,
+      "road_y_linear": 0.02928834594786167,
+      "view": 2,
+      "angle_deg": 45,
+      "registration": {
+        "version": 1,
+        "ok": true,
+        "method": "similarity_ecc",
+        "fallback": null,
+        "scale": 1.0065482520915991,
+        "rotation_deg": -0.14209809907926682,
+        "translation": [
+          -0.04221198781907351,
+          -1.3440226819655217
+        ],
+        "center_shift": [
+          2.7525666269124542,
+          1.17748514641238
+        ],
+        "box": [
+          72,
+          402,
+          417,
+          555
+        ],
+        "coarse_shift": [
+          3.0,
+          1.0
+        ],
+        "coarse_peak_ncc": 0.847945511341095,
+        "corr_before": 0.7931487228291914,
+        "corr_after": 0.8575396385489578,
+        "corr_gain": 0.0643909157197664,
+        "mae_before": 13.813134869782793,
+        "mae_after": 11.893036921981933,
+        "edge_support_before": 0.7009051369967885,
+        "edge_support_after": 0.7386290852663799,
+        "ecc_rho": 0.8761056521806285,
+        "ecc_iterations": 38,
+        "ecc_converged": true,
+        "candidates": [
+          {
+            "method": "identity",
+            "corr": 0.7931487228291914,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "template_translation",
+            "corr": 0.8479455135460907,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              3.0,
+              1.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "similarity_ecc",
+            "corr": 0.8575396385489578,
+            "scale": 1.0065482520915991,
+            "rotation_deg": -0.14209809907926682,
+            "center_shift": [
+              2.7525666269124542,
+              1.17748514641238
+            ],
+            "plausible": true
+          }
+        ],
+        "flow_tracks": 85,
+        "flow_inliers": 55,
+        "flow_inlier_ratio": 0.6470588235294118,
+        "flow_median_residual_px": 1.2669825052989643,
+        "flow_refit": {
+          "scale": 1.0082588171521778,
+          "rotation_deg": -0.1825705192965635,
+          "center_shift": [
+            2.653427149262484,
+            1.3395697851401565
+          ],
+          "inliers": 55
+        }
+      },
+      "input_sha256": "fd3a6c6cbfdd2408b1b87c01c5f8d05c2f53bb43257e3c177db82651b9186ffe",
+      "output_sha256": "6e524f11ba0232a608a9f2db1b783f429114563ef915bd0360610ee8a9c948a2",
+      "plate_sha256": "746001ab72364a46becb6232b1b654834f6daf4d5503eeeb7bb1f919158a899a"
+    },
+    {
+      "point_and_source_support_pixels": 34618,
+      "weighted_transfer_pixels": 27146,
+      "transferred_glass_pixels": 4966,
+      "box_outside_pixels": 410135,
+      "box_outside_changed_pixels": 0,
+      "outside_vehicle_changed_pixels": 0,
+      "protected_wheel_changed_pixels": 0,
+      "protected_lamp_changed_pixels": 0,
+      "changed_pixels": 27113,
+      "baseline_body_dark_code_p05": 13.2298002243042,
+      "output_body_dark_code_p05": 12.284799575805664,
+      "baseline_body_bright_code_p95": 98.990728378296,
+      "output_body_bright_code_p95": 93.73499755859376,
+      "paint_shadow_gain_ev": 0.4480637007684716,
+      "paint_reflection_gain_ev": 0.13,
+      "road_y_linear": 0.02861805632710457,
+      "view": 3,
+      "angle_deg": 90,
+      "registration": {
+        "version": 1,
+        "ok": true,
+        "method": "similarity_ecc",
+        "fallback": null,
+        "scale": 1.0038265700142215,
+        "rotation_deg": -0.15982456817468021,
+        "translation": [
+          -3.2826971373231473,
+          -1.2314372528527682
+        ],
+        "center_shift": [
+          -0.948294572999373,
+          -0.1454843892507256
+        ],
+        "box": [
+          40,
+          398,
+          484,
+          554
+        ],
+        "coarse_shift": [
+          -1.0,
+          0.0
+        ],
+        "coarse_peak_ncc": 0.7957218885421753,
+        "corr_before": 0.7882351253641079,
+        "corr_after": 0.8083159792747417,
+        "corr_gain": 0.020080853910633856,
+        "mae_before": 13.920472108306711,
+        "mae_after": 13.376080200164424,
+        "edge_support_before": 0.7837300712673746,
+        "edge_support_after": 0.7631951234027359,
+        "ecc_rho": 0.8303530808341605,
+        "ecc_iterations": 36,
+        "ecc_converged": true,
+        "candidates": [
+          {
+            "method": "identity",
+            "corr": 0.7882351253641079,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "template_translation",
+            "corr": 0.7957219083723294,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              -1.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "similarity_ecc",
+            "corr": 0.8083159792747417,
+            "scale": 1.0038265700142215,
+            "rotation_deg": -0.15982456817468021,
+            "center_shift": [
+              -0.948294572999373,
+              -0.1454843892507256
+            ],
+            "plausible": true
+          }
+        ],
+        "flow_tracks": 79,
+        "flow_inliers": 58,
+        "flow_inlier_ratio": 0.7341772151898734,
+        "flow_median_residual_px": 1.059386163826846,
+        "flow_refit": {
+          "scale": 1.0048623190780832,
+          "rotation_deg": -0.19153176313814774,
+          "center_shift": [
+            -0.5000310304540108,
+            -0.06308750015790565
+          ],
+          "inliers": 54
+        }
+      },
+      "input_sha256": "80455fb9e050c83ddb8cdc720c467fe74846712de591fa2b508a1076be7ebc51",
+      "output_sha256": "f56b26ce6b7e7a4f601d5b9f81258c8300387bf59e6a5c3afec7dde2d34dc8da",
+      "plate_sha256": "3cca1256aceb664f67534ed2103cde596bdf18cea131eb768808b9c67a23026b"
+    },
+    {
+      "point_and_source_support_pixels": 10422,
+      "weighted_transfer_pixels": 6442,
+      "transferred_glass_pixels": 2564,
+      "box_outside_pixels": 450897,
+      "box_outside_changed_pixels": 0,
+      "outside_vehicle_changed_pixels": 0,
+      "protected_wheel_changed_pixels": 0,
+      "protected_lamp_changed_pixels": 0,
+      "changed_pixels": 6361,
+      "baseline_body_dark_code_p05": 12.791399955749512,
+      "output_body_dark_code_p05": 12.935800552368164,
+      "baseline_body_bright_code_p95": 109.66019439697266,
+      "output_body_bright_code_p95": 105.72779846191406,
+      "paint_shadow_gain_ev": 0.3114743315552618,
+      "paint_reflection_gain_ev": -0.05965992958722096,
+      "road_y_linear": 0.025993021205067635,
+      "view": 4,
+      "angle_deg": 135,
+      "registration": {
+        "version": 1,
+        "ok": true,
+        "method": "similarity_ecc",
+        "fallback": null,
+        "scale": 1.0169958189709598,
+        "rotation_deg": -0.09209186578823622,
+        "translation": [
+          -1.1121657023640543,
+          -7.4090958554519695
+        ],
+        "center_shift": [
+          4.393966792691515,
+          -0.2718810644573182
+        ],
+        "box": [
+          148,
+          393,
+          414,
+          501
+        ],
+        "coarse_shift": [
+          4.0,
+          -1.0
+        ],
+        "coarse_peak_ncc": 0.7848275899887085,
+        "corr_before": 0.7471204813836262,
+        "corr_after": 0.8137869059838759,
+        "corr_gain": 0.06666642460024974,
+        "mae_before": 16.286228252875635,
+        "mae_after": 14.31986755048413,
+        "edge_support_before": 0.749836552116308,
+        "edge_support_after": 0.7735620305945023,
+        "ecc_rho": 0.8413849449671104,
+        "ecc_iterations": 48,
+        "ecc_converged": true,
+        "candidates": [
+          {
+            "method": "identity",
+            "corr": 0.7471204813836262,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "template_translation",
+            "corr": 0.7848276432221656,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              4.0,
+              -1.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "similarity_ecc",
+            "corr": 0.8137869059838759,
+            "scale": 1.0169958189709598,
+            "rotation_deg": -0.09209186578823622,
+            "center_shift": [
+              4.393966792691515,
+              -0.2718810644573182
+            ],
+            "plausible": true
+          }
+        ],
+        "flow_tracks": 63,
+        "flow_inliers": 26,
+        "flow_inlier_ratio": 0.4126984126984127,
+        "flow_median_residual_px": 1.7697696469418043,
+        "flow_refit": {
+          "scale": 1.032182514392837,
+          "rotation_deg": -0.4212345614866835,
+          "center_shift": [
+            5.090990993454852,
+            0.5949088235644808
+          ],
+          "inliers": 35
+        }
+      },
+      "input_sha256": "2b51f4e707adeb2f1a748796b2eb5c51d57ae8f91f27f822aa49fecc70f13392",
+      "output_sha256": "8963519fec7733f6ca06a55b949e2e6e443c7f0086086f0db879456db3ceb303",
+      "plate_sha256": "7df6f6c480ca21f3b24cf7a03bd009f66f4cdd0e84e321595422df0996f2dfad"
+    },
+    {
+      "point_and_source_support_pixels": 16218,
+      "weighted_transfer_pixels": 6718,
+      "transferred_glass_pixels": 4780,
+      "box_outside_pixels": 451200,
+      "box_outside_changed_pixels": 0,
+      "outside_vehicle_changed_pixels": 0,
+      "protected_wheel_changed_pixels": 0,
+      "protected_lamp_changed_pixels": 0,
+      "changed_pixels": 6644,
+      "baseline_body_dark_code_p05": 11.061800003051758,
+      "output_body_dark_code_p05": 10.940840148925782,
+      "baseline_body_bright_code_p95": 125.22579956054688,
+      "output_body_bright_code_p95": 117.00036010742183,
+      "paint_shadow_gain_ev": 0.25309699057346086,
+      "paint_reflection_gain_ev": 0.043608962330743586,
+      "road_y_linear": 0.02292499504983425,
+      "view": 5,
+      "angle_deg": 180,
+      "registration": {
+        "version": 1,
+        "ok": true,
+        "method": "similarity_ecc",
+        "fallback": null,
+        "scale": 1.0115391997011076,
+        "rotation_deg": 0.25099488463637654,
+        "translation": [
+          -0.29267920712627166,
+          -6.151100405671515
+        ],
+        "center_shift": [
+          0.7234337412967875,
+          0.5182901071591459
+        ],
+        "box": [
+          175,
+          400,
+          366,
+          549
+        ],
+        "coarse_shift": [
+          1.0,
+          0.0
+        ],
+        "coarse_peak_ncc": 0.8395280241966248,
+        "corr_before": 0.8386310320857824,
+        "corr_after": 0.8482108458558597,
+        "corr_gain": 0.009579813770077328,
+        "mae_before": 17.654371967333876,
+        "mae_after": 17.216408846351552,
+        "edge_support_before": 0.7699814716915914,
+        "edge_support_after": 0.7349688079914716,
+        "ecc_rho": 0.8579228920496316,
+        "ecc_iterations": 45,
+        "ecc_converged": true,
+        "candidates": [
+          {
+            "method": "identity",
+            "corr": 0.8386310320857824,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "template_translation",
+            "corr": 0.839528023077195,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              1.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "similarity_ecc",
+            "corr": 0.8482108458558597,
+            "scale": 1.0115391997011076,
+            "rotation_deg": 0.25099488463637654,
+            "center_shift": [
+              0.7234337412967875,
+              0.5182901071591459
+            ],
+            "plausible": true
+          },
+          {
+            "method": "affine_projection",
+            "corr": 0.8466632521862498,
+            "scale": 1.0159359662651526,
+            "rotation_deg": 0.030787616056137793,
+            "center_shift": [
+              1.0399220186528737,
+              0.5043103559126507
+            ],
+            "plausible": true
+          }
+        ],
+        "flow_tracks": 29,
+        "flow_inliers": 14,
+        "flow_inlier_ratio": 0.4827586206896552,
+        "flow_median_residual_px": 2.5026985886703375,
+        "flow_refit": {
+          "scale": 1.0108159984507301,
+          "rotation_deg": 0.12229760583552172,
+          "center_shift": [
+            -0.045640525017461187,
+            0.5743022299347444
+          ],
+          "inliers": 11
+        }
+      },
+      "input_sha256": "ca2d55337bae896bfd563135e7d8c8f7a5c863ea38f01532fd783192238ab59c",
+      "output_sha256": "1db92ddd4b5126c0cf62fd47ea4235f53d8f4f3605d71cabed99759225dd54b4",
+      "plate_sha256": "a6f86ae26c30320243bee9144fb7492895888ed33753afe0f12362f58192ca6e"
+    },
+    {
+      "point_and_source_support_pixels": 37443,
+      "weighted_transfer_pixels": 28323,
+      "transferred_glass_pixels": 6328,
+      "box_outside_pixels": 413728,
+      "box_outside_changed_pixels": 0,
+      "outside_vehicle_changed_pixels": 0,
+      "protected_wheel_changed_pixels": 0,
+      "protected_lamp_changed_pixels": 0,
+      "changed_pixels": 28314,
+      "baseline_body_dark_code_p05": 17.569599151611328,
+      "output_body_dark_code_p05": 16.35700035095215,
+      "baseline_body_bright_code_p95": 109.15760040283203,
+      "output_body_bright_code_p95": 105.15760040283203,
+      "paint_shadow_gain_ev": 0.52,
+      "paint_reflection_gain_ev": 0.13,
+      "road_y_linear": 0.022113455459475517,
+      "view": 6,
+      "angle_deg": -90,
+      "registration": {
+        "version": 1,
+        "ok": true,
+        "method": "similarity_ecc",
+        "fallback": null,
+        "scale": 1.0018012429786523,
+        "rotation_deg": -0.23279415898658856,
+        "translation": [
+          0.39099342767755274,
+          1.31394955702533
+        ],
+        "center_shift": [
+          2.8472951800565056,
+          0.9840773099748503
+        ],
+        "box": [
+          73,
+          400,
+          508,
+          551
+        ],
+        "coarse_shift": [
+          3.0,
+          1.0
+        ],
+        "coarse_peak_ncc": 0.7169009447097778,
+        "corr_before": 0.6849603524292642,
+        "corr_after": 0.7259178301631406,
+        "corr_gain": 0.04095747773387637,
+        "mae_before": 17.535194966062626,
+        "mae_after": 16.708594022365716,
+        "edge_support_before": 0.7125851207593036,
+        "edge_support_after": 0.7069694550995314,
+        "ecc_rho": 0.7496754456559086,
+        "ecc_iterations": 62,
+        "ecc_converged": true,
+        "candidates": [
+          {
+            "method": "identity",
+            "corr": 0.6849603524292642,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              0.0,
+              0.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "template_translation",
+            "corr": 0.7169008670071455,
+            "scale": 1.0,
+            "rotation_deg": 0.0,
+            "center_shift": [
+              3.0,
+              1.0
+            ],
+            "plausible": true
+          },
+          {
+            "method": "similarity_ecc",
+            "corr": 0.7259178301631406,
+            "scale": 1.0018012429786523,
+            "rotation_deg": -0.23279415898658856,
+            "center_shift": [
+              2.8472951800565056,
+              0.9840773099748503
+            ],
+            "plausible": true
+          }
+        ],
+        "flow_tracks": 48,
+        "flow_inliers": 30,
+        "flow_inlier_ratio": 0.625,
+        "flow_median_residual_px": 1.3534253039585233,
+        "flow_refit": {
+          "scale": 1.0063636279914099,
+          "rotation_deg": -0.34902832870797273,
+          "center_shift": [
+            3.1046518898664885,
+            1.2326658565553998
+          ],
+          "inliers": 31
+        }
+      },
+      "input_sha256": "fc0f0507aace48d0f6f67c330b576d15dddfe19fa02f47dc20345493c2020da8",
+      "output_sha256": "752ed688bdc993da2d80c311e860c2ee50dee4054ed8920fcc309605f3a6aa5a",
+      "plate_sha256": "714d144b44d803fcb94c69bda4554e8793efc85de8693b32a73eee4082eb0dc7"
+    }
+  ],
+  "seconds": 4.40707554196706
+}

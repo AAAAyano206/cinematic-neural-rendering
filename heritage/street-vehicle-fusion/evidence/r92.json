@@ -1,0 +1,1237 @@
+{
+  "source": "inverse/photo-source",
+  "algorithm": "r92-local-detail-and-contact",
+  "seed": 910391,
+  "detail_strength": 0.82,
+  "streets": {
+    "arc": {
+      "target": {
+        "dark_ev": -3.36845261615834,
+        "highlight_ev": -0.2492283420130795,
+        "body_sigma": 3.1600562181472776,
+        "edge_width": 2.626692694448404,
+        "contact_ev": -2.377586494992382
+      },
+      "views": [
+        {
+          "angle_deg": 0,
+          "road_y_linear": 0.06560791283845901,
+          "inside_mask_pixels": 19076,
+          "car_changed_pixels": 21288,
+          "road_changed_pixels": 149,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 457206,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 5502,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 3220,
+            "window_near_edge_pixels": 1510,
+            "paint_fine_rms_before": 9.369126319885254,
+            "paint_fine_rms_after": 6.13505744934082,
+            "window_near_edge_rms_before": 15.026985168457031,
+            "window_near_edge_rms_after": 11.361602783203125
+          },
+          "before": {
+            "dark_ev": -4.787037653142052,
+            "median_ev": 0.21777256696024933,
+            "highlight_ev": 1.5933694330142467,
+            "dark_code_p05": 7.7953996658325195,
+            "highlight_code_p95": 122.55985069274902,
+            "flat_sigma_code": 1.4251765668869019,
+            "edge_width_px": 3.048509319863431,
+            "edge_profiles": 3
+          },
+          "after": {
+            "dark_ev": -4.33542018717205,
+            "median_ev": 0.053682486750413774,
+            "highlight_ev": 1.21690194162948,
+            "dark_code_p05": 10.582799911499023,
+            "highlight_code_p95": 108.46759796142578,
+            "flat_sigma_code": 0.8903269088745117,
+            "edge_width_px": 3.058916319249699,
+            "edge_profiles": 5
+          },
+          "contact_before": [
+            {
+              "projected_x": 498.53,
+              "projected_y": 530.4,
+              "matte_bottom": 534,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.2255396476404266
+            },
+            {
+              "projected_x": 328.49,
+              "projected_y": 537.21,
+              "matte_bottom": 538,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.220636048620226
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 498.53,
+              "projected_y": 530.4,
+              "matte_bottom": 534,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.2255396476404266
+            },
+            {
+              "projected_x": 328.49,
+              "projected_y": 537.21,
+              "matte_bottom": 538,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.220636048620226
+            }
+          ],
+          "view": 1,
+          "input_sha256": "7fb719ee123caa48da1b11d9774d6b7676625ec2d8c3017fa80a813bc2fab7b2",
+          "output_sha256": "74e515a6021953cda0a5d403f2343f4917ac6cce6296c53dad91cf44afadd47c",
+          "plate_sha256": "57e49566121d8d9f061a5180bd761e598ad32f21d31d62c89775aed7dbd8e82a"
+        },
+        {
+          "angle_deg": 45,
+          "road_y_linear": 0.07504301518201828,
+          "inside_mask_pixels": 28289,
+          "car_changed_pixels": 30793,
+          "road_changed_pixels": 725,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 446838,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.35253096773921466,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 6995,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 9912,
+            "window_near_edge_pixels": 1924,
+            "paint_fine_rms_before": 6.237042427062988,
+            "paint_fine_rms_after": 4.095898628234863,
+            "window_near_edge_rms_before": 11.94792366027832,
+            "window_near_edge_rms_after": 9.409940719604492
+          },
+          "before": {
+            "dark_ev": -4.375683952556096,
+            "median_ev": -1.4624345574164037,
+            "highlight_ev": 1.828304832043927,
+            "dark_code_p05": 11.728399276733398,
+            "highlight_code_p95": 140.55299377441406,
+            "flat_sigma_code": 1.207034540748596,
+            "edge_width_px": 1.7737153924969742,
+            "edge_profiles": 6
+          },
+          "after": {
+            "dark_ev": -3.923363700845582,
+            "median_ev": -1.4776176071444067,
+            "highlight_ev": 1.4684088939489075,
+            "dark_code_p05": 15.225800514221191,
+            "highlight_code_p95": 125.25900268554688,
+            "flat_sigma_code": 0.8575452306747436,
+            "edge_width_px": 1.8061148909119213,
+            "edge_profiles": 6
+          },
+          "contact_before": [
+            {
+              "projected_x": 380.29,
+              "projected_y": 537.76,
+              "matte_bottom": 542,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.6919526814090065
+            },
+            {
+              "projected_x": 532.34,
+              "projected_y": 497.92,
+              "matte_bottom": 499,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.7315349802881814
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 380.29,
+              "projected_y": 537.76,
+              "matte_bottom": 542,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.1321437597122146
+            },
+            {
+              "projected_x": 532.34,
+              "projected_y": 497.92,
+              "matte_bottom": 499,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.17778289801265
+            }
+          ],
+          "view": 2,
+          "input_sha256": "43d7a8b143ba823fae9044b927516ee2e822952e460d5071d2ce34628ea3369f",
+          "output_sha256": "c04870159cd43e8780dff54013b28d43749df624f27e88472e076aa339e5fc74",
+          "plate_sha256": "b024d709a3466d6a71274b1a9b967339ed84bc897bfba42ca30d54b69c94c101"
+        },
+        {
+          "angle_deg": 90,
+          "road_y_linear": 0.08974960446357727,
+          "inside_mask_pixels": 48767,
+          "car_changed_pixels": 52588,
+          "road_changed_pixels": 624,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 424318,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.35264127560193076,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 12014,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 18244,
+            "window_near_edge_pixels": 2192,
+            "paint_fine_rms_before": 7.096554756164551,
+            "paint_fine_rms_after": 4.692192077636719,
+            "window_near_edge_rms_before": 15.179261207580566,
+            "window_near_edge_rms_after": 11.337811470031738
+          },
+          "before": {
+            "dark_ev": -4.375999117878142,
+            "median_ev": -1.1843108581769957,
+            "highlight_ev": 1.4025444982500945,
+            "dark_code_p05": 13.656200313568116,
+            "highlight_code_p95": 133.32839965820312,
+            "flat_sigma_code": 1.101503977203369,
+            "edge_width_px": 2.177860720138263,
+            "edge_profiles": 9
+          },
+          "after": {
+            "dark_ev": -3.9516816477524843,
+            "median_ev": -1.2514917055839068,
+            "highlight_ev": 1.033144127344703,
+            "dark_code_p05": 17.23100051879883,
+            "highlight_code_p95": 118.33687820434568,
+            "flat_sigma_code": 0.7419390907287597,
+            "edge_width_px": 2.2679788979666275,
+            "edge_profiles": 10
+          },
+          "contact_before": [
+            {
+              "projected_x": 260.86,
+              "projected_y": 564.6,
+              "matte_bottom": 565,
+              "n": 117,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.90967783995478
+            },
+            {
+              "projected_x": 562.7,
+              "projected_y": 555.32,
+              "matte_bottom": 557,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8039146751027768
+            },
+            {
+              "projected_x": 295.76,
+              "projected_y": 524.29,
+              "matte_bottom": 535,
+              "n": 13,
+              "residual_anchor": false,
+              "vs_original_road_ev": -4.7037943414894725
+            },
+            {
+              "projected_x": 525.55,
+              "projected_y": 516.7,
+              "matte_bottom": 527,
+              "n": 35,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.7567970570534606
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 260.86,
+              "projected_y": 564.6,
+              "matte_bottom": 565,
+              "n": 117,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.29106759993991
+            },
+            {
+              "projected_x": 562.7,
+              "projected_y": 555.32,
+              "matte_bottom": 557,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.2406631803556913
+            },
+            {
+              "projected_x": 295.76,
+              "projected_y": 524.29,
+              "matte_bottom": 535,
+              "n": 13,
+              "residual_anchor": false,
+              "vs_original_road_ev": -4.7037943414894725
+            },
+            {
+              "projected_x": 525.55,
+              "projected_y": 516.7,
+              "matte_bottom": 527,
+              "n": 35,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.7567970570534606
+            }
+          ],
+          "view": 3,
+          "input_sha256": "a2fdd887dcb97f2afadf1df28138e2832dcabffcc9794bffa836dec88d671270",
+          "output_sha256": "1f62d6f0b710a4b653622d1bf56cc503d57df3a482192e0bd556059f9d8cb5c8",
+          "plate_sha256": "b58f287ae135eb16772a538f988f6a404fb3ce08f21fef410d36342cacb561a4"
+        },
+        {
+          "angle_deg": 135,
+          "road_y_linear": 0.1158481165766716,
+          "inside_mask_pixels": 29101,
+          "car_changed_pixels": 32113,
+          "road_changed_pixels": 631,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 445891,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 7080,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 9702,
+            "window_near_edge_pixels": 1857,
+            "paint_fine_rms_before": 9.45809555053711,
+            "paint_fine_rms_after": 6.483275890350342,
+            "window_near_edge_rms_before": 16.831539154052734,
+            "window_near_edge_rms_after": 13.29716968536377
+          },
+          "before": {
+            "dark_ev": -4.742561071522258,
+            "median_ev": -1.8841862494378334,
+            "highlight_ev": 1.5790860392878345,
+            "dark_code_p05": 13.592000961303711,
+            "highlight_code_p95": 158.33639526367188,
+            "flat_sigma_code": 1.2714653491973875,
+            "edge_width_px": 2.159771016633993,
+            "edge_profiles": 16
+          },
+          "after": {
+            "dark_ev": -4.269792212409089,
+            "median_ev": -1.8489613345689473,
+            "highlight_ev": 1.2145854263129359,
+            "dark_code_p05": 17.66819953918457,
+            "highlight_code_p95": 141.25619506835938,
+            "flat_sigma_code": 0.8944470645904541,
+            "edge_width_px": 1.9551371230526717,
+            "edge_profiles": 10
+          },
+          "contact_before": [
+            {
+              "projected_x": 289.14,
+              "projected_y": 513.74,
+              "matte_bottom": 514,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8440186692645448
+            },
+            {
+              "projected_x": 442.76,
+              "projected_y": 542.64,
+              "matte_bottom": 544,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8691474721871721
+            },
+            {
+              "projected_x": 543.38,
+              "projected_y": 514.85,
+              "matte_bottom": 522,
+              "n": 120,
+              "residual_anchor": false,
+              "vs_original_road_ev": -2.959146430097196
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 289.14,
+              "projected_y": 513.74,
+              "matte_bottom": 514,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.228024887579731
+            },
+            {
+              "projected_x": 442.76,
+              "projected_y": 542.64,
+              "matte_bottom": 544,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.2332964601999934
+            },
+            {
+              "projected_x": 543.38,
+              "projected_y": 514.85,
+              "matte_bottom": 522,
+              "n": 120,
+              "residual_anchor": false,
+              "vs_original_road_ev": -2.959146430097196
+            }
+          ],
+          "view": 4,
+          "input_sha256": "7c20330dcaa27237e562a0005741e70abdf4ca9bde4d18db812b5787d0a9af22",
+          "output_sha256": "b3a1a9bd15c3af508aa76dee5b7d62d0f316301350ad1dd5d2a8acfa2b35391e",
+          "plate_sha256": "9c4e8f1b4bb37b8d155d04df7806f46f6795855b14cdd9609827b1bac6256569"
+        },
+        {
+          "angle_deg": 180,
+          "road_y_linear": 0.11632771790027618,
+          "inside_mask_pixels": 18610,
+          "car_changed_pixels": 20443,
+          "road_changed_pixels": 194,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 457737,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 5535,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 1323,
+            "window_near_edge_pixels": 1496,
+            "paint_fine_rms_before": 17.032865524291992,
+            "paint_fine_rms_after": 12.00189208984375,
+            "window_near_edge_rms_before": 13.213491439819336,
+            "window_near_edge_rms_after": 10.493712425231934
+          },
+          "before": {
+            "dark_ev": -4.627174230094214,
+            "median_ev": -1.676456033809504,
+            "highlight_ev": 2.101849547664867,
+            "dark_code_p05": 14.592000007629395,
+            "highlight_code_p95": 187.04759216308594,
+            "flat_sigma_code": 1.3658556564331055,
+            "edge_width_px": 2.281152311605266,
+            "edge_profiles": 11
+          },
+          "after": {
+            "dark_ev": -4.153753407080496,
+            "median_ev": -1.6170242838323832,
+            "highlight_ev": 1.731503400183797,
+            "dark_code_p05": 18.582799911499023,
+            "highlight_code_p95": 166.6132049560547,
+            "flat_sigma_code": 1.1371813585281372,
+            "edge_width_px": 2.1631815545748676,
+            "edge_profiles": 11
+          },
+          "contact_before": [
+            {
+              "projected_x": 321.58,
+              "projected_y": 538.82,
+              "matte_bottom": 544,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.494956732354844
+            },
+            {
+              "projected_x": 494.96,
+              "projected_y": 535.68,
+              "matte_bottom": 539,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.5185469566259773
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 321.58,
+              "projected_y": 538.82,
+              "matte_bottom": 544,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.494956732354844
+            },
+            {
+              "projected_x": 494.96,
+              "projected_y": 535.68,
+              "matte_bottom": 539,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.5185469566259773
+            }
+          ],
+          "view": 5,
+          "input_sha256": "5c95088fa76f4385017120dcd4bf3445f9036bce7c807021c0d7c272120c1f71",
+          "output_sha256": "a67c3beb1ab506ae2d1528e60bf5b90e62dccbc588c3c23436b00d9a1deb4aaa",
+          "plate_sha256": "25e2f481e588c02faf69fcc35456b300ec1cbd42670bd527e3252e543e1659ef"
+        },
+        {
+          "angle_deg": -90,
+          "road_y_linear": 0.11376349627971649,
+          "inside_mask_pixels": 49659,
+          "car_changed_pixels": 52781,
+          "road_changed_pixels": 697,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 423568,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.24001866293494892,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 11847,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 13345,
+            "window_near_edge_pixels": 2519,
+            "paint_fine_rms_before": 9.880166053771973,
+            "paint_fine_rms_after": 6.615155220031738,
+            "window_near_edge_rms_before": 17.097043991088867,
+            "window_near_edge_rms_after": 14.019097328186035
+          },
+          "before": {
+            "dark_ev": -4.054220224543909,
+            "median_ev": -1.0809585911038138,
+            "highlight_ev": 1.4463173940337037,
+            "dark_code_p05": 19.36979923248291,
+            "highlight_code_p95": 150.63242340087882,
+            "flat_sigma_code": 1.7619222381591797,
+            "edge_width_px": 1.6474148252294956,
+            "edge_profiles": 15
+          },
+          "after": {
+            "dark_ev": -3.7364545064523864,
+            "median_ev": -1.1572369736969503,
+            "highlight_ev": 1.0835601380071531,
+            "dark_code_p05": 22.519798278808594,
+            "highlight_code_p95": 134.26019287109375,
+            "flat_sigma_code": 1.199940916442871,
+            "edge_width_px": 1.7804616514521754,
+            "edge_profiles": 14
+          },
+          "contact_before": [
+            {
+              "projected_x": 558.54,
+              "projected_y": 553.6,
+              "matte_bottom": 556,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8739221863847932
+            },
+            {
+              "projected_x": 256.95,
+              "projected_y": 559.12,
+              "matte_bottom": 560,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8473646551585672
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 558.54,
+              "projected_y": 553.6,
+              "matte_bottom": 556,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.2322974354473537
+            },
+            {
+              "projected_x": 256.95,
+              "projected_y": 559.12,
+              "matte_bottom": 560,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.25264075248466
+            }
+          ],
+          "view": 6,
+          "input_sha256": "e05dcff80a120bec498e1ade77515cce5c875ec924028f8f49943af8f197ee78",
+          "output_sha256": "cafd421165cf4f57d4f83b2fd27580ea99371d66cb1d102f025cf9d2273c75b1",
+          "plate_sha256": "3848429659e98ff8f68df2356abf17227b7ab823359d579fc78a01f0fb3df0ef"
+        }
+      ],
+      "seconds": 2.0520204579806887
+    },
+    "lane": {
+      "target": {
+        "dark_ev": -1.434777745338991,
+        "highlight_ev": 0.8026064906283854,
+        "body_sigma": 0.9436699527025223,
+        "edge_width": 2.9133757691486335,
+        "contact_ev": -2.0964350029145415
+      },
+      "views": [
+        {
+          "angle_deg": 0,
+          "road_y_linear": 0.03700705245137215,
+          "inside_mask_pixels": 19454,
+          "car_changed_pixels": 21877,
+          "road_changed_pixels": 28,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 456873,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 5800,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 3544,
+            "window_near_edge_pixels": 1625,
+            "paint_fine_rms_before": 8.825545310974121,
+            "paint_fine_rms_after": 4.460330963134766,
+            "window_near_edge_rms_before": 11.883827209472656,
+            "window_near_edge_rms_after": 8.706856727600098
+          },
+          "before": {
+            "dark_ev": -4.412545653154369,
+            "median_ev": 0.6854567828757717,
+            "highlight_ev": 2.1020169072970947,
+            "dark_code_p05": 5.723199844360352,
+            "highlight_code_p95": 110.87680053710938,
+            "flat_sigma_code": 1.3084110145568848,
+            "edge_width_px": null,
+            "edge_profiles": 0
+          },
+          "after": {
+            "dark_ev": -3.992650756645568,
+            "median_ev": 0.5249726101931408,
+            "highlight_ev": 1.7196408872253035,
+            "dark_code_p05": 7.651000022888184,
+            "highlight_code_p95": 97.80459594726562,
+            "flat_sigma_code": 0.7996382377624511,
+            "edge_width_px": null,
+            "edge_profiles": 0
+          },
+          "contact_before": [
+            {
+              "projected_x": 358.1,
+              "projected_y": 536.97,
+              "matte_bottom": 539,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.197136431476001
+            },
+            {
+              "projected_x": 334.2,
+              "projected_y": 498.56,
+              "matte_bottom": 509,
+              "n": 59,
+              "residual_anchor": false,
+              "vs_original_road_ev": -4.209118504488139
+            },
+            {
+              "projected_x": 179.02,
+              "projected_y": 548.45,
+              "matte_bottom": 541,
+              "n": 116,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.8950989024806644
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 358.1,
+              "projected_y": 536.97,
+              "matte_bottom": 539,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.197136431476001
+            },
+            {
+              "projected_x": 334.2,
+              "projected_y": 498.56,
+              "matte_bottom": 509,
+              "n": 59,
+              "residual_anchor": false,
+              "vs_original_road_ev": -4.209118504488139
+            },
+            {
+              "projected_x": 179.02,
+              "projected_y": 548.45,
+              "matte_bottom": 541,
+              "n": 116,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.8950989024806644
+            }
+          ],
+          "view": 1,
+          "input_sha256": "81331f08b33232c1692056214c55f41edfbb4820405cd8cb05cf3babdf9de152",
+          "output_sha256": "cf9ce5a1d631725e2bc5ef0a3e21b968edfc92610b268b1d462e06c65de02fe2",
+          "plate_sha256": "301cdb9909ea645cbd320a838d0f75ff415b9d946dcb61256c21d61ff22302a8"
+        },
+        {
+          "angle_deg": 45,
+          "road_y_linear": 0.02928834594786167,
+          "inside_mask_pixels": 25905,
+          "car_changed_pixels": 30578,
+          "road_changed_pixels": 703,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 447067,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 7210,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 8286,
+            "window_near_edge_pixels": 2075,
+            "paint_fine_rms_before": 5.25484037399292,
+            "paint_fine_rms_after": 2.592033624649048,
+            "window_near_edge_rms_before": 11.841378211975098,
+            "window_near_edge_rms_after": 9.124753952026367
+          },
+          "before": {
+            "dark_ev": -3.185127979040385,
+            "median_ev": 0.1592769136638817,
+            "highlight_ev": 2.7324506552073786,
+            "dark_code_p05": 10.574799537658691,
+            "highlight_code_p95": 121.88079833984375,
+            "flat_sigma_code": 1.2372386472702026,
+            "edge_width_px": 1.9140937286801045,
+            "edge_profiles": 13
+          },
+          "after": {
+            "dark_ev": -2.642040128575552,
+            "median_ev": 0.13669980487314898,
+            "highlight_ev": 2.3622604606428683,
+            "dark_code_p05": 14.719200134277344,
+            "highlight_code_p95": 108.0926040649414,
+            "flat_sigma_code": 0.6006986257553101,
+            "edge_width_px": 1.8890023957416662,
+            "edge_profiles": 15
+          },
+          "contact_before": [
+            {
+              "projected_x": 239.16,
+              "projected_y": 550.14,
+              "matte_bottom": 555,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.4698072846679648
+            },
+            {
+              "projected_x": 395.16,
+              "projected_y": 504.35,
+              "matte_bottom": 505,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.671524912067874
+            },
+            {
+              "projected_x": 129.51,
+              "projected_y": 532.11,
+              "matte_bottom": 543,
+              "n": 92,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.4493568702246473
+            },
+            {
+              "projected_x": 295.11,
+              "projected_y": 495.17,
+              "matte_bottom": 506,
+              "n": 106,
+              "residual_anchor": false,
+              "vs_original_road_ev": -3.5831491628900474
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 239.16,
+              "projected_y": 550.14,
+              "matte_bottom": 555,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.9148546103720778
+            },
+            {
+              "projected_x": 395.16,
+              "projected_y": 504.35,
+              "matte_bottom": 505,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.9657531209204469
+            },
+            {
+              "projected_x": 129.51,
+              "projected_y": 532.11,
+              "matte_bottom": 543,
+              "n": 92,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.4493568702246473
+            },
+            {
+              "projected_x": 295.11,
+              "projected_y": 495.17,
+              "matte_bottom": 506,
+              "n": 106,
+              "residual_anchor": false,
+              "vs_original_road_ev": -3.5831491628900474
+            }
+          ],
+          "view": 2,
+          "input_sha256": "902fcaa374bfb66b2cce7e55653dcb9298a9a86736f0eec2229aa74ef5998dfa",
+          "output_sha256": "fd3a6c6cbfdd2408b1b87c01c5f8d05c2f53bb43257e3c177db82651b9186ffe",
+          "plate_sha256": "746001ab72364a46becb6232b1b654834f6daf4d5503eeeb7bb1f919158a899a"
+        },
+        {
+          "angle_deg": 90,
+          "road_y_linear": 0.02861805632710457,
+          "inside_mask_pixels": 38956,
+          "car_changed_pixels": 43085,
+          "road_changed_pixels": 612,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 434164,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 10009,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 15584,
+            "window_near_edge_pixels": 2001,
+            "paint_fine_rms_before": 6.24842643737793,
+            "paint_fine_rms_after": 3.200660467147827,
+            "window_near_edge_rms_before": 10.861136436462402,
+            "window_near_edge_rms_after": 7.914259910583496
+          },
+          "before": {
+            "dark_ev": -3.3104075656987564,
+            "median_ev": 0.04553209417644469,
+            "highlight_ev": 2.46970224848872,
+            "dark_code_p05": 9.441400051116943,
+            "highlight_code_p95": 110.7333984375,
+            "flat_sigma_code": 0.9836829354286193,
+            "edge_width_px": 1.754175303999742,
+            "edge_profiles": 17
+          },
+          "after": {
+            "dark_ev": -2.7817186614371914,
+            "median_ev": -0.04085357497564025,
+            "highlight_ev": 2.0732474331484454,
+            "dark_code_p05": 13.294000625610352,
+            "highlight_code_p95": 97.2979965209961,
+            "flat_sigma_code": 0.5049643898963928,
+            "edge_width_px": 1.735841536496031,
+            "edge_profiles": 20
+          },
+          "contact_before": [
+            {
+              "projected_x": 126.42,
+              "projected_y": 551.18,
+              "matte_bottom": 553,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.4232087179414334
+            },
+            {
+              "projected_x": 405.21,
+              "projected_y": 531.27,
+              "matte_bottom": 530,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8637889514398358
+            },
+            {
+              "projected_x": 159.39,
+              "projected_y": 514.49,
+              "matte_bottom": 525,
+              "n": 55,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.1276375782420915
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 126.42,
+              "projected_y": 551.18,
+              "matte_bottom": 553,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.859163321932185
+            },
+            {
+              "projected_x": 405.21,
+              "projected_y": 531.27,
+              "matte_bottom": 530,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.022476002344444
+            },
+            {
+              "projected_x": 159.39,
+              "projected_y": 514.49,
+              "matte_bottom": 525,
+              "n": 55,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.1276375782420915
+            }
+          ],
+          "view": 3,
+          "input_sha256": "b82cebeae567013cdde11ea237d9616221447ef07b3eef05d318b10365ae4b93",
+          "output_sha256": "80455fb9e050c83ddb8cdc720c467fe74846712de591fa2b508a1076be7ebc51",
+          "plate_sha256": "3cca1256aceb664f67534ed2103cde596bdf18cea131eb768808b9c67a23026b"
+        },
+        {
+          "angle_deg": 135,
+          "road_y_linear": 0.025993021205067635,
+          "inside_mask_pixels": 12324,
+          "car_changed_pixels": 16366,
+          "road_changed_pixels": 721,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 462049,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 4653,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 2606,
+            "window_near_edge_pixels": 1532,
+            "paint_fine_rms_before": 11.512887954711914,
+            "paint_fine_rms_after": 6.753830432891846,
+            "window_near_edge_rms_before": 12.542193412780762,
+            "window_near_edge_rms_after": 8.724081039428711
+          },
+          "before": {
+            "dark_ev": -3.197028798612114,
+            "median_ev": 0.6260951288606521,
+            "highlight_ev": 2.8860278000314956,
+            "dark_code_p05": 9.294600439071656,
+            "highlight_code_p95": 121.21956748962393,
+            "flat_sigma_code": 2.0879235500335693,
+            "edge_width_px": 1.5979770067241694,
+            "edge_profiles": 18
+          },
+          "after": {
+            "dark_ev": -2.6102348862112885,
+            "median_ev": 0.5265428813289157,
+            "highlight_ev": 2.513698975742764,
+            "dark_code_p05": 13.574380683898926,
+            "highlight_code_p95": 107.43156738281239,
+            "flat_sigma_code": 1.3636442893981933,
+            "edge_width_px": 1.6365120071193933,
+            "edge_profiles": 19
+          },
+          "contact_before": [
+            {
+              "projected_x": 168.53,
+              "projected_y": 484.01,
+              "matte_bottom": 485,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.0945965139339695
+            },
+            {
+              "projected_x": 295.38,
+              "projected_y": 499.08,
+              "matte_bottom": 499,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.4442446672928948
+            },
+            {
+              "projected_x": 253.04,
+              "projected_y": 469.54,
+              "matte_bottom": 480,
+              "n": 60,
+              "residual_anchor": false,
+              "vs_original_road_ev": -2.4015573146686333
+            },
+            {
+              "projected_x": 375.08,
+              "projected_y": 479.97,
+              "matte_bottom": 481,
+              "n": 120,
+              "residual_anchor": false,
+              "vs_original_road_ev": -3.002423631858121
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 168.53,
+              "projected_y": 484.01,
+              "matte_bottom": 485,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.60736378105529
+            },
+            {
+              "projected_x": 295.38,
+              "projected_y": 499.08,
+              "matte_bottom": 499,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.8533559916525444
+            },
+            {
+              "projected_x": 253.04,
+              "projected_y": 469.54,
+              "matte_bottom": 480,
+              "n": 60,
+              "residual_anchor": false,
+              "vs_original_road_ev": -2.4015573146686333
+            },
+            {
+              "projected_x": 375.08,
+              "projected_y": 479.97,
+              "matte_bottom": 481,
+              "n": 120,
+              "residual_anchor": false,
+              "vs_original_road_ev": -3.002423631858121
+            }
+          ],
+          "view": 4,
+          "input_sha256": "00ea8fbed474ad1b20dad7513009e4127b890dce7c6fab01b84d8693d7bb41a8",
+          "output_sha256": "2b51f4e707adeb2f1a748796b2eb5c51d57ae8f91f27f822aa49fecc70f13392",
+          "plate_sha256": "7df6f6c480ca21f3b24cf7a03bd009f66f4cdd0e84e321595422df0996f2dfad"
+        },
+        {
+          "angle_deg": 180,
+          "road_y_linear": 0.02292499504983425,
+          "inside_mask_pixels": 19017,
+          "car_changed_pixels": 20866,
+          "road_changed_pixels": 206,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 457108,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.4,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 5687,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 1731,
+            "window_near_edge_pixels": 1690,
+            "paint_fine_rms_before": 13.247087478637695,
+            "paint_fine_rms_after": 7.451641082763672,
+            "window_near_edge_rms_before": 12.589418411254883,
+            "window_near_edge_rms_after": 9.866497039794922
+          },
+          "before": {
+            "dark_ev": -3.2622718210565615,
+            "median_ev": -0.10988226181705302,
+            "highlight_ev": 3.5519370305634044,
+            "dark_code_p05": 7.863600254058838,
+            "highlight_code_p95": 141.5828094482422,
+            "flat_sigma_code": 1.2351078735351562,
+            "edge_width_px": 2.2358624493538617,
+            "edge_profiles": 4
+          },
+          "after": {
+            "dark_ev": -2.7153859107262894,
+            "median_ev": -0.057333268523787444,
+            "highlight_ev": 3.1763944306599323,
+            "dark_code_p05": 11.366199493408203,
+            "highlight_code_p95": 125.58280181884766,
+            "flat_sigma_code": 0.9851413913726806,
+            "edge_width_px": 2.7687903933935667,
+            "edge_profiles": 8
+          },
+          "contact_before": [
+            {
+              "projected_x": 180.18,
+              "projected_y": 544.94,
+              "matte_bottom": 547,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.5104602165687546
+            },
+            {
+              "projected_x": 360.6,
+              "projected_y": 531.52,
+              "matte_bottom": 528,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.075685912845874
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 180.18,
+              "projected_y": 544.94,
+              "matte_bottom": 547,
+              "n": 116,
+              "residual_anchor": true,
+              "vs_original_road_ev": -2.5104602165687546
+            },
+            {
+              "projected_x": 360.6,
+              "projected_y": 531.52,
+              "matte_bottom": 528,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -3.075685912845874
+            }
+          ],
+          "view": 5,
+          "input_sha256": "773b4285e31f9a3285ccffbb761ab058959ec7396e9ef8cf5406ae0a1ae4e2d6",
+          "output_sha256": "ca2d55337bae896bfd563135e7d8c8f7a5c863ea38f01532fd783192238ab59c",
+          "plate_sha256": "a6f86ae26c30320243bee9144fb7492895888ed33753afe0f12362f58192ca6e"
+        },
+        {
+          "angle_deg": -90,
+          "road_y_linear": 0.022113455459475517,
+          "inside_mask_pixels": 41219,
+          "car_changed_pixels": 44110,
+          "road_changed_pixels": 809,
+          "outside_change_pixels": 0,
+          "background_guard_pixels": 432773,
+          "background_guard_changed_pixels": 0,
+          "source_gt4_vs_pose_composite_outside_support": 0,
+          "camera": {
+            "shadow_gain_ev": 0.31305663276475054,
+            "highlight_gain_ev": -0.35,
+            "blur_sigma_px": 0.0,
+            "luma_dither_sigma_code": 0.0
+          },
+          "local_detail": {
+            "protected_tyre_pixels": 9759,
+            "detail_changed_tyre_pixels": 0,
+            "paint_pixels": 12610,
+            "window_near_edge_pixels": 2217,
+            "paint_fine_rms_before": 7.918158054351807,
+            "paint_fine_rms_after": 4.007650375366211,
+            "window_near_edge_rms_before": 11.794317245483398,
+            "window_near_edge_rms_after": 9.352477073669434
+          },
+          "before": {
+            "dark_ev": -2.329225267523993,
+            "median_ev": 0.5191729501982028,
+            "highlight_ev": 3.0376198709903997,
+            "dark_code_p05": 13.86359977722168,
+            "highlight_code_p95": 118.02120208740234,
+            "flat_sigma_code": 1.5674124298095702,
+            "edge_width_px": 1.9869148078531695,
+            "edge_profiles": 16
+          },
+          "after": {
+            "dark_ev": -1.869013281401732,
+            "median_ev": 0.4750603435517355,
+            "highlight_ev": 2.659950294280311,
+            "dark_code_p05": 17.86359977722168,
+            "highlight_code_p95": 104.43159790039061,
+            "flat_sigma_code": 0.7852445571899414,
+            "edge_width_px": 1.8684576189202824,
+            "edge_profiles": 16
+          },
+          "contact_before": [
+            {
+              "projected_x": 198.81,
+              "projected_y": 511.8,
+              "matte_bottom": 522,
+              "n": 16,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.735148695823302
+            },
+            {
+              "projected_x": 439.59,
+              "projected_y": 531.48,
+              "matte_bottom": 535,
+              "n": 117,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.2888425534425156
+            },
+            {
+              "projected_x": 165.85,
+              "projected_y": 549.04,
+              "matte_bottom": 549,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.406011388424505
+            }
+          ],
+          "contact_after": [
+            {
+              "projected_x": 198.81,
+              "projected_y": 511.8,
+              "matte_bottom": 522,
+              "n": 16,
+              "residual_anchor": false,
+              "vs_original_road_ev": -1.735148695823302
+            },
+            {
+              "projected_x": 439.59,
+              "projected_y": 531.48,
+              "matte_bottom": 535,
+              "n": 117,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.7239363056176802
+            },
+            {
+              "projected_x": 165.85,
+              "projected_y": 549.04,
+              "matte_bottom": 549,
+              "n": 120,
+              "residual_anchor": true,
+              "vs_original_road_ev": -1.845663987472479
+            }
+          ],
+          "view": 6,
+          "input_sha256": "426bb1ace25226cdb5a2ed095fc3486fca96bbf9f33cc7a3e7b530a5c5211cf5",
+          "output_sha256": "fc0f0507aace48d0f6f67c330b576d15dddfe19fa02f47dc20345493c2020da8",
+          "plate_sha256": "714d144b44d803fcb94c69bda4554e8793efc85de8693b32a73eee4082eb0dc7"
+        }
+      ],
+      "seconds": 2.1361620830139145
+    }
+  },
+  "seconds": 4.188277249981184
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "view": 1,
+    "pixels": 0,
+    "wheel": 0,
+    "overlap": 0
+  },
+  {
+    "view": 2,
+    "pixels": 376920,
+    "wheel": 21762,
+    "overlap": 0
+  },
+  {
+    "view": 3,
+    "pixels": 340179,
+    "wheel": 14000,
+    "overlap": 0
+  },
+  {
+    "view": 4,
+    "pixels": 416413,
+    "wheel": 20477,
+    "overlap": 0
+  },
+  {
+    "view": 5,
+    "pixels": 0,
+    "wheel": 0,
+    "overlap": 0
+  },
+  {
+    "view": 6,
+    "pixels": 339821,
+    "wheel": 32435,
+    "overlap": 0
+  }
+]

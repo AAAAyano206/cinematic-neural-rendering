@@ -1,0 +1,490 @@
+{
+  "arc0": [
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 12.888644218444824,
+        "texture": 5.952287673950195
+      },
+      "free": {
+        "outside": 456767,
+        "wheel": 0,
+        "changed": 479968,
+        "core_mae": 11.776461601257324,
+        "texture": 6.278252601623535
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 22601,
+        "core_mae": 11.777039527893066,
+        "texture": 6.2910308837890625
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 12.993635177612305,
+        "texture": 6.122223854064941
+      },
+      "free": {
+        "outside": 446032,
+        "wheel": 3457,
+        "changed": 479965,
+        "core_mae": 12.977498054504395,
+        "texture": 6.266381740570068
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 29767,
+        "core_mae": 12.976479530334473,
+        "texture": 6.288325786590576
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 11.611404418945312,
+        "texture": 5.290089130401611
+      },
+      "free": {
+        "outside": 422574,
+        "wheel": 7219,
+        "changed": 479973,
+        "core_mae": 11.015015602111816,
+        "texture": 5.847506999969482
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 48862,
+        "core_mae": 11.011892318725586,
+        "texture": 5.835927963256836
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 11.267291069030762,
+        "texture": 6.124353408813477
+      },
+      "free": {
+        "outside": 445100,
+        "wheel": 3520,
+        "changed": 479957,
+        "core_mae": 11.447428703308105,
+        "texture": 6.401702880859375
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 30580,
+        "core_mae": 11.446290969848633,
+        "texture": 6.423066139221191
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 9.881133079528809,
+        "texture": 6.125347137451172
+      },
+      "free": {
+        "outside": 457644,
+        "wheel": 0,
+        "changed": 479979,
+        "core_mae": 9.366890907287598,
+        "texture": 6.902721881866455
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 21856,
+        "core_mae": 9.36516284942627,
+        "texture": 6.924403667449951
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 10.977445602416992,
+        "texture": 6.427913665771484
+      },
+      "free": {
+        "outside": 421824,
+        "wheel": 7228,
+        "changed": 479969,
+        "core_mae": 11.502846717834473,
+        "texture": 6.985260963439941
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 49337,
+        "core_mae": 11.501978874206543,
+        "texture": 6.987936019897461
+      }
+    }
+  ],
+  "arc1": [
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 12.888644218444824,
+        "texture": 5.952287673950195
+      },
+      "free": {
+        "outside": 456787,
+        "wheel": 0,
+        "changed": 480000,
+        "core_mae": 12.363089561462402,
+        "texture": 6.010041236877441
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 22593,
+        "core_mae": 12.364197731018066,
+        "texture": 6.016584396362305
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 12.993635177612305,
+        "texture": 6.122223854064941
+      },
+      "free": {
+        "outside": 446063,
+        "wheel": 3458,
+        "changed": 480000,
+        "core_mae": 12.992082595825195,
+        "texture": 6.152091979980469
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 29797,
+        "core_mae": 12.991901397705078,
+        "texture": 6.158992767333984
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 11.611404418945312,
+        "texture": 5.290089130401611
+      },
+      "free": {
+        "outside": 422578,
+        "wheel": 7232,
+        "changed": 480000,
+        "core_mae": 10.443168640136719,
+        "texture": 5.3314433097839355
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 48885,
+        "core_mae": 10.442686080932617,
+        "texture": 5.334309101104736
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 11.267291069030762,
+        "texture": 6.124353408813477
+      },
+      "free": {
+        "outside": 445131,
+        "wheel": 3522,
+        "changed": 480000,
+        "core_mae": 11.441221237182617,
+        "texture": 6.21129035949707
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 30653,
+        "core_mae": 11.440927505493164,
+        "texture": 6.224367141723633
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 9.881133079528809,
+        "texture": 6.125347137451172
+      },
+      "free": {
+        "outside": 457661,
+        "wheel": 0,
+        "changed": 480000,
+        "core_mae": 8.31445026397705,
+        "texture": 6.170058250427246
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 21871,
+        "core_mae": 8.31326675415039,
+        "texture": 6.195195198059082
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0,
+        "core_mae": 10.977445602416992,
+        "texture": 6.427913665771484
+      },
+      "free": {
+        "outside": 421848,
+        "wheel": 7228,
+        "changed": 480000,
+        "core_mae": 10.477438926696777,
+        "texture": 6.498436450958252
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 49361,
+        "core_mae": 10.477350234985352,
+        "texture": 6.4926042556762695
+      }
+    }
+  ],
+  "lane0": [
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 455882,
+        "wheel": 0,
+        "changed": 479978
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 23403
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 445021,
+        "wheel": 3914,
+        "changed": 479990
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 29798
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 432373,
+        "wheel": 6369,
+        "changed": 479978
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 40518
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 460633,
+        "wheel": 2269,
+        "changed": 479978
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 16111
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 456792,
+        "wheel": 0,
+        "changed": 479991
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 22638
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 431424,
+        "wheel": 6394,
+        "changed": 479983
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 40836
+      }
+    }
+  ],
+  "lane1": [
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 455895,
+        "wheel": 0,
+        "changed": 480000
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 23378
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 445023,
+        "wheel": 3914,
+        "changed": 480000
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 29796
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 432375,
+        "wheel": 6380,
+        "changed": 480000
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 40438
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 460647,
+        "wheel": 2271,
+        "changed": 480000
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 16193
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 456799,
+        "wheel": 0,
+        "changed": 480000
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 22612
+      }
+    },
+    {
+      "base": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 0
+      },
+      "free": {
+        "outside": 431429,
+        "wheel": 6394,
+        "changed": 480000
+      },
+      "lock": {
+        "outside": 0,
+        "wheel": 0,
+        "changed": 40868
+      }
+    }
+  ]
+}
