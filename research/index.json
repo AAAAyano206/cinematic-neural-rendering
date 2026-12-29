@@ -59,6 +59,13 @@
       "limitation": "低机位暴露悬空观感，外壳不能证明承力结构。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/low/normal.mp4",
       "release": false
+    },
+    "coupled_field": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "轮端与顶载的相机投影按同一时轴回查",
+      "limitation": "右前轮位移不能解释其他轮位接触。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/scan-1.jpg",
+      "release": false
     }
   }
 ]
