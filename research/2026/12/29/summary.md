@@ -3,3 +3,4 @@
 车身扫描与底部几何共用投影与深度排序。首次能分清底护板，轮拱与玻璃仍有烘焙反光。
 
 [控制与结果](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot) · [CPU 联调](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。原始素材与底层运行条件见主仓。审片属于代理判断。跨模板待验证。
+第一批将显式接触环、扫描轮面与底盘合入同一深度排序，独立审查六组全退回。
