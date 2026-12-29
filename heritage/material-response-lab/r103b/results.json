@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "sample": "ford_f8",
+      "sha256": "ee7996c21d686feabbdfe1176a2f1fc61a21a4a53d2b829aa9b5ed6ea52a529f",
+      "bytes": 7119842,
+      "valid": 643913,
+      "train": 428922,
+      "test": 214879,
+      "excluded_test": 112,
+      "mae_stops": [
+        1.3937924595915943,
+        0.47823058905396487,
+        0.4556646493370056
+      ]
+    },
+    {
+      "sample": "BMW339",
+      "sha256": "a5d34c25aabb4a80a0ffbbea8ebad894776be335c90a6ab1d3cce9a9aa5c62ad",
+      "bytes": 7515939,
+      "valid": 676979,
+      "train": 451732,
+      "test": 225033,
+      "excluded_test": 214,
+      "mae_stops": [
+        2.047358791463623,
+        0.43749054334212756,
+        0.3905187565863528
+      ]
+    },
+    {
+      "sample": "OPEL_titan",
+      "sha256": "74c2e558c59cca199a81a9f3f978ad035b95a6c8cb58725509b84399c1652fc0",
+      "bytes": 7607923,
+      "valid": 684533,
+      "train": 456958,
+      "test": 227448,
+      "excluded_test": 127,
+      "mae_stops": [
+        2.299449820241104,
+        0.4579370393821247,
+        0.4216823302357183
+      ]
+    }
+  ],
+  "numpy": "2.5.5",
+  "elapsed_s": 0.349
+}
