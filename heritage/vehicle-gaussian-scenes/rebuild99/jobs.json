@@ -1,0 +1,86 @@
+[
+  {
+    "job": "fit99v0",
+    "node": "b",
+    "gpu": 5,
+    "exit": 0,
+    "seconds": 36
+  },
+  {
+    "job": "fit99v1",
+    "node": "b",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 35
+  },
+  {
+    "job": "fit99v2",
+    "node": "b",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 35
+  },
+  {
+    "job": "fit99v3",
+    "node": "b",
+    "gpu": 5,
+    "exit": 0,
+    "seconds": 33
+  },
+  {
+    "job": "fit99v4",
+    "node": "b",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 33
+  },
+  {
+    "job": "fit99v5",
+    "node": "b",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 33
+  },
+  {
+    "job": "fit99bv0",
+    "node": "b",
+    "gpu": 2,
+    "exit": 0,
+    "seconds": 67
+  },
+  {
+    "job": "fit99bv1",
+    "node": "b",
+    "gpu": 3,
+    "exit": 0,
+    "seconds": 69
+  },
+  {
+    "job": "fit99bv2",
+    "node": "b",
+    "gpu": 5,
+    "exit": 0,
+    "seconds": 64
+  },
+  {
+    "job": "fit99bv3",
+    "node": "b",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 63
+  },
+  {
+    "job": "fit99bv4",
+    "node": "b",
+    "gpu": 4,
+    "exit": 0,
+    "seconds": 54
+  },
+  {
+    "job": "fit99bv5",
+    "node": "b",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 64
+  }
+]
