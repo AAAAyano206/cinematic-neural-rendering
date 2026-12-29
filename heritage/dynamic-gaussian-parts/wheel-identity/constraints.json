@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "position_contract": {
+    "units": "m",
+    "vehicle_axes": {"up": "+Y", "forward": "+Z", "axle": "X"},
+    "key": ["vehicle_instance_id", "axle_id", "side_id", "rim_geometry_revision"],
+    "moving_transforms": ["suspension", "steering", "rolling_phase"],
+    "fixed_inputs": ["wheel_id", "rim_radius", "rim_topology", "hub_and_axle_calibration"],
+    "plane_axes": {"u": "-sign(hub.x)*Z", "v": "+Y", "outward_normal": "sign(hub.x)*X"},
+    "plane_axes_assumption": "Zero steering and camber in this P1 proxy. Transform the basis with the actual axle pose before projecting a different rig."
+  },
+  "review_contract": {
+    "separate_modes": ["same_wheel_same_view", "same_wheel_other_view", "opposite_wheel_exploratory"],
+    "nominal_sampling_radii_over_rim_radius": [0.25, 0.89],
+    "phase_alignment": "One circular shift shared across all radii. No mirrored variant or independent ring alignment.",
+    "phase_independent_primary_metric": "1 - maximum circular correlation of the jointly normalized 3rd through 18th angular harmonics",
+    "diagnostic_secondary_metric": "Euclidean distance between the normalized per-ring harmonic magnitudes",
+    "min_outward_view_cosine_provisional": 0.30,
+    "min_projected_rim_minor_diameter_px_provisional": 16,
+    "reject_as_unobservable": ["back_facing", "out_of_frame", "low_resolution", "occluded_annulus", "non_calibrated_view"],
+    "occluded_annulus_check": "Not automatic in this experiment. Require renderer visibility masks or review the observed annulus before approving a candidate.",
+    "geometry_sensitivity_offsets_over_rim_radius": [-0.08, 0.08],
+    "geometry_sensitivity_radius_scale": [0.92, 1.08],
+    "universal_pass_threshold": null,
+    "approval_evidence": "Calibrate with same-wheel held-out captures and different-wheel controls at comparable resolution. Check visible branch topology and projection along with the score."
+  },
+  "r102": {
+    "case_to_reject": "R100/02/plus-x-rear",
+    "case_without_same_physical_wheel_cross_view": "06",
+    "views_without_eligible_rim_faces": ["01", "05"],
+    "p2_approved": false
+  }
+}
