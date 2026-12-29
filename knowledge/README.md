@@ -9,3 +9,5 @@
 [四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 用 16 个 BA46 表面支点回写顶棚形变，补底盘筋板和几何遮蔽。同状态切换底盘组件，仍有轮胎缩入轮拱和双车交叠。没有实测内梁或新网络训练。 P1 退回，跨模板待验证。
 
 [四秒摄影纠偏 · Cosmos](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　把三维可见实例、期望深度与四轮表面送进视频条件。轮位可辨性提高，倒扣失重仍在。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/code/parts.py)。P1 退回，跨模板待验证。
+
+[四秒摄影纠偏 · H3](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　同种子及首尾图下比较完整、稀疏、实拍立面三路参考。Full 与 Street 的轮组、底盘更易辨，Sparse 把短墩画成长带。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/h3/normal.mp4)。P1 退回，跨模板待验证。

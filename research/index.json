@@ -38,6 +38,13 @@
       "limitation": "轮位可辨性提高，倒扣失重仍在。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/code/parts.py",
       "release": false
+    },
+    "reframe_h3": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe",
+      "experiment": "同种子及首尾图下比较完整、稀疏、实拍立面三路参考",
+      "limitation": "Full 与 Street 的轮组、底盘更易辨，Sparse 把短墩画成长带。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/h3/normal.mp4",
+      "release": false
     }
   }
 ]
