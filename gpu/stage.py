@@ -27,7 +27,7 @@ def chassis():
                 blocks.append(np.stack([x+axle,w*sign,z-.25,lum,lum,lum+2],-1).reshape(-1,6))
     return np.vstack(blocks)
 
-def camera(i,legacy=False):
+def camera(i,legacy=False,crane=False):
     cam=_Camera(i)
     if legacy:return cam
     t=i/120
@@ -35,6 +35,10 @@ def camera(i,legacy=False):
     late=np.clip((t-2.85)/1.15,0,1);late=late*late*(3-2*late)
     target=np.array([23.5+24.77*t-1.46*max(t-1.63,0)**2, -2.1+1.74*t+1.55*u+.6*late,.65+.24*u])
     cam.eye=target+[6.45-4.9*u,-9.4-.55*u,3.35+.9*u]
+    if crane:
+        v=np.clip((t-.91)/1.18,0,1);v=v*v*(3-2*v)
+        cam.eye+=np.array([-4.55,6.8,7.0])*(1-v)
+        target+=np.array([-.82,.45,-.18])*(1-v)
     f=target-cam.eye;f=f/np.linalg.norm(f)
     r=np.cross(f,[0,0,1]);r/=np.linalg.norm(r)
     cam.basis=np.stack([r,np.cross(r,f),f]);cam.focal=686+36*u;cam.screen_y=210

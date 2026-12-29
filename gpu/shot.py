@@ -61,12 +61,14 @@ def run(key,mode,clean=0,stress=0):
     widths=t.cat([widths.repeat(2,1),X(np.full((len(block),3),.007))])
     opacity=t.cat([opacity.repeat(2),X(np.full(len(block),.985))])
     z=np.load('motion.npz')[mode]
+    if target in ('edge','split'):
+        z=np.load('edge.npz')['teacher' if target=='edge' else 'split'][2]
     dest=Path('out')/target;dest.mkdir(exist_ok=True)
     hashes=[];shots=[]
     debug='--preview' in sys.argv
     if not debug:enc=encoder(dest/'normal.mp4',1536,864)
     for i in ([0,105,180,226,280,335,410,479] if debug else range(480)):
-        cam=chase_camera(i,target=='wide');V=np.eye(4)
+        cam=chase_camera(i,target=='wide',target in ('crane','edge','split'));V=np.eye(4)
         V[:3,:3]=np.diag([1,-1,1])@cam.basis;V[:3,3]=-V[:3,:3]@cam.eye
         intr=np.array([[cam.focal*2,0,768],[0,cam.focal*2,cam.screen_y*2],[0,0,1.]])
         K=X(intr)
@@ -92,7 +94,7 @@ def run(key,mode,clean=0,stress=0):
     if not debug:
         enc.stdin.close();assert not enc.wait()
     cv.imwrite(str(dest/'eight.jpg'),np.vstack([np.hstack(shots[j:j+2]) for j in range(0,8,2)]),[1,96])
-    (dest/'render.json').write_text(json.dumps(dict(samples=len(pts),proxy=0 if target=='open' else N,hashes=hashes,seconds=time.time()-start,mode=mode,key=key,target=target)))
+    (dest/'render.json').write_text(json.dumps(dict(samples=len(pts),proxy=0 if target=='open' else N,hashes=hashes,seconds=time.time()-start,mode=("split" if target=="split" else mode),key=key,target=target)))
 if __name__=='__main__':
     target=sys.argv[1]
     run('ba46','factor' if target=='forecast' else 'teacher',2)
