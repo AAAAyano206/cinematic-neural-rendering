@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-29",
+    "timezone": "Asia/Shanghai",
+    "engine": "cinematic-neural-rendering",
+    "goal": "车身扫描与底部几何共用投影与深度排序。",
+    "limitations": "首次能分清底护板，轮拱与玻璃仍有烘焙反光。",
+    "next": "用未见底部实拍视角验证支撑面，排除车窗旧环境反光。",
+    "source": {
+      "vehicle-gaussian-scenes": "3737f9c679594664750f68d4927dc4ce5de021e6",
+      "dynamic-gaussian-parts": "0f19d00d7aaa5001bf825a3e14eff4c50cf30c07",
+      "vehicle-inverse-rendering": "c41023a3b5c3889d3ed4ac1eb7e205614f713a5a",
+      "street-vehicle-fusion": "70f26a3a07099cb2ab99e0a29088e59ecb2ab2af",
+      "material-response-lab": "84c983e4def728cba2b85ae633835d7502236985",
+      "vehicle-capture-audit": "47636d7c2dc8e879de28b61b077efadf8e5b1dab",
+      "wheel-rim-registration": "ef4acbba66d50e7bb89961efdeae5c7d201c8d1e",
+      "splat-dlss-benchmark": "c9d631eb189d87e853fb18d7a177bdeaa198bbbb"
+    },
+    "media": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot/open",
+    "film_sha256": "9d7366f5405485a36dc77051bd2bbce6ff15eff8063a32f1f443bf12c9650cd4",
+    "stage": "P1",
+    "passed": false
+  }
+]

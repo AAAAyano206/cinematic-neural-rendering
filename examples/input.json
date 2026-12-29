@@ -1,0 +1,967 @@
+{
+  "fps": 6,
+  "states": [
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 0,
+      "t_s": 0.0,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            0.0,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 1,
+      "t_s": 0.16666666666666666,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            0.33,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            0.3,
+            0.3,
+            0.3,
+            0.3
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 2,
+      "t_s": 0.3333333333333333,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            0.66,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            0.6,
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 3,
+      "t_s": 0.5,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            0.99,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            0.8999999999999999,
+            0.8999999999999999,
+            0.8999999999999999,
+            0.8999999999999999
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 4,
+      "t_s": 0.6666666666666666,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            1.32,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            1.2,
+            1.2,
+            1.2,
+            1.2
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 5,
+      "t_s": 0.8333333333333334,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            1.6500000000000001,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            1.5,
+            1.5,
+            1.5,
+            1.5
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 6,
+      "t_s": 1.0,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            1.98,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            1.7999999999999998,
+            1.7999999999999998,
+            1.7999999999999998,
+            1.7999999999999998
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 7,
+      "t_s": 1.1666666666666667,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            2.31,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            2.1,
+            2.1,
+            2.1,
+            2.1
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 8,
+      "t_s": 1.3333333333333333,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            2.64,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            2.4,
+            2.4,
+            2.4,
+            2.4
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 9,
+      "t_s": 1.5,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            2.97,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            2.6999999999999997,
+            2.6999999999999997,
+            2.6999999999999997,
+            2.6999999999999997
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 10,
+      "t_s": 1.6666666666666667,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            3.3000000000000003,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            3.0,
+            3.0,
+            3.0,
+            3.0
+          ]
+        }
+      ],
+      "damage": []
+    },
+    {
+      "kind": "SceneState",
+      "version": "1.0.0",
+      "frame": 11,
+      "t_s": 1.8333333333333333,
+      "source": "solver",
+      "instances": [
+        {
+          "id": "car-a",
+          "asset_id": "procedural-sedan",
+          "position_m": [
+            3.6300000000000003,
+            0,
+            0.56
+          ],
+          "rotation_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wheel_phase_rad": [
+            3.3,
+            3.3,
+            3.3,
+            3.3
+          ]
+        }
+      ],
+      "damage": []
+    }
+  ],
+  "cameras": [
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 0,
+      "t_s": 0.0,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 1,
+      "t_s": 0.16666666666666666,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 2,
+      "t_s": 0.3333333333333333,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 3,
+      "t_s": 0.5,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 4,
+      "t_s": 0.6666666666666666,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 5,
+      "t_s": 0.8333333333333334,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 6,
+      "t_s": 1.0,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 7,
+      "t_s": 1.1666666666666667,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 8,
+      "t_s": 1.3333333333333333,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 9,
+      "t_s": 1.5,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 10,
+      "t_s": 1.6666666666666667,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    },
+    {
+      "kind": "CameraState",
+      "version": "1.0.0",
+      "shot_id": "demo",
+      "frame": 11,
+      "t_s": 1.8333333333333333,
+      "width": 320,
+      "height": 180,
+      "intrinsics_px": [
+        [
+          235,
+          0,
+          159.5
+        ],
+        [
+          0,
+          235,
+          89.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0.8
+        ],
+        [
+          0,
+          1,
+          0,
+          10
+        ]
+      ],
+      "shutter_s": 0.01
+    }
+  ],
+  "materials": [
+    {
+      "kind": "MaterialState",
+      "version": "1.0.0",
+      "instance_id": "car-a",
+      "base_rgb_linear": [
+        0.08,
+        0.65,
+        0.9
+      ],
+      "roughness": 0.42
+    }
+  ],
+  "lighting": {
+    "kind": "LightingState",
+    "version": "1.0.0",
+    "id": "demo",
+    "direction_world": [
+      0.36,
+      -0.48,
+      0.8
+    ],
+    "environment": "procedural-grid"
+  }
+}

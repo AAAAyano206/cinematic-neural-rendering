@@ -1,0 +1,79 @@
+{
+  "backend": "cpu-procedural-gaussian",
+  "video": "preview.mp4",
+  "still": "still.png",
+  "coverage": [
+    {
+      "frame": 0,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 1,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 2,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 3,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 4,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 5,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 6,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 7,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 8,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 9,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 10,
+      "coverage": {
+        "car-a": 1.0
+      }
+    },
+    {
+      "frame": 11,
+      "coverage": {
+        "car-a": 1.0
+      }
+    }
+  ]
+}
