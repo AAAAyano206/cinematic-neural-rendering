@@ -17,3 +17,5 @@
 [四秒轮端与顶载 · Joint](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　双车同轨迹切换诊断机位，重测顶框截面。低机位暴露悬空观感，外壳不能证明承力结构。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/low/normal.mp4)。P1 退回，跨模板待验证。
 
 [四秒轮端与顶载 · Field](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　轮端与顶载的相机投影按同一时轴回查。右前轮位移不能解释其他轮位接触。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/scan-1.jpg)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Load](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　原生低机位同轨迹重放，逐帧投影检查。末步传输后仍看不清顶框残余。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/blind3.md)。P1 退回，跨模板待验证。
