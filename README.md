@@ -1,5 +1,7 @@
 # 实车与街景高斯场景
 
+[新实车数据与车辆世界模型分项记录](world29/README.md)
+
 三维高斯泼溅（3D Gaussian Splatting，3DGS）用于两条独立实验。海港与高架下试拍验证车辆资产可单独摆位、重放、移除。Switchyard 验证实测远景可以放在物理街区之外，沿同一摄影机轨迹提供天际线。
 
 [15 秒车辆试拍](https://media.githubusercontent.com/media/AAAAyano206/epic-scene-replication/main/research/2026-12-14-vehicle-splats/outputs/splat-reel.mp4) · [第 35 和 116 帧去车对照](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-14-vehicle-splats/shots/removal.jpg) · [Switchyard 主机位](https://media.githubusercontent.com/media/AAAAyano206/epic-scene-replication/main/research/2026-12-17-switchyard/outputs/master.mp4)
